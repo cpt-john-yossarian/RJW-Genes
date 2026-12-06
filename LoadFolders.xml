@@ -44,9 +44,12 @@
 	</v1.6>
 	<v1.7>
 		<li>1.6</li>
+		<li>1.7</li>
+		<!-- 1.7: net10 builds of Rjw-Genes.dll and CumpilationPatcher.dll; same file names as in 1.6, the later folder wins -->
 		<li>Common</li>
 		<!-- Mods -->
 		<li IfModActive="vegapnk.cumpilation">1.6/Mods/Cumpilation</li>
+		<li IfModActive="vegapnk.cumpilation">1.7/Mods/Cumpilation</li>
 		<li IfModActive="vanillaracesexpanded.sanguophage">1.6/Mods/Sanguophage</li>
 		<li IfModActive="vanillaracesexpanded.saurid">1.6/Mods/Saurid</li>
 		<li IfModActive="vanillaracesexpanded.phytokin">1.6/Mods/Phytokin</li>

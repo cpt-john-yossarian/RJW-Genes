@@ -1,0 +1,204 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Builds Rjw-Genes.dll for RimWorld 1.6 into ../../../1.6/Assemblies/
+    Build: dotnet build -c Release   (in this folder).
+    net481 against the Krafs RimWorld 1.6 reference package and RJW 6.2.2 (Mods/rjw-master/1.6).
+    LLStretcher is only needed for an unused using in HarmonyInit.cs (the patch finds it by reflection), so the DLL keeps no reference to it.
+    The 1.6 and 1.7 builds compile the same .cs files (the list in ../Rjw-Genes.csproj).
+    RimWorld 1.7 loads the 1.7 copy (same file name, later load folder wins; see LoadFolders.xml).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <AssemblyName>Rjw-Genes</AssemblyName>
+    <RootNamespace>RJW_Genes</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>../../../1.6/Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Common/Defs/ChanceExtension.cs" />
+    <Compile Include="../Common/Defs/DistanceExtension.cs" />
+    <Compile Include="../Common/Defs/HediffIncreaseOnSexExtension.cs" />
+    <Compile Include="../Common/Defs/ModExtensionHelper.cs" />
+    <Compile Include="../Common/Defs/MultiplierExtension.cs" />
+    <Compile Include="../Common/Defs/SexualizerGeneExtension.cs" />
+    <Compile Include="../Common/Defs/TickBasedChanceExtension.cs" />
+    <Compile Include="../Common/Either.cs" />
+    <Compile Include="../Common/Helpers/FactionUtility.cs" />
+    <Compile Include="../Common/Helpers/LaborState.cs" />
+    <Compile Include="../Common/Helpers/MapUtility.cs" />
+    <Compile Include="../Common/ModLog.cs" />
+    <Compile Include="../Common/Defs/TickIntervalExtension.cs" />
+    <Compile Include="../Common/Patches/PatchImplants.cs" />
+    <Compile Include="../Common/Patches/Patch_HediffIncreaseOnSex.cs" />
+    <Compile Include="../Common/Patches/Patch_ParentRelationUtility_GetParents.cs" />
+    <Compile Include="../Common/Patches/Patch_RJWSexualizer.cs" />
+    <Compile Include="../Genes/Breeding/Abilities/CompAbilityEffect_MatingCall.cs" />
+    <Compile Include="../Genes/Breeding/Abilities/CompAbilityEffect_PheromoneSpit.cs" />
+    <Compile Include="../Genes/Breeding/Abilities/CompProperties_AbilityMatingCall.cs" />
+    <Compile Include="../Genes/Breeding/Abilities/CompProperties_AbilityPheromoneSpit.cs" />
+    <Compile Include="../Genes/Breeding/AnimalBreedingHelper.cs" />
+    <Compile Include="../Genes/Breeding/ConditionalStatAffecters/ConditionalStatAffecter_NoChildren.cs" />
+    <Compile Include="../Genes/Breeding/ConditionalStatAffecters/ConditionalStatAffecter_ManyChildren.cs" />
+    <Compile Include="../Genes/Breeding/ConditionalStatAffecters/ConditionalStatAffecter_VeryManyChildren.cs" />
+    <Compile Include="../Genes/Breeding/Genes/Gene_FerventOvipositor.cs" />
+    <Compile Include="../Genes/Breeding/Genes/Gene_InsectIncubator.cs" />
+    <Compile Include="../Genes/Breeding/Genes/Gene_Rut.cs" />
+    <Compile Include="../Genes/Breeding/Patches/Patch_BlockedMasturbation.cs" />
+    <Compile Include="../Genes/Breeding/Patches/Patch_BlockedMasturbation_ThinkNodeFappin.cs" />
+    <Compile Include="../Genes/Diseases/Comps/HediffCompProperties_DiseaseStorage.cs" />
+    <Compile Include="../Genes/Diseases/Comps/HediffComp_DiseaseStorage.cs" />
+    <Compile Include="../Genes/Fluid/Defs/GenitaliaFluidChangeExtension.cs" />
+    <Compile Include="../Genes/Fluid/Genes/Gene_ChangeFluidType.cs" />
+    <Compile Include="../Genes/Fluid/HediffComps/HediffCompProperties_MatchSeverityOfHediff.cs" />
+    <Compile Include="../Genes/Fluid/HediffComps/HediffComp_MatchSeverityOfHediff.cs" />
+    <Compile Include="../Genes/Fluid/HediffComps/HediffComp_ProcessCumbucket.cs" />
+    <Compile Include="../Genes/Fluid/HediffComps/HediffsCompProperties_ProcessCumbucketMTB.cs" />
+    <Compile Include="../Genes/Fluid/JobDriver_ProcessingCumbucket.cs" />
+    <Compile Include="../Genes/Damage/Gene_Elasticity.cs" />
+    <Compile Include="../Genes/Diseases/Defs/GeneticDiseaseExtension.cs" />
+    <Compile Include="../Genes/Diseases/Defs/GeneticInfectorExtension.cs" />
+    <Compile Include="../Genes/Diseases/Defs/ImmunityAgainstGenesExtension.cs" />
+    <Compile Include="../Genes/Diseases/DiseaseHelper.cs" />
+    <Compile Include="../Genes/Diseases/Genes/Gene_FluctualSexualNeed.cs" />
+    <Compile Include="../Genes/Diseases/Patches/Patch_AfterSexUtility_ApplyGeneticInfectors.cs" />
+    <Compile Include="../Genes/Diseases/Patches/Patch_AftersexUtility_TransferGeneticDiseases.cs" />
+    <Compile Include="../Genes/Diseases/Patches/Patch_SecondaryRomanceChanceFactor_Gene_SizeBlinded.cs" />
+    <Compile Include="../Genes/Diseases/Thoughts/ThoughtWorker_HasMoreDiseasesThanMe_Social.cs" />
+    <Compile Include="../Genes/Diseases/Thoughts/ThoughtWorker_SizeBlinded_Social.cs" />
+    <Compile Include="../Common/Defs/BoundedExtension.cs" />
+    <Compile Include="../Genes/Life_Force/Events/SuccubusVisit/IncidentWorker_SuccubusVisit.cs" />
+    <Compile Include="../Genes/Life_Force/Events/SuccubusVisit/LordJob_SuccubusVisit.cs" />
+    <Compile Include="../Genes/Patches/PatchLitteredBirth.cs" />
+    <Compile Include="../Common/Patches/PatchPregnancyHelper.cs" />
+    <Compile Include="../DefOfs/GeneDefOf.cs" />
+    <Compile Include="../Genes/Breeding/Genes/Gene_MechBreeder.cs" />
+    <Compile Include="../Genes/Breeding/Patches/PatchMechBirth.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_Femboy.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_UdderBreasts.cs" />
+    <Compile Include="../Genes/Gender/Genes/Gene_GenderFluid.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_EvergrowingGenitalia.cs" />
+    <Compile Include="../Genes/Fluid/FluidUtility.cs" />
+    <Compile Include="../Genes/Fluid/Genes/Gene_ChangeFluidAmount.cs" />
+    <Compile Include="../Genes/Fluid/Patches/Patch_TransferNutrition_Generous_Donor_PawnToPartner.cs" />
+    <Compile Include="../Genes/Damage/Gene_Unbreakable.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_ExtraBreasts.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_ExtraAnus.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_Futa.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_ExtraVagina.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_FeaturelessChest.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_NoBreasts.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_NoAnus.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_NoVagina.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_NoPenis.cs" />
+    <Compile Include="../Genes/ExtraGenitalia/Gene_ExtraPenis.cs" />
+    <Compile Include="../Genes/Gender/GenderUtility.cs" />
+    <Compile Include="../Genes/Gender/Genes/Gene_FemaleOnly.cs" />
+    <Compile Include="../Genes/Gender/Genes/Gene_MaleOnly.cs" />
+    <Compile Include="../Genes/GeneUtility.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_BigBreasts.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Gene_GenitaliaResizingGene.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_LooseAnus.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_LooseFemaleGenitalia.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_TightAnus.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_SmallBreasts.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_TightFemaleGenitalia.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_SmallMaleGenitalia.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Genes/Gene_BigMaleGenitalia.cs" />
+    <Compile Include="../Genes/GenitaliaSize/Patch_ResizingOnAdulthood.cs" />
+    <Compile Include="../Genes/GenitaliaSize/SizeAdjuster.cs" />
+    <Compile Include="../Genes/Genitalia/Gene_GenitaliaType.cs" />
+    <Compile Include="../Genes/Genitalia/Defs/GenitaliaTypeExtension.cs" />
+    <Compile Include="../Genes/Genitalia/GenitaliaChanger.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/AbilityUtility.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompAbilityEffect_CasterIsNaked.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompAbilityEffect_CockEater.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompAbilityEffect_LifeForceCost.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompAbilityEffect_PussyHeal.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompAbilityEffect_Seduce.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompProperties_AbilityCockEater.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompProperties_AbilityLifeForceCost.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompProperties_AbilityPussyHeal.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompProperties_CasterIsNaked.cs" />
+    <Compile Include="../Genes/Life_Force/Abilities/CompProperties_Seduce.cs" />
+    <Compile Include="../Genes/Life_Force/Defs/LifeForceEmpathExtension.cs" />
+    <Compile Include="../Genes/Life_Force/Genes/Gene_LifeForce.cs" />
+    <Compile Include="../Genes/Life_Force/Genes/Gene_LifeForceDrain.cs" />
+    <Compile Include="../Genes/Life_Force/Genes/Gene_LifeForce_Empath.cs" />
+    <Compile Include="../Genes/Life_Force/HediffCompProperties_SeverityFromFertilin.cs" />
+    <Compile Include="../Genes/Life_Force/HediffComp_SeverityFromFertilin.cs" />
+    <Compile Include="../Genes/Life_Force/IngestionOutcomeDoer_LifeForceOffset.cs" />
+    <Compile Include="../Genes/Life_Force/JobDrivers/JobDriver_CastAbilityAfterSex.cs" />
+    <Compile Include="../Genes/Life_Force/JobDrivers/JobDriver_Flirt.cs" />
+    <Compile Include="../Genes/Life_Force/JobDrivers/JobDriver_Seduced.cs" />
+    <Compile Include="../Genes/Life_Force/JobDrivers/JobDriver_SexOnSpot.cs" />
+    <Compile Include="../Genes/Life_Force/JobDrivers/JobDriver_SexOnSpotReceiver.cs" />
+    <Compile Include="../Genes/Life_Force/JobGivers/JobGiver_Flirt.cs" />
+    <Compile Include="../Genes/Life_Force/JobGivers/JobGiver_GetLifeForce.cs" />
+    <Compile Include="../Genes/Life_Force/JobGivers/JobGiver_LifeForce_RandomRape.cs" />
+    <Compile Include="../Genes/Life_Force/JobGivers/JobGiver_TryQuickieWith.cs" />
+    <Compile Include="../Genes/Life_Force/LordToil_Flirt.cs" />
+    <Compile Include="../Genes/Life_Force/MentalStates/LifeForceMentalBreakWorker.cs" />
+    <Compile Include="../Genes/Life_Force/MentalStates/LifeForceMentalState.cs" />
+    <Compile Include="../Genes/Life_Force/MentalStates/LifeForceMentalStateWorker.cs" />
+    <Compile Include="../Genes/Life_Force/Patches/Patch_SatisfyPersonal_LifeForceGain.cs" />
+    <Compile Include="../Genes/Life_Force/Patches/Patch_Vanilla_Inheritance_Fertilin.cs" />
+    <Compile Include="../Genes/Life_Force/ThinkNodes/ThinkNode_ConditionalCannotInteract.cs" />
+    <Compile Include="../Genes/Life_Force/ThinkNodes/ThinkNode_ConditionalCritcalLifeForce.cs" />
+    <Compile Include="../Genes/Life_Force/ThinkNodes/ThinkNode_ConditionalLowLifeForce.cs" />
+    <Compile Include="../Genes/Life_Force/ThinkNodes/ThinkNode_NewFlirtTarget.cs" />
+    <Compile Include="../Genes/Life_Force/UI/Alert_LowFertilin.cs" />
+    <Compile Include="../Genes/Life_Force/UI/GeneGizmo_ResourceLifeForce.cs" />
+    <Compile Include="../Genes/Patches/LustFeeding.cs" />
+    <Compile Include="../Genes/Patches/MultiplePregnancies.cs" />
+    <Compile Include="../Genes/Patches/Patch_Asexual_CanRape.cs" />
+    <Compile Include="../Genes/Patches/Patch_eltoro_streching.cs" />
+    <Compile Include="../Genes/Patch_AddNotifyOnGeneration.cs" />
+    <Compile Include="../Genes/Quirks/Defs/QirkExtension.cs" />
+    <Compile Include="../Genes/Quirks/QuirkPatcher.cs" />
+    <Compile Include="../Genes/Reproduction/Gene_NoSexNeed.cs" />
+    <Compile Include="../Genes/Special/Abilities/CompAbilityEffect_CocoonWeaver.cs" />
+    <Compile Include="../Genes/Special/Abilities/CompProperties_AbilityCocoonWeaver.cs" />
+    <Compile Include="../Genes/Special/Defs/AgeTransferExtension.cs" />
+    <Compile Include="../Genes/Special/Defs/GeneAlteringExtension.cs" />
+    <Compile Include="../Genes/Special/Defs/HormonalSalivaExtension.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_AgeDrain.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_ElectricSatisfaction.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_GeneticSexSwap.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_GeneticSexThief.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_HormonalSaliva.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_Aftersex_ApplyProgressingGeneticTransformations.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_OrgasmMytosis.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_PregnancyOverwrite.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_SexualTamer.cs" />
+    <Compile Include="../Genes/Special/Thoughts/ThoughtWorker_Aphrodisiac_Pheromones_Social.cs" />
+    <Compile Include="../DefOfs/LetterDefOf.cs" />
+    <Compile Include="../Genes/RJW_Gene.cs" />
+    <Compile Include="../Genes/Genitalia/GenitaliaUtility.cs" />
+    <Compile Include="../Genes/Special/Genes/Gene_Aphrodisiac_Pheromones.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_OrgasmRush.cs" />
+    <Compile Include="../Genes/Special/Patches/Patch_Youth_Fountain.cs" />
+    <Compile Include="../HarmonyInit.cs" />
+    <Compile Include="../DefOfs/HediffDefOf.cs" />
+    <Compile Include="../DefOfs/JobDefOf.cs" />
+    <Compile Include="../Properties/AssemblyInfo.cs" />
+    <Compile Include="../RJW_Genes.cs" />
+    <Compile Include="../Settings/RJW_Genes_Settings.cs" />
+    <Compile Include="../Settings/RJW_Genes_SettingsController.cs" />
+    <Compile Include="../DefOfs/ThoughtDefOf.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" />
+    <PackageReference Include="Lib.Harmony" Version="2.3.6" ExcludeAssets="runtime" />
+    <Reference Include="RJW"><HintPath>../../../../rjw-master/1.6/Assemblies/RJW.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="RJWSexperience"><HintPath>../../../../rjw-sexperience/1.6/Assemblies/RJWSexperience.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="LLStretcher"><HintPath>../../../../rjw-elt-stretching/1.6/Assemblies/LLStretcher.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+</Project>

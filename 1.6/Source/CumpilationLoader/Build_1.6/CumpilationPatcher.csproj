@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Builds CumpilationPatcher.dll for RimWorld 1.6 into ../../../../1.6/Mods/Cumpilation/Assemblies/
+    Build: dotnet build -c Release   (in this folder).
+    net481 against the Krafs RimWorld 1.6 reference package and RJW 6.2.2 (Mods/rjw-master/1.6).
+    Build Rjw-Genes for the same version first.
+    The 1.6 and 1.7 builds compile the same .cs files (the list in ../CumpilationPatcher.csproj).
+    RimWorld 1.7 loads the 1.7 copy (same file name, later load folder wins; see LoadFolders.xml).
+  -->
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <AssemblyName>CumpilationPatcher</AssemblyName>
+    <RootNamespace>CumpilationPatcher</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>../../../../1.6/Mods/Cumpilation/Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../CumpilationLoader.cs" />
+    <Compile Include="../Patches/Patch_Cumpilation_BlockCumflation.cs" />
+    <Compile Include="../Patches/Patch_Cumpilation_BlockStuffing.cs" />
+    <Compile Include="../Patches/Patch_Cumpilation_Inflatable.cs" />
+    <Compile Include="../Patches/Patch_JobGiver_GetLifeForce.cs" />
+    <Compile Include="../Patches/Patch_LivingCumbucket_StackHediff.cs" />
+    <Compile Include="../Patches/Patch_ProcessingCumbucket.cs" />
+    <Compile Include="../Patches/Patch_SexTicks_ChangePsyfocus.cs" />
+    <Compile Include="../Properties/AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" />
+    <PackageReference Include="Lib.Harmony" Version="2.3.6" ExcludeAssets="runtime" />
+    <Reference Include="RJW"><HintPath>../../../../../rjw-master/1.6/Assemblies/RJW.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Cumpilation"><HintPath>../../../../../Cumpilation/1.6/Assemblies/Cumpilation.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="Rjw-Genes"><HintPath>../../../../1.6/Assemblies/Rjw-Genes.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+</Project>
