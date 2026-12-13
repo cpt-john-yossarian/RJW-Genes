@@ -19,47 +19,55 @@ namespace RJW_Genes
     public class Patch_ParentRelationUtility_GetParents
     {
         
+        // Two parents of the same gender: the first one is the mother, the second one the father (births add them in that order).
+        // A single male parent is only the father. Returning him as the mother too made SetMother remove him,
+        // and made the game log "Tried to calculate chance for mother with gender Male".
+        private static void FirstTwoParents(Pawn pawn, out Pawn first, out Pawn second)
+        {
+            first = null;
+            second = null;
+            if (!pawn.RaceProps.IsFlesh || pawn.relations == null)
+                return;
+            List<DirectPawnRelation> directRelations = pawn.relations.DirectRelations;
+            for (int i = 0; i < directRelations.Count; i++)
+            {
+                if (directRelations[i].def != PawnRelationDefOf.Parent)
+                    continue;
+                if (first != null)
+                {
+                    second = directRelations[i].otherPawn;
+                    return;
+                }
+                first = directRelations[i].otherPawn;
+            }
+        }
+
         [HarmonyPostfix]
         [HarmonyPatch("GetFather")]
         private static void FatherPostfix(ref Pawn __result, Pawn pawn)
         {
-            if (__result == null && pawn.RaceProps.IsFlesh && pawn.relations != null)
-            {
-                List<DirectPawnRelation> directRelations = pawn.relations.DirectRelations;
-                bool flag = false;
-                for (int i = 0; i < directRelations.Count; i++)
-                {
-                    DirectPawnRelation directPawnRelation = directRelations[i];
-                    if (directPawnRelation.def == PawnRelationDefOf.Parent)
-                    {
-                        if (flag)
-                        {
-                            __result = directPawnRelation.otherPawn;
-                            return;
-                        }
-                        flag = true;
-                    }
-                }
-            }
+            FirstTwoParents(pawn, out Pawn first, out Pawn second);
+            if (second == null)
+                return;
+            if (first.gender == second.gender)
+                __result = second;
+            else if (__result == null)
+                __result = first.gender == Gender.Female ? second : first;
         }
 
         [HarmonyPostfix]
         [HarmonyPatch("GetMother")]
         private static void MotherPostfix(ref Pawn __result, Pawn pawn)
         {
-            if (__result == null && pawn.RaceProps.IsFlesh && pawn.relations != null)
-            {
-                List<DirectPawnRelation> directRelations = pawn.relations.DirectRelations;
-                for (int i = 0; i < directRelations.Count; i++)
-                {
-                    DirectPawnRelation directPawnRelation = directRelations[i];
-                    if (directPawnRelation.def == PawnRelationDefOf.Parent)
-                    {
-                        __result = directPawnRelation.otherPawn;
-                        return;
-                    }
-                }
-            }
+            if (__result != null)
+                return;
+            FirstTwoParents(pawn, out Pawn first, out Pawn second);
+            if (first == null)
+                return;
+            if (second != null && first.gender == second.gender)
+                __result = first;
+            else
+                __result = first.gender == Gender.Male ? second : first;
         }
 
 
