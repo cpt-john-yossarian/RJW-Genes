@@ -55,7 +55,7 @@ namespace RJW_Genes
                 sexChangeWasBlocked = false;
             }
             // Case 2: Check every interval if the Chance triggers
-            else if (pawn.IsHashIntervalTick(change_interval,delta) && (new Random()).NextDouble() < switch_chance)
+            else if (pawn.IsHashIntervalTick(change_interval,delta) && Rand.Value < switch_chance)
             {
                 // Case 2.A - if the Pawn is Pregnant, do not allow sex change this interval.
                 if (pawn.IsPregnant()) return;

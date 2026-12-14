@@ -21,8 +21,7 @@ namespace RJW_Genes
 
             if (pawn.IsHashIntervalTick(chanceExtension.tickInterval,delta))
             {
-                Random r = new Random();
-                if (r.NextDouble() < chanceExtension.eventChance)
+                if (Rand.Value < chanceExtension.eventChance)
                 {
                     Hediff rut = pawn.health.GetOrAddHediff(HediffDefOf.rjw_genes_genetic_rut);
                     rut.Severity = 1;

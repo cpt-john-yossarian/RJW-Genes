@@ -76,6 +76,8 @@ namespace RJW_Genes
         {
             Scribe_Values.Look<int?>(ref this.durationTicks, "durationTicks", null, false);
             Scribe_References.Look<Pawn>(ref this.target, "target", false);
+            Scribe_Collections.Look(ref this.colonyJoiners, "colonyJoiners", LookMode.Reference);
+            if (this.colonyJoiners == null) this.colonyJoiners = new List<Pawn>();
         }
 
         public void SuccubiLeave()

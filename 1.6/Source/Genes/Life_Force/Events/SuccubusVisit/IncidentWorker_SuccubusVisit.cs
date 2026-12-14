@@ -17,7 +17,7 @@ namespace RJW_Genes
         //This incidint will only fire if there is a pawn asleep and sexneed is lower than 0.25
         protected override bool CanFireNowSub(IncidentParms parms)
         {
-            if (!base.CanFireNowSub(parms))
+            if (!RJW_Genes_Settings.rjw_genes_sexdemon_visit || !base.CanFireNowSub(parms))
             {
                 return false;
             }

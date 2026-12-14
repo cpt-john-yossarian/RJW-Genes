@@ -44,7 +44,7 @@ namespace RJW_Genes
                 CompPower powerInfo = building.TryGetComp<CompPower>();
                 if (powerInfo == null || powerInfo.PowerNet == null) continue;
 
-                float resulting_charge = (new Random()).Next((int)electricityRange.Item1, (int)electricityRange.Item2); 
+                float resulting_charge = Rand.Range((int)electricityRange.Item1, (int)electricityRange.Item2); 
 
                 PowerNet net = powerInfo.PowerNet;
                 var charge = net.GetType().GetMethod("ChangeStoredEnergy", BindingFlags.NonPublic | BindingFlags.Instance);

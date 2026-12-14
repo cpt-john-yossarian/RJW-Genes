@@ -93,7 +93,7 @@ namespace RJW_Genes
                     // On a draw of size, we check the body-size. 
                     if (part.Severity == best.Severity) {
                         var partSize = part.TryGetComp<rjw.HediffComp_SexPart>();
-                        var bestSize = part.TryGetComp<rjw.HediffComp_SexPart>();
+                        var bestSize = best.TryGetComp<rjw.HediffComp_SexPart>();
                         if (partSize == null || bestSize == null) { continue; }
 
                         best = partSize.originalOwnerSize > bestSize.originalOwnerSize ? part : best;

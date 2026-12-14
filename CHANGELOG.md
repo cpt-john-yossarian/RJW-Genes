@@ -1,3 +1,31 @@
+# Fork changes (13-12-2026)
+Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
+### Removed
+- RimWorld 1.4 and 1.5. This fork supports 1.6 and 1.7 only.
+- The "Size matters" setting (nothing read it) and code that was never used.
+
+### Balance Changes
+- Fertilin gain now uses the ejected share (10-40%) and the drained state of the donor. Before, every act gave the full amount.
+- The "Fertilin-Gain from Animals" setting now works. Before, it was always 10%.
+- Lifeforce Empath reaches 25 tiles as configured, not the whole map.
+- Random and Ovary Agitator twins, triplets and quadruplets give 2, 3 and 4 babies, not 3, 4 and 5.
+- Disease carriers forget a stored disease after 5 days, as configured.
+
+### Fixes
+- Half-siblings no longer count as full siblings.
+- Orgasmic Mytosis: the clone has its own age, skills, traits, ideology and relations. It shares the parents of the original, so the two are siblings.
+- The asexual and blocked-masturbation patches now run.
+- Size Blinded only affects pawns with the gene.
+- Seduce and Cock Eater no longer fail on pawns without a mood (animals).
+- The sexdemon visit setting now turns the event off.
+- Running multi-births and pending sexdemon recruits are saved.
+- Fertilin inheritance with an unknown parent no longer throws an error.
+- Fluid amount genes undo their change when removed, also after a reload.
+- Missing null checks in Lovin Dependency, Flirt, Hormonal Saliva and Pregnancy Overwrite; penetrative-only hediffs were inverted; the larger of two equal penises is picked.
+- One random source, so several rolls in one act no longer give the same result on 1.6.
+
+
+
 # 2.7.1 (14-10-2026)
 (Commit by @Telanda-DDS)
 ### Experimental Update.

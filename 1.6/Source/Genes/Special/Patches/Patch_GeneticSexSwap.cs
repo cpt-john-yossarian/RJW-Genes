@@ -35,7 +35,7 @@ namespace RJW_Genes
                 return;
 
             ChanceExtension chanceExt = GeneDefOf.rjw_genes_sexual_genetic_swap.GetModExtension<ChanceExtension>();
-            if (chanceExt != null && (new Random()).NextDouble() < chanceExt.chance)
+            if (chanceExt != null && Rand.Value < chanceExt.chance)
                 SwapOneRandomGene(pawn, partner);
         }
 

@@ -34,15 +34,15 @@ namespace RJW_Genes
                 if(!Has_Fertilin_Source_Gene(babies_genes))
                 {
                     if (RJW_Genes_Settings.rjw_genes_detailed_debug)
-                        ModLog.Message($"Child of ({father.Name};{mother.Name}) has Genes with LifeForce-Resource but no Source-Gene, adding one of parents random if possible or any random otherwise.");
+                        ModLog.Message($"Child of ({father?.Name};{mother?.Name}) has Genes with LifeForce-Resource but no Source-Gene, adding one of parents random if possible or any random otherwise.");
                     // Gather Parents Source-Genes
                     List<GeneDef> absorption_genes_parents = new List<GeneDef>();
                     foreach (GeneDef geneDef in FertilinSourceGenes)
                     {
-                        if(mother.genes != null && mother.genes.HasActiveGene(geneDef))
+                        if(mother?.genes != null && mother.genes.HasActiveGene(geneDef))
                             absorption_genes_parents.Add(geneDef);
 
-                        if (father.genes != null && father.genes.HasActiveGene(geneDef))
+                        if (father?.genes != null && father.genes.HasActiveGene(geneDef))
                             absorption_genes_parents.Add(geneDef);
                     }
                     // Parents had Genes - Pick a random one of them 

@@ -1,24 +1,43 @@
-﻿
+using System.Collections.Generic;
 using Verse;
-
 
 namespace RJW_Genes
 {
-    class LaborState
+    /// <summary>
+    /// Extra babies a mother still has to deliver (birthTotal) and how many of those are done (birthCount).
+    /// </summary>
+    public class LaborState : IExposable
     {
-        public Pawn pawn;
-        public int birthTotal = 0;
-        public int birthCount = 1;
-        public bool hasOvaryAgitator = false;
-        public bool hasBioscaffold = false;
+        public int birthTotal;
+        public int birthCount;
 
-        public LaborState(Pawn pawn, int birthTotal)
+        public LaborState() { }
+
+        public LaborState(int birthTotal)
         {
-            this.pawn = pawn;
             this.birthTotal = birthTotal;
-            this.birthCount = 0;
-            this.hasOvaryAgitator = pawn.health.hediffSet.HasHediff(HediffDef.Named("OvaryAgitator"));
-            this.hasBioscaffold = pawn.health.hediffSet.HasHediff(HediffDef.Named("Bioscaffold"));
+        }
+
+        public void ExposeData()
+        {
+            Scribe_Values.Look(ref birthTotal, "birthTotal");
+            Scribe_Values.Look(ref birthCount, "birthCount");
+        }
+    }
+
+    /// <summary>
+    /// Keeps the running multi-births in the save, by the ThingID of the mother.
+    /// </summary>
+    public class GameComponent_LaborStates : GameComponent
+    {
+        public Dictionary<string, LaborState> states = new Dictionary<string, LaborState>();
+
+        public GameComponent_LaborStates(Game game) { }
+
+        public override void ExposeData()
+        {
+            Scribe_Collections.Look(ref states, "states", LookMode.Value, LookMode.Deep);
+            if (states == null) states = new Dictionary<string, LaborState>();
         }
     }
 }

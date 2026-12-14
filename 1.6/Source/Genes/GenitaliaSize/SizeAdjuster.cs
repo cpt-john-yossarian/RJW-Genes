@@ -68,8 +68,7 @@ namespace RJW_Genes
             {
                 if (hediff is ISexPartHediff casted)
                 {
-                    Random rnd = new Random();
-                    float size = (float)(rnd.NextDouble() * (upperLimit - lowerLimit) + lowerLimit);
+                    float size = Rand.Range(lowerLimit, upperLimit);
 
                     casted.GetPartComp().baseSize = size;
                     casted.GetPartComp().UpdateSeverity();

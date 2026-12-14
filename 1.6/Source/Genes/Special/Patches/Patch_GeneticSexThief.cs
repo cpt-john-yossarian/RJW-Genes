@@ -39,7 +39,7 @@ namespace RJW_Genes
                 !GeneUtility.HasGeneNullCheck(partner, GeneDefOf.rjw_genes_genetic_disease_immunity))
             {
                 ChanceExtension chanceExt = GeneDefOf.rjw_genes_sexual_genetic_thief.GetModExtension<ChanceExtension>();
-                if (chanceExt != null && (new Random()).NextDouble() < chanceExt.chance)
+                if (chanceExt != null && Rand.Value < chanceExt.chance)
                     StealRandomGene(pawn, partner);
             }
 
@@ -47,7 +47,7 @@ namespace RJW_Genes
                 !GeneUtility.HasGeneNullCheck(pawn, GeneDefOf.rjw_genes_genetic_disease_immunity))
             {
                 ChanceExtension chanceExt = GeneDefOf.rjw_genes_sexual_genetic_thief.GetModExtension<ChanceExtension>();
-                if (chanceExt != null && (new Random()).NextDouble() < chanceExt.chance)
+                if (chanceExt != null && Rand.Value < chanceExt.chance)
                     StealRandomGene(partner, pawn);
             }
         }

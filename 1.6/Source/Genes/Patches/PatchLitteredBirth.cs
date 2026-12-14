@@ -14,7 +14,7 @@ namespace RJW_Genes
     public class PatchLitteredBirth
     {
 
-        static Dictionary<string, LaborState> laborStateMap = new Dictionary<string, LaborState>();
+        static Dictionary<string, LaborState> laborStateMap => Current.Game.GetComponent<GameComponent_LaborStates>().states;
         public static void Hediff_Labor_PostRemovedPostFix(ref Hediff_Labor __instance)
         {
             bool randomTwinsRoll;
@@ -46,7 +46,7 @@ namespace RJW_Genes
             {
                 ModLog.Message("Found littered births gene");
                 int litteredBirthsTotalRoll = Rand.RangeInclusive(1, 3);
-                laborStateMap.SetOrAdd(__instance.pawn.ThingID, new LaborState(__instance.pawn, litteredBirthsTotalRoll));
+                laborStateMap.SetOrAdd(__instance.pawn.ThingID, new LaborState(litteredBirthsTotalRoll));
                 return;
             }
 
@@ -88,17 +88,10 @@ namespace RJW_Genes
             }
 
             // Beyond this point, we can assume the pawn has an agitator
-            totalBirths = 2;
-            bool agitatorTriplets = Rand.Chance(0.5f);
-            bool agitatorQuadruplets = Rand.Chance(0.1f);
-            if (hasAgitator)
-            {
-                if (agitatorTriplets) totalBirths = 3;
-                if (agitatorTriplets && agitatorQuadruplets) totalBirths = 4;
-            }
+            totalBirths = GeneRules.ExtraBirths(hasAgitator, Rand.Chance(0.5f), Rand.Chance(0.1f));
 
             // Set new LaborState
-            laborStateMap.Add(__instance.pawn.ThingID, new LaborState(__instance.pawn, totalBirths));
+            laborStateMap.Add(__instance.pawn.ThingID, new LaborState(totalBirths));
         }
 
         public static void Hediff_LaborPushing_PostRemovedPostFix(ref Hediff_LaborPushing __instance)

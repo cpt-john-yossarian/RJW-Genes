@@ -47,18 +47,16 @@ namespace RJW_Genes
         /// <param name="props">The Sexprops, used for checking if sex is penetrative</param>
         static void TryApplyHediffsOfSex(Pawn pawn, Pawn partner, SexProps props)
         {
-            var random = new Random();
-
             foreach (Gene gene in pawn.genes.GenesListForReading)
             {
                 HediffIncreaseOnSexExtension ext = gene.def.GetModExtension<HediffIncreaseOnSexExtension>();
                 if (ext == null) continue;
 
                 if (DiseaseHelper.IsImmuneAgainstGeneticDisease(partner, gene.def)) continue;
-                if (ext.requiresPenetrativeSex && DiseaseHelper.IsPenetrativeSex(props)) continue;
+                if (ext.requiresPenetrativeSex && !DiseaseHelper.IsPenetrativeSex(props)) continue;
                 if (!ext.applicableForMen && partner.gender == Gender.Male) continue;
                 if (!ext.applicableForWomen && partner.gender == Gender.Female) continue;
-                if (random.NextDouble() >= ext.applicationChance) continue;
+                if (Rand.Value >= ext.applicationChance) continue;
 
                 Hediff hediff = partner.health.hediffSet.GetFirstHediffOfDef(ext.hediffDef);
                 if (hediff == null)

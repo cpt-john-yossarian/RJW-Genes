@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Linq;
 using HarmonyLib;
-using LLStretcher;
 using RimWorld;
 using rjw;
 using RJWLoveFeeding;
@@ -42,12 +41,6 @@ namespace RJW_Genes
             // OvaryAgitator/Gene_LitteredBirths multibirth logic
             harmony.Patch(AccessTools.Method(typeof(Hediff_LaborPushing), nameof(Hediff_LaborPushing.PostRemoved)),
                 postfix: new HarmonyMethod(typeof(PatchLitteredBirth), nameof(PatchLitteredBirth.Hediff_LaborPushing_PostRemovedPostFix)));
-
-            //TODO:
-            //1.6 quirks migrated to submod, disableing this patch for the time being.
-            //harmony.Patch(AccessTools.Method(typeof(Quirk), nameof(Quirk.CountSatisfiedQuirks)),
-            //postfix: new HarmonyMethod(typeof(QuirkPatcher), nameof(QuirkPatcher.CountSatisfiedPostfix)));
-
 
             //RJW.Sexualizer.sexualize_pawn
             harmony.Patch(AccessTools.Method(typeof(Sexualizer), nameof(Sexualizer.sexualize_pawn)),

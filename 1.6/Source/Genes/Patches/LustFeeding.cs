@@ -60,8 +60,8 @@ namespace RJWLoveFeeding
                 {
                     if (VRE_Lovin != null)
                     {
-                        Pawn_NeedsTracker needs = pawn.needs;
-                        ((needs != null) ? needs.TryGetNeed(VRE_Lovin) : null).CurLevel = 1f;
+                        Need need = pawn.needs?.TryGetNeed(VRE_Lovin);
+                        if (need != null) need.CurLevel = 1f;
                     }
                 }
             }

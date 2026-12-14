@@ -51,6 +51,7 @@ namespace RJW_Genes
             foreach (Hediff penis in AllPenisses)
             {
                 HediffComp_SexPart CompHediff = penis.TryGetComp<rjw.HediffComp_SexPart>();
+                if (CompHediff == null) continue;
                 if (CompHediff.baseSize <= 1.00f)
                     CompHediff.baseSize += size_increment;
                 else if (CompHediff.originalOwnerSize <= maximum_body_size)
@@ -60,7 +61,7 @@ namespace RJW_Genes
                 CompHediff.UpdateSeverity();
 
                 // Increase Fluid, if it's already above 10x don't increase to avoid crash issues.
-                if (CompHediff != null && (CompHediff.partFluidMultiplier < 100))
+                if (CompHediff.partFluidMultiplier < 100)
                 {
                     CompHediff.partFluidMultiplier *= cum_multiplier;
                     if (CompHediff.partFluidMultiplier > 100)

@@ -32,7 +32,7 @@ namespace RJW_Genes
             {
                 return;
             }
-            if (___pawn.genes.HasActiveGene(GeneDefOf.rjw_genes_size_blinded) && Genital_Helper.has_penis_fertile(otherPawn) || (Genital_Helper.has_penis_infertile(otherPawn)))
+            if (___pawn.genes.HasActiveGene(GeneDefOf.rjw_genes_size_blinded) && (Genital_Helper.has_penis_fertile(otherPawn) || Genital_Helper.has_penis_infertile(otherPawn)))
             {
                 Hediff biggest_cock = GenitaliaUtility.GetBiggestPenis(otherPawn);
                 if (biggest_cock != null)

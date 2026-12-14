@@ -66,7 +66,6 @@ namespace RJW_Genes
         public static void ApplyTransformation(Pawn pawn, GeneDef geneDef)
         {
             if (pawn == null || geneDef == null) return;
-            var Random = new System.Random();
 
             GeneAlteringExtension geneAlteringExtension = geneDef.GetModExtension<GeneAlteringExtension>();
             if (geneAlteringExtension == null) return;
@@ -84,13 +83,13 @@ namespace RJW_Genes
             {
                 case float f when f > 0.8f:
                     {
-                        if (Random.NextDouble() <= geneAlteringExtension.majorApplicationChance)
+                        if (Rand.Value <= geneAlteringExtension.majorApplicationChance)
                             MajorChange(pawn, geneAlteringExtension, hediff.def.ToString());
                     }
                     break;
                 case float f when f > 0.6f:
                     {
-                        if (Random.NextDouble() <= geneAlteringExtension.minorApplicationChance)
+                        if (Rand.Value <= geneAlteringExtension.minorApplicationChance)
                             MinorChange(pawn, geneAlteringExtension, hediff.def.ToString());
                     }
                     break;

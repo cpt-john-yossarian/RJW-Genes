@@ -75,33 +75,7 @@ namespace RJW_Genes
         [HarmonyPatch("HasSameFather")]
         private static void HasSameFatherPostfix(ref bool __result, Pawn pawn, Pawn other)
         {
-            if (!__result && pawn.RaceProps.IsFlesh && pawn.relations != null)
-            {
-                Pawn parent = pawn.GetFather();
-                Pawn parent2 = other.GetMother();
-                Pawn parent3 = other.GetFather();
-                Pawn parent4 = pawn.GetMother();
-                if (parent != null && parent2 != null && parent == parent2)
-                {
-                    __result = true;
-                    return;
-                }
-                if (parent3 != null && parent4 != null && parent3 == parent4)
-                {
-                    __result = true;
-                    return;
-                }
-                if (parent != null && parent3 != null && parent == parent3)
-                {
-                    __result = true;
-                    return;
-                }
-                if (parent2 != null && parent4 != null && parent2 == parent4)
-                {
-                    __result = true;
-                    return;
-                }
-            }
+            __result = GeneRules.IsParentOf(pawn.GetFather(), other.GetFather(), other.GetMother());
         }
 
 
@@ -109,33 +83,7 @@ namespace RJW_Genes
         [HarmonyPatch("HasSameMother")]
         private static void HasSameMotherPostfix(ref bool __result, Pawn pawn, Pawn other)
         {
-            if (!__result && pawn.RaceProps.IsFlesh && pawn.relations != null)
-            {
-                Pawn parent = pawn.GetFather();
-                Pawn parent2 = other.GetMother();
-                Pawn parent3 = other.GetFather();
-                Pawn parent4 = pawn.GetMother();
-                if (parent != null && parent2 != null && parent == parent2)
-                {
-                    __result = true;
-                    return;
-                }
-                if (parent3 != null && parent4 != null && parent3 == parent4)
-                {
-                    __result = true;
-                    return;
-                }
-                if (parent != null && parent3 != null && parent == parent3)
-                {
-                    __result = true;
-                    return;
-                }
-                if (parent2 != null && parent4 != null && parent2 == parent4)
-                {
-                    __result = true;
-                    return;
-                }
-            }
+            __result = GeneRules.IsParentOf(pawn.GetMother(), other.GetFather(), other.GetMother());
         }
 
         [HarmonyPrefix]

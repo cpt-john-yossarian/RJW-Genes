@@ -4,6 +4,12 @@
     {
         bool has_been_fired = false;
 
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Verse.Scribe_Values.Look(ref has_been_fired, "has_been_fired");
+        }
+
 
         public override void PostMake()
         {
@@ -29,7 +35,7 @@
 
         public override void PostRemove()
         {
-            base.PostAdd();
+            base.PostRemove();
 
             if (has_been_fired)
             {

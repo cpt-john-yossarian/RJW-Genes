@@ -43,7 +43,7 @@
     <Compile Include="Common\Defs\MultiplierExtension.cs" />
     <Compile Include="Common\Defs\SexualizerGeneExtension.cs" />
     <Compile Include="Common\Defs\TickBasedChanceExtension.cs" />
-    <Compile Include="Common\Either.cs" />
+    <Compile Include="Common\GeneRules.cs" />
     <Compile Include="Common\Helpers\FactionUtility.cs" />
     <Compile Include="Common\Helpers\LaborState.cs" />
     <Compile Include="Common\Helpers\MapUtility.cs" />
@@ -90,7 +90,6 @@
     <Compile Include="Genes\Life_Force\Events\SuccubusVisit\IncidentWorker_SuccubusVisit.cs" />
     <Compile Include="Genes\Life_Force\Events\SuccubusVisit\LordJob_SuccubusVisit.cs" />
     <Compile Include="Genes\Patches\PatchLitteredBirth.cs" />
-    <Compile Include="Common\Patches\PatchPregnancyHelper.cs" />
     <Compile Include="DefOfs\GeneDefOf.cs" />
     <Compile Include="Genes\Breeding\Genes\Gene_MechBreeder.cs" />
     <Compile Include="Genes\Breeding\Patches\PatchMechBirth.cs" />
@@ -175,7 +174,6 @@
     <Compile Include="Genes\Patches\Patch_eltoro_streching.cs" />
     <Compile Include="Genes\Patch_AddNotifyOnGeneration.cs" />
     <Compile Include="Genes\Quirks\Defs\QirkExtension.cs" />
-    <Compile Include="Genes\Quirks\QuirkPatcher.cs" />
     <Compile Include="Genes\Reproduction\Gene_NoSexNeed.cs" />
     <Compile Include="Genes\Special\Abilities\CompAbilityEffect_CocoonWeaver.cs" />
     <Compile Include="Genes\Special\Abilities\CompProperties_AbilityCocoonWeaver.cs" />
@@ -220,10 +218,6 @@
       <HintPath>..\..\..\..\Rimworld_Clients\RimWorld-1.6-Debug\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="LLStretcher">
-      <HintPath>..\..\..\..\Mods\rjw-elt-stretching\Assemblies\LLStretcher.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="RJW">
       <HintPath>..\..\..\..\Mods\rjw\1.6\Assemblies\RJW.dll</HintPath>
       <Private>False</Private>
@@ -249,8 +243,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Genes\Life_Force\Interactions\SuccubusTailjob\" />
-    <Folder Include="Interactions\SuccubusTailjob\" />
   </ItemGroup>
   <ItemGroup>
     <WCFMetadata Include="Connected Services\" />

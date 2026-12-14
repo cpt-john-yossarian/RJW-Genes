@@ -46,7 +46,7 @@ namespace RJW_Genes
 				if (this.pawn.interactions.TryInteractWith(this.Target, ThoughtDefOf.rjw_genes_flirt))
 				{
 					Need_Sex need_Sex = this.Target.needs.TryGetNeed<Need_Sex>();
-					need_Sex.CurLevel += -0.01f;
+					if (need_Sex != null) need_Sex.CurLevel += -0.01f;
 				}
 			});
 		}

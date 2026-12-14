@@ -31,7 +31,7 @@ namespace RJW_Genes
         {
             base.TickInterval(delta);
 
-            if (pawn.IsHashIntervalTick(event_interval,delta) && (new Random()).NextDouble() < event_chance)
+            if (pawn.IsHashIntervalTick(event_interval,delta) && Rand.Value < event_chance)
             {
                 ModLog.Debug($"Firing Gene_FluctualSexualNeed for {pawn}");
                 ApplyFluctualSexNeedEffect(pawn);

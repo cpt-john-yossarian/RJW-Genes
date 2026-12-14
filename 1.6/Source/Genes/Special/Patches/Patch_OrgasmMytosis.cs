@@ -29,18 +29,13 @@ namespace RJW_Genes
         public static void Postfix(JobDriver_Sex __instance)
 		{
 			Pawn orgasmingPawn = __instance.pawn;
-            bool hasPollutedMytosis = false;
 
             if (orgasmingPawn == null || orgasmingPawn.genes == null) { return; }
 
-            if ((GeneUtility.HasGeneNullCheck(orgasmingPawn, GeneDefOf.rjw_genes_sexual_mytosis) || hasPollutedMytosis) && ! orgasmingPawn.health.hediffSet.HasHediff(HediffDefOf.rjw_genes_mytosis_shock_hediff))
+            if (GeneUtility.HasGeneNullCheck(orgasmingPawn, GeneDefOf.rjw_genes_sexual_mytosis) && ! orgasmingPawn.health.hediffSet.HasHediff(HediffDefOf.rjw_genes_mytosis_shock_hediff))
 			{
 				var mytosisHediff = GetOrgasmMytosisHediff(orgasmingPawn);
 				mytosisHediff.Severity += SEVERITY_INCREASE_PER_ORGASM;
-                if(hasPollutedMytosis && orgasmingPawn.Spawned && GridsUtility.IsPolluted(orgasmingPawn.Position, orgasmingPawn.Map))
-                {
-                    mytosisHediff.Severity -= SEVERITY_INCREASE_PER_ORGASM;
-                }
 
 				if (mytosisHediff.Severity >= 1.0)
                 {
@@ -105,7 +100,8 @@ namespace RJW_Genes
                 relationWithExtraPawnChanceFactor: 0,
                 forbidAnyTitle: true,
                 forceNoBackstory: true,
-                fixedGender: toMultiply.gender
+                fixedGender: toMultiply.gender,
+                fixedIdeo: toMultiply.Ideo
                 );
 
             /*
@@ -118,17 +114,23 @@ namespace RJW_Genes
             
 
             copy.gender = toMultiply.gender;
-            copy.ageTracker = toMultiply.ageTracker;
+            // Every tracker stays the clone's own, only the values are copied. Sharing one links both pawns.
+            copy.ageTracker.AgeBiologicalTicks = toMultiply.ageTracker.AgeBiologicalTicks;
+            copy.ageTracker.AgeChronologicalTicks = toMultiply.ageTracker.AgeChronologicalTicks;
             copy.Name = CreateCloneName(toMultiply,2);
 
             copy.health = CopyRelevantHediffs(copy, toMultiply);
+            // Before the genes, as they add their own traits
+            CopyBackstoryAndTraits(copy, toMultiply.story);
             copy.genes = CopyGeneTracker(copy,toMultiply.genes);
 
-            copy.ideo = toMultiply.ideo;
             copy.records = new Pawn_RecordsTracker(copy);
 
-            copy.relations = toMultiply.relations;
-            copy.skills = CopySkillTracker(copy,toMultiply.skills);
+            // Same parents, so original and clone are siblings. Lovers and friends stay with the original.
+            foreach (DirectPawnRelation relation in toMultiply.relations.DirectRelations)
+                if (relation.def == PawnRelationDefOf.Parent)
+                    copy.relations.AddDirectRelation(relation.def, relation.otherPawn);
+            CopySkills(copy, toMultiply.skills);
 
             copy.equipment.DestroyAllEquipment();
             copy.apparel.DestroyAll();
@@ -148,10 +150,12 @@ namespace RJW_Genes
 
 
             copy.style = CopyStyleTracker(copy, toMultiply.style);
-            copy.story = CopyStoryTracker(copy, toMultiply.story);
+            CopyAppearance(copy.story, toMultiply.story);
 
             copy.genes.xenotypeName = toMultiply.genes.xenotypeName;
             copy.story.favoriteColor = toMultiply.story.favoriteColor;
+            copy.Notify_DisabledWorkTypesChanged();
+            copy.Drawer.renderer.SetAllGraphicsDirty();
 
             Find.LetterStack.ReceiveLetter("Orgasmic Mytosis", $"{toMultiply.NameShortColored} performed mytosis on orgasm! The pawn and its clone entered a regenerative state.",
                 RimWorld.LetterDefOf.NeutralEvent, copy);
@@ -197,34 +201,39 @@ namespace RJW_Genes
             return tracker;
         }
 
-        private static Pawn_StoryTracker CopyStoryTracker(Pawn toCopyTo, Pawn_StoryTracker toCopyFrom)
+        private static void CopyBackstoryAndTraits(Pawn copy, Pawn_StoryTracker original)
         {
-            var tracker = new Pawn_StoryTracker(toCopyTo);
+            copy.story.Childhood = original.Childhood;
+            copy.story.Adulthood = original.Adulthood;
 
-            tracker.Childhood = toCopyFrom.Childhood;
-            tracker.Adulthood = toCopyFrom.Adulthood;
-
-            tracker.headType = toCopyFrom.headType;
-            tracker.bodyType = toCopyFrom.bodyType;
-            tracker.hairDef = toCopyFrom.hairDef;
-            tracker.furDef = toCopyFrom.furDef;
-
-            tracker.traits = toCopyFrom.traits;
-
-            tracker.skinColorOverride = toCopyFrom.skinColorOverride;
-            tracker.HairColor = toCopyFrom.HairColor;
-
-
-            return tracker;
+            copy.story.traits.allTraits.Clear();
+            foreach (Trait trait in original.traits.allTraits)
+                if (trait.sourceGene == null)
+                    copy.story.traits.GainTrait(new Trait(trait.def, trait.Degree, trait.ScenForced));
         }
 
-        private static Pawn_SkillTracker CopySkillTracker(Pawn toCopyTo, Pawn_SkillTracker toCopyFrom)
+        private static void CopyAppearance(Pawn_StoryTracker copy, Pawn_StoryTracker original)
         {
-            var tracker = new Pawn_SkillTracker(toCopyTo);
+            copy.headType = original.headType;
+            copy.bodyType = original.bodyType;
+            copy.hairDef = original.hairDef;
+            copy.furDef = original.furDef;
+            copy.SkinColorBase = original.SkinColorBase;
+            copy.skinColorOverride = original.skinColorOverride;
+            copy.HairColor = original.HairColor;
+        }
 
-            tracker.skills = toCopyFrom.skills;
-
-            return tracker;
+        private static void CopySkills(Pawn copy, Pawn_SkillTracker original)
+        {
+            copy.skills.skills.Clear();
+            foreach (SkillRecord skill in original.skills)
+                copy.skills.skills.Add(new SkillRecord(copy, skill.def)
+                {
+                    levelInt = skill.levelInt,
+                    passion = skill.passion,
+                    xpSinceLastLevel = skill.xpSinceLastLevel,
+                    xpSinceMidnight = skill.xpSinceMidnight
+                });
         }
 
         private static Pawn_HealthTracker CopyRelevantHediffs(Pawn toCopyTo, Pawn copiedFrom)

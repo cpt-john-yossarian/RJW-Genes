@@ -16,13 +16,12 @@ namespace RJW_Genes.Genes.Patches
 	[HarmonyPatch(typeof(xxx), nameof(xxx.can_rape))]
     public class Patch_Asexual_CanRape
     {
-        public static bool PostFix(Pawn pawn, ref bool __result)
+        public static void Postfix(Pawn pawn, ref bool __result)
         {
             if (pawn != null && pawn.genes != null && pawn.genes.HasActiveGene(GeneDefOf.rjw_genes_no_sex_need))
             {
                 __result = false;
             }
-            return __result;
         }
     }
 }

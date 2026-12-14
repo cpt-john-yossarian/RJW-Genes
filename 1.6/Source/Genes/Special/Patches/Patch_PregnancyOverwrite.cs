@@ -78,7 +78,7 @@ namespace RJW_Genes
             float chance = chanceExt != null ? chanceExt.chance : 0.25f;
             float replacerFert = replacer.GetStatValueForPawn(StatDefOf.Fertility, replacer);
             chance *=  replacerFert ;
-            double roll = (new Random()).NextDouble();
+            float roll = Rand.Value;
             if (roll < chance)
             {
                 ModLog.Debug($"Pregnancy-Overwrite for {replacer} and {pregnant}.");
@@ -88,12 +88,13 @@ namespace RJW_Genes
 
                 PregnancyHelper.StartVanillaPregnancy(pregnant, replacer);
                 Hediff replacementPregnancyHediff = PregnancyUtility.GetPregnancyHediff(pregnant);
-                replacementPregnancyHediff.Severity = gestationProgress;
+                if (replacementPregnancyHediff != null)
+                    replacementPregnancyHediff.Severity = gestationProgress;
 
                 FactionUtility.HandleFactionGoodWillPenalties(replacer, pregnant, "rjw_genes_GoodwillChangedReason_OverwritePregnancy", FACTION_GOODWILL_CHANGE);
             } else
             {
-                ModLog.Debug($"Did not Pregnancy-Overwrite for {replacer} and {pregnant}. Failed: Rolled {roll} <({chanceExt.chance}[XML-Chance] x {replacerFert} [Fert:{replacer}])");
+                ModLog.Debug($"Did not Pregnancy-Overwrite for {replacer} and {pregnant}. Failed: Rolled {roll}, needed below {chance} (includes fertility {replacerFert} of {replacer})");
             }
         }
 

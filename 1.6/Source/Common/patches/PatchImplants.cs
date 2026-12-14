@@ -19,7 +19,6 @@ namespace RJW_Genes
         public static readonly ThoughtDef bloodlustStoleSomeLovin = DefDatabase<ThoughtDef>.GetNamed("BloodlustStoleSomeLovin");
         public static readonly TraitDef rapist = DefDatabase<TraitDef>.GetNamed("Rapist");
 
-        static Dictionary<string, LaborState> laborStateMap = new Dictionary<string, LaborState>();
         static public void would_rape_PostFix(ref bool __result, Pawn rapist)
         {
             if (rapist.health.hediffSet.HasHediff(HediffDef.Named("LimbicStimulator")))

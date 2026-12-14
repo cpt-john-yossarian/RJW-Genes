@@ -32,7 +32,6 @@ This mod adds genes related and based on RJW to Rimworld.
 
 So if you want to change / add a gene about shrinking cocks you were to go: `Genes -> GenitaliaSize -> Defs`. 
 
-## Older Versions 
+## Older Versions
 
-For `Rimworld 1.4` there is a frozen version of `RJW-Genes 1.3.3` provided. 
-This was the last version before the Rimworld-Anomaly release. 
+This fork supports RimWorld 1.6 and 1.7 only.

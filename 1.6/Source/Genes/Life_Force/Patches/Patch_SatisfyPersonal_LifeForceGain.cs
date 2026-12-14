@@ -127,38 +127,10 @@ namespace RJW_Genes
 
 			multiplier *= absorb_percentage;
 			//Currently taking the sum of all penises, maybe I should just consider one at random
-			float valuechange = TotalFertilinAmount(props, multiplier);
-
-			if (props.partner.IsAnimal())
-            {
-				if (RJW_Genes_Settings.rjw_genes_detailed_debug)
-					ModLog.Message($"Fertilin-Source of {props.pawn.Name} was an Animal, Fertilin-Gain is being adjusted by {RJW_Genes_Settings.rjw_genes_fertilin_from_animals_factor}%");
-				valuechange *= RJW_Genes_Settings.rjw_genes_fertilin_from_animals_factor;
-            }
+			float total_fluid = FluidUtility.GetTotalFluidAmount(props.pawn) / 100;
+			float valuechange = GeneRules.FertilinGain(total_fluid, multiplier, props.pawn.IsAnimal(), RJW_Genes_Settings.rjw_genes_fertilin_from_animals_factor);
 
 			GeneUtility.OffsetLifeForce(GeneUtility.GetLifeForceGene(props.partner), valuechange);
-		}
-
-		public static float TotalFertilinAmount(SexProps props, float multiplier)
-        {
-			float total_fluid = FluidUtility.GetTotalFluidAmount(props.pawn) / 100;
-
-
-            //TODO
-            //1.6 QUIRK subsystem disabled.
-            /*
-			//More in the tank means more to give
-			if (props.pawn.Has(Quirk.Messy))
-			{
-				total_fluid *= 2;
-			}
-			*/
-            if (props.pawn.RaceProps.Animal)
-            {
-				total_fluid *= 0.1f; //Should make this settable in settings
-            }
-
-			return total_fluid;
 		}
 
 		/// <summary>

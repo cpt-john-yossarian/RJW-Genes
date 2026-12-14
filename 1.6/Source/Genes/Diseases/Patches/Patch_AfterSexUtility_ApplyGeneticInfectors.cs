@@ -51,7 +51,7 @@ namespace RJW_Genes
                     if (DiseaseHelper.IsImmuneAgainstGeneticDisease(partner, diseaseGeneDef)) 
                         continue;
 
-                    if ((new Random()).NextDouble() < application_chance)
+                    if (Rand.Value < application_chance)
                     {
                         partner.genes.AddGene(diseaseGeneDef, !RJW_Genes_Settings.rjw_genes_genetic_disease_as_endogenes);
                         FactionUtility.HandleFactionGoodWillPenalties(infector, partner, "rjw_genes_GoodwillChangedReason_infected_with_disease",FACTION_GOODWILL_CHANGE);
