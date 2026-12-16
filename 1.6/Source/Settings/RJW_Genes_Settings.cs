@@ -64,6 +64,10 @@ namespace RJW_Genes
             listing_Standard.CheckboxLabeled("rjw_genes_settings_generous_donor_cheatmode_key".Translate(), ref rjw_genes_generous_donor_cheatmode, "rjw_genes_settings_generous_donor_cheatmode_explanation".Translate(), 0f, 1f);
             listing_Standard.Gap(5f);
             listing_Standard.CheckboxLabeled("rjw_genes_settings_detailed_debug_key".Translate(), ref rjw_genes_detailed_debug, "rjw_genes_settings_detailed_debug_explanation".Translate(), 0f, 1f);
+
+            listing_Standard.Gap(12f);
+            if (listing_Standard.ButtonText("rjw_genes_settings_reset_key".Translate()))
+                Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation("rjw_genes_settings_reset_confirm".Translate(), ResetToDefaults, destructive: true));
             listing_Standard.End();
         }
 
@@ -88,21 +92,45 @@ namespace RJW_Genes
 
         }
 
-        public static bool rjw_genes_detailed_debug = false;
-        public static float rjw_genes_fertilin_from_animals_factor = 0.1f;
-        public static float rjw_genes_resizing_age = 20;
-        public static bool regretStealingLovinThoughtDisabled = false;
-        public static bool animalMatingPulseCheckForGenitals = true;
+        public static bool rjw_genes_detailed_debug;
+        public static float rjw_genes_fertilin_from_animals_factor;
+        public static float rjw_genes_resizing_age;
+        public static bool regretStealingLovinThoughtDisabled;
+        public static bool animalMatingPulseCheckForGenitals;
 
-        public static bool rjw_genes_sexdemon_visit = true;
-        public static bool rjw_genes_sexdemon_visit_groups = true;
-        public static bool rjw_genes_sexdemon_visit_succubi = true;
-        public static bool rjw_genes_sexdemon_visit_incubi = true;
+        public static bool rjw_genes_sexdemon_visit;
+        public static bool rjw_genes_sexdemon_visit_groups;
+        public static bool rjw_genes_sexdemon_visit_succubi;
+        public static bool rjw_genes_sexdemon_visit_incubi;
 
-        public static bool rjw_genes_genetic_disease_spread = true;
-        public static bool rjw_genes_genetic_disease_as_endogenes = true;
-        public static bool rjw_genes_genetic_disease_spread_only_on_penetrative_sex = false;
+        public static bool rjw_genes_genetic_disease_spread;
+        public static bool rjw_genes_genetic_disease_as_endogenes;
+        public static bool rjw_genes_genetic_disease_spread_only_on_penetrative_sex;
 
-        public static bool rjw_genes_generous_donor_cheatmode = false;
+        public static bool rjw_genes_generous_donor_cheatmode;
+
+        // The only place the defaults live: a fresh install and "Reset to defaults" both come from here.
+        static RJW_Genes_Settings() => ResetToDefaults();
+
+        /// <summary>Every setting is read live, so the new values apply at once.</summary>
+        public static void ResetToDefaults()
+        {
+            rjw_genes_detailed_debug = false;
+            rjw_genes_fertilin_from_animals_factor = 0.1f;
+            rjw_genes_resizing_age = 20;
+            regretStealingLovinThoughtDisabled = false;
+            animalMatingPulseCheckForGenitals = true;
+
+            rjw_genes_sexdemon_visit = true;
+            rjw_genes_sexdemon_visit_groups = true;
+            rjw_genes_sexdemon_visit_succubi = true;
+            rjw_genes_sexdemon_visit_incubi = true;
+
+            rjw_genes_genetic_disease_spread = true;
+            rjw_genes_genetic_disease_as_endogenes = true;
+            rjw_genes_genetic_disease_spread_only_on_penetrative_sex = false;
+
+            rjw_genes_generous_donor_cheatmode = false;
+        }
     }
 }

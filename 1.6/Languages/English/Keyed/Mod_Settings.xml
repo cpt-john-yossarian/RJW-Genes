@@ -35,4 +35,8 @@
 
     <rjw_genes_settings_detailed_debug_key>detailed-debug</rjw_genes_settings_detailed_debug_key>
     <rjw_genes_settings_detailed_debug_explanation>Adds detailed information to the log about interactions and genes.</rjw_genes_settings_detailed_debug_explanation>
+    <!-- SUGGESTED TEXT -->
+    <rjw_genes_settings_reset_key>Reset to defaults</rjw_genes_settings_reset_key>
+    <!-- SUGGESTED TEXT -->
+    <rjw_genes_settings_reset_confirm>Reset all RJW Genes settings on this page to their default values?</rjw_genes_settings_reset_confirm>
 </LanguageData>
