@@ -243,49 +243,38 @@ namespace RJW_Genes
             // Step 0: Remove everything, Reset 
             tracker.RemoveAllHediffs();
             tracker.Reset();
-            // Step 1: Copy ALL Hediffs 
+            // Step 1: Copy the hediffs, following the game's GameComponent_PawnDuplicator.CopyHediffs
+            bool sameBody = toCopyTo.RaceProps.body == copiedFrom.RaceProps.body;
             foreach (Hediff hed in toCopyFrom.hediffSet.hediffs)
             {
-                // DevNote: There were a lot of issues around bodyparts: 
-                // Some Hediffs really need to know their  bodypart, e.g. an implanted arm can either be left or right. 
-                // Ignoring this will lead to many errors, mostly around nullpointers.
-
                 // Issue #130: LoveThrall is a strange Hediff that has a lot of background logic, we skip it 
-                if (hed.def.defName == "Hediff_LoveThrall")
+                if (hed.def.defName == "Hediff_LoveThrall" || !hed.def.duplicationAllowed)
                     continue;
 
-                // Issue #184: Copying Pregnancies is super bad, so we do not touch pregnancies
-                if (hed.def.defName == RimWorld.HediffDefOf.Pregnant.defName)
+                // Issue #184: Copying Pregnancies is super bad, so we do not touch pregnancies (RJW's, the game's) or labor
+                if (hed is Hediff_BasePregnancy || hed is HediffWithParents)
                     continue;
-                if (PregnancyUtility.GetPregnancyHediff(copiedFrom) != null)
-                    if (PregnancyUtility.GetPregnancyHediff(copiedFrom) == hed)
+
+                // The clone grows a natural part instead of a bionic one. Injuries and missing sub-parts
+                // of the bionic are skipped too, they could destroy the natural part (e.g. a heart).
+                if (IsBionicPart(hed) || (!hed.def.keepOnBodyPartRestoration && IsOnBionicPart(hed.Part, toCopyFrom.hediffSet)))
+                    continue;
+
+                BodyPartRecord part = hed.Part;
+                if (part != null)
+                {
+                    if (!sameBody)
+                        part = toCopyTo.RaceProps.body.AllParts.Find(bpr => bpr.def == hed.Part.def);
+                    if (part == null || !tracker.hediffSet.HasBodyPart(part))
                         continue;
-
-                BodyPartRecord originalBPR = hed.Part;
-                if (originalBPR != null) { 
-                    BodyPartRecord copyBPR = toCopyTo.RaceProps?.body.AllParts.Find(bpr => bpr.def == originalBPR.def);
-                    if (copyBPR != null && !copyBPR.IsMissingForPawn(toCopyTo)) { 
-                        Hediff copiedHediff = HediffMaker.MakeHediff(hed.def, toCopyTo, copyBPR);
-                        tracker.AddHediff(copiedHediff);
-                    }
-                } else
-                {
-                    Hediff copiedHediff = HediffMaker.MakeHediff(hed.def, toCopyTo);
-                    tracker.AddHediff(copiedHediff);
                 }
-            }
-            // Step 2: Remove all Artifical Parts
-            List<Hediff> hediffsToRemove = new List<Hediff>();
-            foreach (Hediff hed in tracker.hediffSet.hediffs)
-            {
-                if (hed is Hediff_AddedPart && ((Hediff_AddedPart)hed).def.countsAsAddedPartOrImplant)
-                {
-                    hediffsToRemove.Add(hed);
-                }
-            }
-            tracker.hediffSet.hediffs.RemoveAll(x => hediffsToRemove.Contains(x));
 
-            // Step 3: Tend issues from Removal
+                Hediff copiedHediff = HediffMaker.MakeHediff(hed.def, toCopyTo, part);
+                copiedHediff.CopyFrom(hed);
+                tracker.hediffSet.AddDirect(copiedHediff);
+            }
+
+            // Step 2: Tend bleeding wounds
             foreach (Hediff copiedHediff in tracker.hediffSet.hediffs)
             {
                 if (copiedHediff.Bleeding)
@@ -293,6 +282,16 @@ namespace RJW_Genes
             }
             
             return tracker;
+        }
+
+        private static bool IsBionicPart(Hediff hed) => hed is Hediff_AddedPart && !hed.def.organicAddedBodypart;
+
+        private static bool IsOnBionicPart(BodyPartRecord part, HediffSet hediffSet)
+        {
+            for (; part != null; part = part.parent)
+                if (hediffSet.hediffs.Any(hed => hed.Part == part && IsBionicPart(hed)))
+                    return true;
+            return false;
         }
 
         private static Pawn_StyleTracker CopyStyleTracker(Pawn toCopyTo, Pawn_StyleTracker toCopyFrom)

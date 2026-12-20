@@ -14,6 +14,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 ### Fixes
 - Half-siblings no longer count as full siblings.
 - Orgasmic Mytosis: the clone has its own age, skills, traits, ideology and relations. It shares the parents of the original, so the two are siblings.
+- Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.
 - The asexual and blocked-masturbation patches now run.
 - Size Blinded only affects pawns with the gene.
 - Seduce and Cock Eater no longer fail on pawns without a mood (animals).
