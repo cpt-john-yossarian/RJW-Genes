@@ -126,6 +126,7 @@
     <Compile Include="Genes\GenitaliaSize\Genes\Gene_BigMaleGenitalia.cs" />
     <Compile Include="Genes\GenitaliaSize\Patch_ResizingOnAdulthood.cs" />
     <Compile Include="Genes\GenitaliaSize\SizeAdjuster.cs" />
+    <Compile Include="Genes\GenitaliaSize\Patch_CopyPartSizes.cs" />
     <Compile Include="Genes\Genitalia\Gene_GenitaliaType.cs" />
     <Compile Include="Genes\Genitalia\Defs\GenitaliaTypeExtension.cs" />
     <Compile Include="Genes\Genitalia\GenitaliaChanger.cs" />

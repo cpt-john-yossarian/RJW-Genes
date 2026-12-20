@@ -119,10 +119,12 @@ namespace RJW_Genes
             copy.ageTracker.AgeChronologicalTicks = toMultiply.ageTracker.AgeChronologicalTicks;
             copy.Name = CreateCloneName(toMultiply,2);
 
-            copy.health = CopyRelevantHediffs(copy, toMultiply);
             // Before the genes, as they add their own traits
             CopyBackstoryAndTraits(copy, toMultiply.story);
             copy.genes = CopyGeneTracker(copy,toMultiply.genes);
+            // After the genes, as they change parts and add hediffs. The game's Duplicate uses the same order.
+            copy.health = CopyRelevantHediffs(copy, toMultiply);
+            Patch_CopyPartSizes.CopyResizingState(toMultiply, copy);
 
             copy.records = new Pawn_RecordsTracker(copy);
 
