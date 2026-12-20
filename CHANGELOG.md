@@ -17,6 +17,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.
 - Orgasmic Mytosis and the game's pawn duplication keep the sizes and fluids of RJW parts (adults only). Before, the copy got new random ones.
 - The asexual and blocked-masturbation patches now run.
+- Disease carriers can pass on infector genes that spread themselves, such as Infective insatiability (RJW Unleashed Traits).
 - Size Blinded only affects pawns with the gene.
 - Seduce and Cock Eater no longer fail on pawns without a mood (animals).
 - The sexdemon visit setting now turns the event off.

@@ -189,13 +189,13 @@ namespace RJW_Genes
 
         public static float LookupDiseaseInfectionChance(GeneDef geneDef)
         {
-            if (IsGeneticDiseaseGene(geneDef))
-            {
-                GeneticDiseaseExtension diseaseExt = geneDef.GetModExtension<GeneticDiseaseExtension>();
-                return diseaseExt != null ? diseaseExt.infectionChance : 0.0f;
-            }
-            else
-                return 0.0f;
+            if (geneDef == null) return 0.0f;
+
+            GeneticDiseaseExtension diseaseExt = geneDef.GetModExtension<GeneticDiseaseExtension>();
+            if (diseaseExt != null) return diseaseExt.infectionChance;
+
+            // Carriers can also store infector genes that spread themselves (e.g. Infective insatiability).
+            return geneDef.GetModExtension<GeneticInfectorExtension>()?.infectionChance ?? 0.0f;
         }
 
 
