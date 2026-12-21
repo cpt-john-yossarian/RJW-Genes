@@ -20,6 +20,7 @@ namespace RJW_Genes
             harmony.Unpatch(RJW_Pregnancy_Tick_Prefixes, HarmonyPatchType.Prefix, "rjw");
 
             harmony.PatchAll();
+            Patch_CharacterDevelopment_WantFilter.TurnOn();
             if (ModsConfig.BiotechActive)
             {
                 harmony.Patch(typeof(SexUtility).GetMethod("ProcessSex"), new HarmonyMethod(typeof(LustFeeding), "Postfix", null));

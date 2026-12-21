@@ -17,4 +17,6 @@
 
 	<rjw_genes_succubus_joins_letter_label>Guest Joins</rjw_genes_succubus_joins_letter_label>
 	<rjw_genes_succubus_joins_letter_description>{0} enjoys it here and has decided to stay.</rjw_genes_succubus_joins_letter_description>
+	<!-- Karma and Reputation shows KR_Reason_ + the reason in its history. SUGGESTED TEXT -->
+	<KR_Reason_organ_harvest_rjw_genes_cock_eaten>Bit off and ate a cock</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
 </LanguageData>

@@ -38,6 +38,10 @@ static class Program
         Check(GeneRules.FertilinGain(2f, 0f, false, 0.1f) == 0f, "drained donor gives nothing");
         Check(GeneRules.FertilinGain(2f, 0.5f, true, 3f) == 3f, "animal setting is used");
 
+        Check(GeneRules.PersonalityFactor(0f, 5) == 1f, "average personality changes nothing");
+        Check(Math.Abs(GeneRules.PersonalityFactor(5f, 5) - 1.25f) < 0.001f, "most willing personality: x1.25");
+        Check(Math.Abs(GeneRules.PersonalityFactor(-6f, 6) - 0.8f) < 0.001f, "least willing personality: x0.8");
+
         Console.WriteLine(failed == 0 ? "All passed" : failed + " failed");
         return failed;
     }

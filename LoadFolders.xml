@@ -19,6 +19,7 @@
 		<li IfModActive="ASMR.RJW.RaceSupport">1.6/Mods/RaceSupport</li>
 		<li IfModActive="rjw.quirks">1.6/Mods/RJWQuirks</li>
 		<li IfModActive="rjw.unleashed.quirks">1.6/Mods/UnleashedQuirks</li>
+		<li IfModActive="ferny.characterdevelopment">1.6/Mods/CharacterDevelopment</li>
 	</v1.6>
 	<v1.7>
 		<li>1.6</li>
@@ -42,5 +43,6 @@
 		<li IfModActive="rjw.quirks">1.6/Mods/RJWQuirks</li>
 		<li IfModActive="rjw.quirks">1.7/Mods/RJWQuirks</li>
 		<li IfModActive="rjw.unleashed.quirks">1.6/Mods/UnleashedQuirks</li>
+		<li IfModActive="ferny.characterdevelopment">1.6/Mods/CharacterDevelopment</li>
 	</v1.7>	
 </loadFolders>

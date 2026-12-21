@@ -8,6 +8,10 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - With RJW Quirks: some genes give a fitting quirk while active (hardwired progenity: Impregnation fetish, insect breeder: Chitin lover, mechbreeder: Robot lover, cum eater: Cumslut, naked prowess: Exhibitionist, fertile anus: Buttslut). The quirk goes when the gene does, unless the pawn had it already.
 - With RJW Unleashed Quirks: four new genes, receptive (Passive), dominant mount (Active), youth seeker (Prefers younger) and elder seeker (Prefers older). Sexual age drain gives Prefers younger and youth fountain gives Prefers older.
 
+- With Karma & Reputation: biting off a person's cock with the cock eater ability costs 40 karma (75 if the victim dies of it), like a forced organ harvest there.
+- With Rimpsyche: the target's personality changes the chance that a seduction for a quickie works, x0.8 to x1.25. Spontaneous, playful and open pawns say yes more often; modest and disciplined ones less, and loyal ones too when they have another partner.
+- With Character Development and Cumpilation: the want "swallow some cum". Only for pawns of 18 or older with the cum eater gene, the likes cumflation trait, the Cumslut quirk (RJW Quirks) or nymphomania.
+
 ### Balance Changes
 - Fertilin gain now uses the ejected share (10-40%) and the drained state of the donor. Before, every act gave the full amount.
 - The "Fertilin-Gain from Animals" setting now works. Before, it was always 10%.

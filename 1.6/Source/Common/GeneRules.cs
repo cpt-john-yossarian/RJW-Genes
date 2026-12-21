@@ -27,5 +27,11 @@ namespace RJW_Genes
         {
             return totalFluid * multiplier * (donorIsAnimal ? animalFactor : 1f);
         }
+
+        /// <summary>1.25 to the power of the average leaning: x0.8 (all -1) to x1.25 (all +1), 1 in the middle.</summary>
+        public static float PersonalityFactor(float sumOfLeanings, int count)
+        {
+            return (float)System.Math.Pow(1.25, sumOfLeanings / count);
+        }
     }
 }

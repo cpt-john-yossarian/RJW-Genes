@@ -1,5 +1,6 @@
 using HarmonyLib;
 using RJW_Genes;
+using RJWQuirks;
 using Verse;
 
 namespace RJW_Genes_Quirks
@@ -17,6 +18,9 @@ namespace RJW_Genes_Quirks
             Log.Message("[RJW Genes] RJW Quirks detected, installing quirk patches...");
             new Harmony("rjw_genes_QuirksPatcher").PatchAll(typeof(QuirksLoader).Assembly);
             GeneQuirkLinks.Build();
+            QuirkDef cumslut = DefDatabase<QuirkDef>.GetNamedSilentFail("Cumslut");
+            if (cumslut != null)
+                Patch_CharacterDevelopment_WantFilter.HasCumQuirk = p => p.GetQuirks()?.HasQuirk(cumslut) == true;
         }
     }
 }

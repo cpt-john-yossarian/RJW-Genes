@@ -55,6 +55,7 @@ namespace RJW_Genes
 						CockBittenPawn.TakeDamage(new DamageInfo(DamageDefOf.Bite, 99999f, 999f, hitPart: Genital_Helper.get_genitalsBPR(CockBittenPawn)));
 						//CockBittenPawn.health.RemoveHediff(part);
 						CockBittenPawn.needs?.mood?.thoughts.memories.TryGainMemory(ThoughtDefOf.rjw_genes_cock_eaten, CockBittenPawn, null);
+						KarmaCompat.CockEaten(CockBiter, CockBittenPawn);
 
 						//Only one penis at the time
 						break; 

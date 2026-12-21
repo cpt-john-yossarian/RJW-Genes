@@ -34,6 +34,7 @@
     <Compile Include="../Common/Helpers/FactionUtility.cs" />
     <Compile Include="../Common/Helpers/LaborState.cs" />
     <Compile Include="../Common/Helpers/MapUtility.cs" />
+    <Compile Include="../Common/Helpers/OptionalMods.cs" />
     <Compile Include="../Common/ModLog.cs" />
     <Compile Include="../Common/Defs/TickIntervalExtension.cs" />
     <Compile Include="../Common/Patches/PatchImplants.cs" />

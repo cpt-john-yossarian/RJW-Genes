@@ -100,7 +100,7 @@ namespace RJW_Genes
 					}		
 				}
 			}
-			return willingness;
+			return willingness * RimpsycheCompat.SeductionFactor(target, !loverelation && xxx.HasNonPolyPartner(target, false));
         }
 
 		public static float JoinChance(Pawn pawn ,Pawn target)

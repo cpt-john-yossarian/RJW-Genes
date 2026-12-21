@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Loaded only with Character Development (LoadFolders.xml). RJW_Genes.Patch_CharacterDevelopment_WantFilter decides who gets
+	it (18 or older only, and only pawns who like cum) and sets the real commonality (0.4), so 0 here is on purpose.
+-->
+<Defs>
+	<WantsAndQuirks.WantDef MayRequire="vegapnk.cumpilation">
+		<defName>rjw_genes_want_cum</defName>
+		<label>swallow some cum</label> <!-- SUGGESTED TEXT -->
+		<description>I've been craving the taste of cum. A few good mouthfuls should do it.</description> <!-- SUGGESTED TEXT -->
+		<iconPath>UI/WantIcons/Lovin</iconPath>
+		<reward>800</reward>
+		<commonality>0</commonality>
+		<workerClass>WantsAndQuirks.WantWorker_RecordChange</workerClass>
+		<targetRecord>Cumpilation_NumOfConsumedCum</targetRecord>
+		<countThreshold>3</countThreshold>
+	</WantsAndQuirks.WantDef>
+</Defs>
