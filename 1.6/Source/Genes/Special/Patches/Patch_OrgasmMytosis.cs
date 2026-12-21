@@ -128,11 +128,7 @@ namespace RJW_Genes
             // Ghouls and other mutants stay what they are, as in the game's Duplicate.
             if (toMultiply.mutant != null)
                 MutantUtility.SetPawnAsMutantInstantly(copy, toMultiply.mutant.Def, toMultiply.GetRotStage());
-            // RJW orientation can be set on its own (RimJobWorld sexuality setting), so copy it with the traits.
-            CompRJW originalRjw = toMultiply.TryGetComp<CompRJW>();
-            CompRJW copyRjw = copy.TryGetComp<CompRJW>();
-            if (originalRjw != null && copyRjw != null)
-                copyRjw.orientation = originalRjw.orientation;
+            Patch_CopyPartSizes.CopyOrientation(toMultiply, copy);
 
             copy.records = new Pawn_RecordsTracker(copy);
 

@@ -50,11 +50,27 @@ namespace RJW_Genes
                 if (original.genes.GenesListForReading.Find(x => x.def == gene.def) is Gene_GenitaliaResizingGene source)
                     gene.ResizingWasApplied = source.ResizingWasApplied;
         }
+
+        /// <summary>
+        /// RJW orientation can be set on its own (RimJobWorld sexuality setting), so a copy keeps it with the traits.
+        /// Designations (comfort, breeding) are not copied.
+        /// </summary>
+        public static void CopyOrientation(Pawn original, Pawn copy)
+        {
+            CompRJW from = original?.TryGetComp<CompRJW>();
+            CompRJW to = copy?.TryGetComp<CompRJW>();
+            if (from != null && to != null)
+                to.orientation = from.orientation;
+        }
     }
 
     [HarmonyPatch(typeof(GameComponent_PawnDuplicator), nameof(GameComponent_PawnDuplicator.Duplicate))]
     public static class Patch_Duplicate_ResizingState
     {
-        public static void Postfix(Pawn pawn, Pawn __result) => Patch_CopyPartSizes.CopyResizingState(pawn, __result);
+        public static void Postfix(Pawn pawn, Pawn __result)
+        {
+            Patch_CopyPartSizes.CopyResizingState(pawn, __result);
+            Patch_CopyPartSizes.CopyOrientation(pawn, __result);
+        }
     }
 }
