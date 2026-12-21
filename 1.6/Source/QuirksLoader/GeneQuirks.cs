@@ -101,22 +101,42 @@ namespace RJW_Genes_Quirks
         }
     }
 
-    /// <summary>Orgasmic Mytosis: the clone has exactly the original's quirks.</summary>
-    [HarmonyPatch(typeof(Patch_OrgasmMytosis), nameof(Patch_OrgasmMytosis.Multiply))]
-    public static class Patch_Mytosis_CopyQuirks
+    /// <summary>A copy of a pawn (mytosis, the game's Duplicate) has exactly the original's quirks.</summary>
+    public static class QuirkCopy
     {
-        public static void Postfix(Pawn toMultiply, Pawn __result)
+        /// <summary>Call after the copy's health was copied: that wiped the copy's own quirk hediffs.</summary>
+        public static void CopyQuirks(Pawn original, Pawn copy)
         {
-            ThingComp_QuirkTracker from = toMultiply?.GetQuirks();
-            ThingComp_QuirkTracker to = __result?.GetQuirks();
+            ThingComp_QuirkTracker from = original?.GetQuirks();
+            ThingComp_QuirkTracker to = copy?.GetQuirks();
             if (from == null || to == null) return;
 
-            // Set the list directly: the quirks' hediffs were already copied with the health.
+            // Set the list directly: TryAdd would refuse some and add the quirk hediffs a second time.
             List<Quirk> list = GeneQuirks.QuirkList(to);
             list.Clear();
             foreach (Quirk quirk in from.List)
-                list.Add(new Quirk(quirk.def, __result));
+            {
+                list.Add(new Quirk(quirk.def, copy));
+                // Usually copied with the health; a hediff that may not be duplicated is added here.
+                if (quirk.def.associatedHediffs != null)
+                    foreach (HediffDef hediff in quirk.def.associatedHediffs)
+                        if (!copy.health.hediffSet.HasHediff(hediff))
+                            copy.health.AddHediff(hediff);
+            }
             GeneQuirks.SetGranted(to, new List<QuirkDef>(GeneQuirks.Granted(from)));
         }
+    }
+
+    [HarmonyPatch(typeof(Patch_OrgasmMytosis), nameof(Patch_OrgasmMytosis.Multiply))]
+    public static class Patch_Mytosis_CopyQuirks
+    {
+        public static void Postfix(Pawn toMultiply, Pawn __result) => QuirkCopy.CopyQuirks(toMultiply, __result);
+    }
+
+    /// <summary>The game's pawn duplication (Anomaly): otherwise the copy gets random quirks.</summary>
+    [HarmonyPatch(typeof(GameComponent_PawnDuplicator), nameof(GameComponent_PawnDuplicator.Duplicate))]
+    public static class Patch_Duplicate_CopyQuirks
+    {
+        public static void Postfix(Pawn pawn, Pawn __result) => QuirkCopy.CopyQuirks(pawn, __result);
     }
 }

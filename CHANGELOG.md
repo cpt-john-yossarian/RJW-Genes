@@ -20,6 +20,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Orgasmic Mytosis: the clone has its own age, skills, traits, ideology and relations. It shares the parents of the original, so the two are siblings.
 - Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.
 - Orgasmic Mytosis and the game's pawn duplication keep the sizes and fluids of RJW parts (adults only). Before, the copy got new random ones.
+- With RJW Quirks: the game's pawn duplication (Anomaly) gives the copy the original's quirks instead of random ones.
 - Orgasmic Mytosis: the clone also gets the original's RJW Quirks quirks, RJW orientation, xenotype and icon, and mutant state (e.g. ghoul).
 - With RJW Quirks: genes that satisfy a quirk work again (for example fur genes for Fur lover, scale genes for Scale lover). The link was lost when quirks moved out of RJW.
 - The asexual and blocked-masturbation patches now run.
