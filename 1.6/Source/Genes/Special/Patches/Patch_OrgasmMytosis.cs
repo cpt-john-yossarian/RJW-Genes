@@ -125,6 +125,14 @@ namespace RJW_Genes
             // After the genes, as they change parts and add hediffs. The game's Duplicate uses the same order.
             copy.health = CopyRelevantHediffs(copy, toMultiply);
             Patch_CopyPartSizes.CopyResizingState(toMultiply, copy);
+            // Ghouls and other mutants stay what they are, as in the game's Duplicate.
+            if (toMultiply.mutant != null)
+                MutantUtility.SetPawnAsMutantInstantly(copy, toMultiply.mutant.Def, toMultiply.GetRotStage());
+            // RJW orientation can be set on its own (RimJobWorld sexuality setting), so copy it with the traits.
+            CompRJW originalRjw = toMultiply.TryGetComp<CompRJW>();
+            CompRJW copyRjw = copy.TryGetComp<CompRJW>();
+            if (originalRjw != null && copyRjw != null)
+                copyRjw.orientation = originalRjw.orientation;
 
             copy.records = new Pawn_RecordsTracker(copy);
 
@@ -154,7 +162,11 @@ namespace RJW_Genes
             copy.style = CopyStyleTracker(copy, toMultiply.style);
             CopyAppearance(copy.story, toMultiply.story);
 
+            // SetXenotypeDirect clears the name, so it goes first.
+            if (ModsConfig.BiotechActive)
+                copy.genes.SetXenotypeDirect(toMultiply.genes.Xenotype);
             copy.genes.xenotypeName = toMultiply.genes.xenotypeName;
+            copy.genes.iconDef = toMultiply.genes.iconDef;
             copy.story.favoriteColor = toMultiply.story.favoriteColor;
             copy.Notify_DisabledWorkTypesChanged();
             copy.Drawer.renderer.SetAllGraphicsDirty();

@@ -17,6 +17,8 @@
 		<li IfModActive="vanillaracesexpanded.android">1.6/Mods/Android</li>
 		<li IfModActive="VanillaExpanded.VGeneticsE">1.6/Mods/VE_Genetics</li>
 		<li IfModActive="ASMR.RJW.RaceSupport">1.6/Mods/RaceSupport</li>
+		<li IfModActive="rjw.quirks">1.6/Mods/RJWQuirks</li>
+		<li IfModActive="rjw.unleashed.quirks">1.6/Mods/UnleashedQuirks</li>
 	</v1.6>
 	<v1.7>
 		<li>1.6</li>
@@ -37,5 +39,8 @@
 		<li IfModActive="vanillaracesexpanded.android">1.6/Mods/Android</li>
 		<li IfModActive="VanillaExpanded.VGeneticsE">1.6/Mods/VE_Genetics</li>
 		<li IfModActive="ASMR.RJW.RaceSupport">1.6/Mods/RaceSupport</li>
+		<li IfModActive="rjw.quirks">1.6/Mods/RJWQuirks</li>
+		<li IfModActive="rjw.quirks">1.7/Mods/RJWQuirks</li>
+		<li IfModActive="rjw.unleashed.quirks">1.6/Mods/UnleashedQuirks</li>
 	</v1.7>	
 </loadFolders>

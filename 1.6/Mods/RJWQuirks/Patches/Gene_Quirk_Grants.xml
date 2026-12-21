@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Loaded only with RJW Quirks (rjw.quirks). These genes give a fitting RJW Quirks quirk while active (user, 2026-12-20). -->
+<Patch>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_hardwired_progenity"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>ImpregnationFetish</li></quirks>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_insectbreeder"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>ChitinLover</li></quirks>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_mechbreeder"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>RobotLover</li></quirks>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_cum_eater"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>Cumslut</li></quirks>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_naked_prowess"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>Exhibitionist</li></quirks>
+			</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_fertile_anus"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>Buttslut</li></quirks>
+			</li>
+		</value>
+	</Operation>
+</Patch>

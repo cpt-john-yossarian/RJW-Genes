@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Loaded only with RJW Unleashed Quirks (rjw.unleashed.quirks). User, 2026-12-20. -->
+<Patch>
+	<!-- Drains the youth of partners, so prefers partners younger than them. -->
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_sex_age_drain"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>PrefersYounger</li></quirks>
+			</li>
+		</value>
+	</Operation>
+	<!-- Gives youth to partners, so prefers partners older than them. -->
+	<Operation Class="PatchOperationAddModExtension">
+		<xpath>/Defs/GeneDef[defName="rjw_genes_youth_fountain"]</xpath>
+		<value>
+			<li Class="RJW_Genes.QuirkGrantExtension">
+				<quirks><li>PrefersOlder</li></quirks>
+			</li>
+		</value>
+	</Operation>
+</Patch>

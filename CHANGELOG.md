@@ -4,6 +4,10 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - RimWorld 1.4 and 1.5. This fork supports 1.6 and 1.7 only.
 - The "Size matters" setting (nothing read it) and code that was never used.
 
+### Added
+- With RJW Quirks: some genes give a fitting quirk while active (hardwired progenity: Impregnation fetish, insect breeder: Chitin lover, mechbreeder: Robot lover, cum eater: Cumslut, naked prowess: Exhibitionist, fertile anus: Buttslut). The quirk goes when the gene does, unless the pawn had it already.
+- With RJW Unleashed Quirks: four new genes, receptive (Passive), dominant mount (Active), youth seeker (Prefers younger) and elder seeker (Prefers older). Sexual age drain gives Prefers younger and youth fountain gives Prefers older.
+
 ### Balance Changes
 - Fertilin gain now uses the ejected share (10-40%) and the drained state of the donor. Before, every act gave the full amount.
 - The "Fertilin-Gain from Animals" setting now works. Before, it was always 10%.
@@ -16,6 +20,8 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Orgasmic Mytosis: the clone has its own age, skills, traits, ideology and relations. It shares the parents of the original, so the two are siblings.
 - Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.
 - Orgasmic Mytosis and the game's pawn duplication keep the sizes and fluids of RJW parts (adults only). Before, the copy got new random ones.
+- Orgasmic Mytosis: the clone also gets the original's RJW Quirks quirks, RJW orientation, xenotype and icon, and mutant state (e.g. ghoul).
+- With RJW Quirks: genes that satisfy a quirk work again (for example fur genes for Fur lover, scale genes for Scale lover). The link was lost when quirks moved out of RJW.
 - The asexual and blocked-masturbation patches now run.
 - Disease carriers can pass on infector genes that spread themselves, such as Infective insatiability (RJW Unleashed Traits).
 - Size Blinded only affects pawns with the gene.
