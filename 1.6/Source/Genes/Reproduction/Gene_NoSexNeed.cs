@@ -15,8 +15,6 @@ namespace RJW_Genes
             base.TickInterval(delta);
             if (!pawn.IsHashIntervalTick(3000,delta))
                 return;
-            if (!pawn.ageTracker.Adult)
-                return;
 
             if ((bool)(pawn?.genes?.HasActiveGene(GeneDefOf.rjw_genes_no_sex_need)))
             {

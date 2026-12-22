@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System.Runtime.CompilerServices;
+using System.Collections.Generic;
 using Verse;
 using RimWorld;
 
@@ -38,6 +39,7 @@ namespace RJW_Genes
         }
 
         // Creates an IEnumerable of all pawns which are closeby and in lineofsight, self and other pawns with aphrodisiac pheromones gene are skipped (to prevent loops).
+        [MethodImpl(MethodImplOptions.NoInlining)] // hook for RJW Adults Only
         private IEnumerable<Pawn> AffectedPawns(IntVec3 pos, Map map)
         {
             foreach (Pawn pawn in map.mapPawns.AllPawns)
@@ -52,9 +54,6 @@ namespace RJW_Genes
                     continue;
                 // Do nothing if pawn is carried 
                 if (pawn.CarriedBy != null)
-                    continue;
-                // Do nothing if Pawn is Baby or Child (#25)
-                if (!pawn.ageTracker.Adult)
                     continue;
                 // Sometimes things can happen if pawns de-spawn, are in Bed, or otherwise disappear (#183)
                 if (!pawn.Spawned)

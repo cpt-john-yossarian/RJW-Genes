@@ -1,4 +1,5 @@
-﻿using RimWorld;
+﻿using System.Runtime.CompilerServices;
+using RimWorld;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -14,16 +15,13 @@ namespace RJW_Genes
 
         public const int THRESHOLD_FOR_CHILDREN = 3;
 
+        [MethodImpl(MethodImplOptions.NoInlining)] // hook for RJW Adults Only
         public override bool Applies(StatRequest req)
         {
             if (req == null || req.Thing == null || !req.Thing.Spawned) return false;
 
             if (req.Thing is Pawn pawn)
             {
-                // Do nothing if Pawn is Baby or Child (#25)
-                if (!pawn.ageTracker.Adult)
-                    return false;
-
                 if (GeneUtility.HasGeneNullCheck(pawn, GeneDefOf.rjw_genes_hardwired_progenity))
                 {
                     // This "middle" Conditional Stat Affecter only fires if the other one does not apply

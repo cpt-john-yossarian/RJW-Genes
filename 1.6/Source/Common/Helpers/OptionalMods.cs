@@ -106,7 +106,7 @@ namespace RJW_Genes
         public static void Postfix(Def __instance, Pawn pawn, ref bool __result)
         {
             if (__result && __instance.defName == Want)
-                __result = pawn?.ageTracker?.AgeBiologicalYears >= 18 && LikesCum(pawn);
+                __result = pawn != null && LikesCum(pawn);
         }
 
         private static bool LikesCum(Pawn p) => HasCumQuirk(p) || xxx.is_nympho(p)

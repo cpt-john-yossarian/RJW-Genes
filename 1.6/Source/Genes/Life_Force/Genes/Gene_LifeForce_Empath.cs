@@ -1,4 +1,5 @@
-﻿using System.Collections.Generic;
+﻿using System.Runtime.CompilerServices;
+using System.Collections.Generic;
 using Verse;
 using RimWorld;
 
@@ -62,6 +63,7 @@ namespace RJW_Genes
         /// <param name="pos">The position of the empath on the map</param>
         /// <param name="map">The map the empath is on</param>
         /// <returns>A list of all pawns that are close enough for the empath to connect.</returns>
+        [MethodImpl(MethodImplOptions.NoInlining)] // hook for RJW Adults Only
         private IEnumerable<Pawn> AffectedPawns(IntVec3 pos, Map map)
         {
             foreach (Pawn pawn in map.mapPawns.AllPawns)
@@ -76,9 +78,6 @@ namespace RJW_Genes
                     continue;
                 // Do nothing if pawn is carried 
                 if (pawn.CarriedBy != null)
-                    continue;
-                // Do nothing if Pawn is Baby or Child (#25)
-                if (!pawn.ageTracker.Adult)
                     continue;
                 // Do nothing for pawns that also have lifeforce
                 if (GeneUtility.HasGeneNullCheck(pawn, GeneDefOf.rjw_genes_lifeforce))

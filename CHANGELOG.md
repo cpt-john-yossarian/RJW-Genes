@@ -3,6 +3,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 ### Removed
 - RimWorld 1.4 and 1.5. This fork supports 1.6 and 1.7 only.
 - The "Size matters" setting (nothing read it) and code that was never used.
+- The mod's own age checks. RJW Adults Only now handles ages for all of these: the fertilin genes, empath and pheromone genes, no sex need, the child-count stats, three social thoughts, the random rape job, part-size copying, the cum want and the youth fountain and age drain floors. Creature spawn ages (succubi, mytosis copies) and the genital resizing age setting stay.
 
 ### Added
 - With RJW Quirks: some genes give a fitting quirk while active (hardwired progenity: Impregnation fetish, insect breeder: Chitin lover, mechbreeder: Robot lover, cum eater: Cumslut, naked prowess: Exhibitionist, fertile anus: Buttslut). The quirk goes when the gene does, unless the pawn had it already.
@@ -10,7 +11,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 
 - With Karma & Reputation: biting off a person's cock with the cock eater ability costs 40 karma (75 if the victim dies of it), like a forced organ harvest there.
 - With Rimpsyche: the target's personality changes the chance that a seduction for a quickie works, x0.8 to x1.25. Spontaneous, playful and open pawns say yes more often; modest and disciplined ones less, and loyal ones too when they have another partner.
-- With Character Development and Cumpilation: the want "swallow some cum". Only for pawns of 18 or older with the cum eater gene, the likes cumflation trait, the Cumslut quirk (RJW Quirks) or nymphomania.
+- With Character Development and Cumpilation: the want "swallow some cum". Only for pawns with the cum eater gene, the likes cumflation trait, the Cumslut quirk (RJW Quirks) or nymphomania.
 
 ### Balance Changes
 - Fertilin gain now uses the ejected share (10-40%) and the drained state of the donor. Before, every act gave the full amount.
@@ -23,7 +24,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Half-siblings no longer count as full siblings.
 - Orgasmic Mytosis: the clone has its own age, skills, traits, ideology and relations. It shares the parents of the original, so the two are siblings.
 - Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.
-- Orgasmic Mytosis and the game's pawn duplication keep the sizes and fluids of RJW parts (adults only). Before, the copy got new random ones.
+- Orgasmic Mytosis and the game's pawn duplication keep the sizes and fluids of RJW parts. Before, the copy got new random ones.
 - With RJW Quirks: the game's pawn duplication (Anomaly) gives the copy the original's quirks instead of random ones.
 - The game's pawn duplication (Anomaly) keeps the original's RJW orientation.
 - Orgasmic Mytosis: the clone also gets the original's RJW Quirks quirks, RJW orientation, xenotype and icon, and mutant state (e.g. ghoul).

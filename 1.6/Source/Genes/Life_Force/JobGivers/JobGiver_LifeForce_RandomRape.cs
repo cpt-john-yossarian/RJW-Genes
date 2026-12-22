@@ -1,4 +1,5 @@
-﻿using System;
+﻿using System.Runtime.CompilerServices;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -28,11 +29,12 @@ namespace RJW_Genes
 		}
 
 		//same as xxx.canrape from rjw, but without last requirements.
+		[MethodImpl(MethodImplOptions.NoInlining)] // hook for RJW Adults Only
 		public static bool can_rape(Pawn potentialRapist, bool forced = false)
 		{
 			return RJWSettings.rape_enabled && (xxx.is_mechanoid(potentialRapist) || ((xxx.can_fuck(potentialRapist) || 
 				(!xxx.is_male(potentialRapist) && xxx.get_vulnerability(potentialRapist) < RJWSettings.nonFutaWomenRaping_MaxVulnerability && 
-				xxx.can_be_fucked(potentialRapist))) && (!xxx.is_human(potentialRapist) || ((potentialRapist.ageTracker.Growth >= 1f || potentialRapist.ageTracker.CurLifeStage.reproductive)))));
+				xxx.can_be_fucked(potentialRapist)))));
 		}
 	}
 }

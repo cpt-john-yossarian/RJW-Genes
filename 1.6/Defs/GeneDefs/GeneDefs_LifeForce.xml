@@ -30,7 +30,6 @@
 		<iconPath>Genes/Icons/FertilinAlt</iconPath>
 		<selectionWeight>0</selectionWeight>
 		<displayOrderInCategory>-2</displayOrderInCategory>
-		<minAgeActive>18</minAgeActive>
 		<customEffectDescriptions>
 			<li>Gives fertilin supply.</li>
 		</customEffectDescriptions>
@@ -56,7 +55,6 @@
 		<iconPath>Genes/Icons/FertilinDrainAlt</iconPath>
 		<prerequisite>rjw_genes_lifeforce</prerequisite>
 		<resourceLossPerDay>0.075</resourceLossPerDay>
-		<minAgeActive>18</minAgeActive>
 		<displayOrderInCategory>-1</displayOrderInCategory>
 		<biostatCpx>1</biostatCpx>
 		<biostatMet>6</biostatMet>

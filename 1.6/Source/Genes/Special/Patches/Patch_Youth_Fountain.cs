@@ -1,4 +1,5 @@
-﻿using HarmonyLib;
+﻿using System.Runtime.CompilerServices;
+using HarmonyLib;
 using RimWorld;
 using rjw;
 using System;
@@ -21,8 +22,8 @@ namespace RJW_Genes.Genes.Special
          */
 
         const long AGE_REDUCTION_FALLBACK = 60000; // 60k == 1 day
-        // 18 Years * 60 Days / Year * 60k Ticks/Day + 1 for safety
-        const long MINIMUM_AGE_FALLBACK = 18 * 60 * 60000 + 1;
+        // 1 tick keeps the age positive; the adult floor is in RJW Adults Only
+        const long MINIMUM_AGE_FALLBACK = 1;
 
         const int FACTION_GOODWILL_CHANGE = 1;
 
@@ -52,6 +53,7 @@ namespace RJW_Genes.Genes.Special
 
         }
 
+        [MethodImpl(MethodImplOptions.NoInlining)] // hook for RJW Adults Only
         private static void ChangeAgeForPawn(Pawn ToYouth, Pawn YouthingPawn)
         {
             AgeTransferExtension transferExt = GeneDefOf.rjw_genes_youth_fountain.GetModExtension<AgeTransferExtension>();

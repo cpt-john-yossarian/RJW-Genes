@@ -2,6 +2,7 @@ using HarmonyLib;
 using RimWorld;
 using rjw;
 using System.Linq;
+using System.Runtime.CompilerServices;
 using Verse;
 
 namespace RJW_Genes
@@ -9,7 +10,6 @@ namespace RJW_Genes
     /// <summary>
     /// RJW rolls a new size when a copied part is added, because HediffComp_SexPart has no CopyFrom.
     /// This carries the size over for every Hediff.CopyFrom: the game's Duplicate and Orgasmic Mytosis.
-    /// Adults only: original and copy must both be 18 or older, otherwise RJW's own roll stays.
     /// Patched on the hediff, as HediffComp.CopyFrom is empty and could be inlined away.
     /// </summary>
     [HarmonyPatch(typeof(HediffWithComps), nameof(HediffWithComps.CopyFrom))]
@@ -35,8 +35,8 @@ namespace RJW_Genes
             to.previousOwner = from.previousOwner;
         }
 
-        private static bool AreAdults(Pawn original, Pawn copy) =>
-            original?.ageTracker?.AgeBiologicalYears >= 18 && copy?.ageTracker?.AgeBiologicalYears >= 18;
+        [MethodImpl(MethodImplOptions.NoInlining)] // hook for RJW Adults Only
+        private static bool AreAdults(Pawn original, Pawn copy) => original != null && copy != null;
 
         /// <summary>
         /// The copied sizes already include the resizing genes, so the copy's genes get the same "was applied" state.
