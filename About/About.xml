@@ -76,6 +76,11 @@ https://discord.gg/UWZ3WfVWeK
 			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
 			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
 		</li>
+		<li>
+			<packageId>cptyossarian.rjwadultsonly</packageId>
+			<displayName>RJW Adults Only</displayName>
+			<downloadUrl>https://gitgud.io/cptyossarian/rjw-adults-only</downloadUrl>
+		</li>
 	</modDependencies>
 	<loadAfter>
 		<li>ASMR.RJW.RaceSupport</li>

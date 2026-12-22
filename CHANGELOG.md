@@ -3,7 +3,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 ### Removed
 - RimWorld 1.4 and 1.5. This fork supports 1.6 and 1.7 only.
 - The "Size matters" setting (nothing read it) and code that was never used.
-- The mod's own age checks. RJW Adults Only now handles ages for all of these: the fertilin genes, empath and pheromone genes, no sex need, the child-count stats, three social thoughts, the random rape job, part-size copying, the cum want and the youth fountain and age drain floors. Creature spawn ages (succubi, mytosis copies) and the genital resizing age setting stay.
+- The mod's own age checks. RJW Adults Only (1.2.5 or newer) is now a required mod and handles ages for all of these: the fertilin genes, empath and pheromone genes, no sex need, the child-count stats, three social thoughts, the random rape job, part-size copying, the cum want and the youth fountain and age drain floors. Creature spawn ages (succubi, mytosis copies) and the genital resizing age setting stay.
 
 ### Added
 - With RJW Quirks: some genes give a fitting quirk while active (hardwired progenity: Impregnation fetish, insect breeder: Chitin lover, mechbreeder: Robot lover, cum eater: Cumslut, naked prowess: Exhibitionist, fertile anus: Buttslut). The quirk goes when the gene does, unless the pawn had it already.
