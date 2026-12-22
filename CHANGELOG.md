@@ -21,6 +21,8 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Disease carriers forget a stored disease after 5 days, as configured.
 
 ### Fixes
+- Fervent ovipositor: the faster egg laying now stops when the gene is removed or overridden, or the part goes to another pawn. Before, it stayed for good. Old saves are put right on load. Eggs come 3 times as fast, as before.
+- Life force drain genes and the fervent ovipositor no longer do their lookups every tick.
 - Half-siblings no longer count as full siblings.
 - Orgasmic Mytosis: the clone has its own age, skills, traits, ideology and relations. It shares the parents of the original, so the two are siblings.
 - Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.

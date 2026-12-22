@@ -1,42 +1,43 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-using Verse;
+﻿using HarmonyLib;
 using rjw;
+using Verse;
 
 namespace RJW_Genes
 {
-
     /// <summary>
-    /// Manages the rjw_genes_fervent_ovipositor to grow eggs much faster.
-    /// 
-    /// TODO: Move the Multiplier into XML 
-    /// TODO: This gene only works after the first egg, the first egg for two new pawns spawns at the same time (strange). 
+    /// rjw_genes_fervent_ovipositor: a female ovipositor lays eggs 3 times as fast while the gene is active.
+    /// The work is in Patch_FerventOvipositor; the class stays because the GeneDef and old saves name it.
     /// </summary>
     public class Gene_FerventOvipositor : Gene
     {
+    }
 
-        const int MULTIPLIER = 3; // Tick 3 times as much, making a pawn with this Gene Produce Eggs 4 times as fast as the normal.
+    /// <summary>
+    /// Shortens the wait RJW sets for the next egg, only while the pawn has the active gene. Nothing is stored,
+    /// so removing or overriding the gene, or transplanting the part, brings back the normal speed.
+    /// </summary>
+    [HarmonyPatch(typeof(HediffComp_Ovipositor), nameof(HediffComp_Ovipositor.CompPostTick))]
+    public static class Patch_FerventOvipositor
+    {
+        public const int MULTIPLIER = 3;
+        private static readonly AccessTools.FieldRef<HediffComp_Ovipositor, int> NextEggTick =
+            AccessTools.FieldRefAccess<HediffComp_Ovipositor, int>("nextEggTick");
 
-        public override void Tick()
+        public static void Prefix(HediffComp_Ovipositor __instance, out int __state)
         {
-            base.Tick();
-
-            if (pawn == null) return;
-
-            Hediff_NaturalSexPart OvipositorF = (Hediff_NaturalSexPart)pawn.health.hediffSet.GetFirstHediffOfDef(rjw.Genital_Helper.ovipositorF);
-
-            if (OvipositorF == null) return;
-
-            OvipositorF.AsHediff.TryGetComp<HediffComp_Ovipositor>().eggInterval.max = 10000 / MULTIPLIER;
-
-            // DevNote: I first had a for-loop calling OviPositorF.tick(), but I fear that would be a performance sink.
-            // Also, it would double other aspects as well, such as bleeding out through your insect-PP or dropping out the eggs.
+            __state = NextEggTick(__instance);
+            // Before this fix the gene changed the saved interval for good (max 3333); put the part's own back.
+            if (__instance.eggInterval.max < __instance.eggInterval.min && __instance.Props != null)
+                __instance.eggInterval = __instance.Props.eggIntervalTicks;
         }
 
-
+        public static void Postfix(HediffComp_Ovipositor __instance, int __state)
+        {
+            int next = NextEggTick(__instance);
+            if (next == __state || !(__instance.Pawn?.genes?.HasActiveGene(GeneDefOf.rjw_genes_fervent_ovipositor) ?? false))
+                return;
+            int now = Find.TickManager.TicksGame;
+            NextEggTick(__instance) = now + (next - now) / MULTIPLIER;
+        }
     }
 }

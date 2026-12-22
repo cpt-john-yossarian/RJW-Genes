@@ -86,8 +86,7 @@ namespace RJW_Genes
     }
 
     /// <summary>
-    /// Character Development's want to swallow cum (1.6/Mods/CharacterDevelopment; user, 2026-12-21). That mod also gives wants
-    /// to children, so this want is for pawns of 18 or older only, and only for those who like cum.
+    /// Character Development's want to swallow cum (1.6/Mods/CharacterDevelopment; user, 2026-12-21), only for pawns who like cum.
     /// </summary>
     [HarmonyPatch]
     public static class Patch_CharacterDevelopment_WantFilter

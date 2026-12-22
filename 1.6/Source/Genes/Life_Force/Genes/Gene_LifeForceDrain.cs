@@ -11,9 +11,12 @@ namespace RJW_Genes
 		{
 			get
 			{
-				if (this.cachedLifeForceGene == null || !this.cachedLifeForceGene.Active)
+				// Looked up again every 250 ticks, not every tick, so a gene that is off, removed or added is still noticed.
+				int now = Find.TickManager.TicksGame;
+				if (now >= this.nextLookupTick)
 				{
 					this.cachedLifeForceGene = this.pawn.genes.GetFirstGeneOfType<Gene_LifeForce>();
+					this.nextLookupTick = now + 250;
 				}
 				return this.cachedLifeForceGene;
 			}
@@ -62,6 +65,9 @@ namespace RJW_Genes
 
 		[Unsaved(false)]
 		private Gene_LifeForce cachedLifeForceGene;
+
+		[Unsaved(false)]
+		private int nextLookupTick;
 
 		private const float MinAgeForDrain = 3f;
 	}
