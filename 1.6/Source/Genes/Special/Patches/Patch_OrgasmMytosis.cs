@@ -37,7 +37,8 @@ namespace RJW_Genes
 				var mytosisHediff = GetOrgasmMytosisHediff(orgasmingPawn);
 				mytosisHediff.Severity += SEVERITY_INCREASE_PER_ORGASM;
 
-				if (mytosisHediff.Severity >= 1.0)
+				// Both end up naked and stunned, so in vacuum the split waits. A suit does not count: it is stripped.
+				if (mytosisHediff.Severity >= 1.0 && orgasmingPawn.PositionHeld.GetVacuum(orgasmingPawn.MapHeld) < VacuumUtility.MinVacuumForDamage)
                 {
                     orgasmingPawn.health.RemoveHediff(mytosisHediff);
 

@@ -16,7 +16,7 @@ namespace RJW_Genes
             {
                 return true;    
             }
-            return (target.jobs != null && target.jobs.curDriver.asleep) || !pawn.CanReach(target, PathEndMode.InteractionCell, Danger.Deadly);
+            return target.jobs?.curDriver?.asleep == true || !pawn.CanReach(target, PathEndMode.InteractionCell, Danger.Deadly);
         }
     }
 }

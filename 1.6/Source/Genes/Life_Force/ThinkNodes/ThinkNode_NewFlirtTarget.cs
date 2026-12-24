@@ -26,7 +26,7 @@ namespace RJW_Genes
         {
             foreach (Pawn pawn2 in map.mapPawns.FreeAdultColonistsSpawned)
             {
-                if (pawn != null && pawn2 != null && pawn != pawn2 && !pawn2.jobs.curDriver.asleep && AttractionUtility.Evaluate(pawn, pawn2) > 0.1f)
+                if (pawn != null && pawn2 != null && pawn != pawn2 && pawn2.jobs.curDriver?.asleep != true && AttractionUtility.Evaluate(pawn, pawn2) > 0.1f)
                 {
                     yield return pawn2;
                 }

@@ -21,6 +21,10 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Disease carriers forget a stored disease after 5 days, as configured.
 
 ### Fixes
+- Opinion thoughts about diseases, size and pheromones now work in every colony, ship and space base, not only the first one. The pheromone thought also needs both pawns on the same map.
+- Living cumbucket: no more red errors while the pawn travels in a caravan.
+- Succubus visit: no more red errors when the visitor's target has left the map.
+- Orgasmic Mytosis: no split in vacuum, as both pawns would be naked and stunned there.
 - Fervent ovipositor: the faster egg laying now stops when the gene is removed or overridden, or the part goes to another pawn. Before, it stayed for good. Old saves are put right on load. Eggs come 3 times as fast, as before.
 - Life force drain genes and the fervent ovipositor no longer do their lookups every tick.
 - Half-siblings no longer count as full siblings.

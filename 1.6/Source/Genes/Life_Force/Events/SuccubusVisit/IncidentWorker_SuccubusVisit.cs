@@ -33,7 +33,7 @@ namespace RJW_Genes
 
             foreach (Pawn pawn in map.mapPawns.FreeColonistsAndPrisonersSpawned)
             {
-                if (pawn.jobs.curDriver.asleep && xxx.need_some_sex(pawn) > 1f)
+                if (pawn.jobs.curDriver?.asleep == true && xxx.need_some_sex(pawn) > 1f)
                 {
                     return true;
                 }
@@ -115,7 +115,7 @@ namespace RJW_Genes
         {
             foreach (Pawn pawn in map.mapPawns.FreeColonistsAndPrisonersSpawned)
             {
-                if (pawn.jobs.curDriver.asleep && xxx.need_some_sex(pawn) > 1f)
+                if (pawn.jobs.curDriver?.asleep == true && xxx.need_some_sex(pawn) > 1f)
                 {
                     yield return pawn;
                 }

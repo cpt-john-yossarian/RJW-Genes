@@ -19,7 +19,7 @@ namespace RJW_Genes
             // Check for position-existance
             //1.6 fix
             //if (pawn.Position == null || other.Position == null || pawn.Map == null || other.Map == null)
-            if (pawn.Map == null || other.Map == null || !pawn.Spawned || !other.Spawned)
+            if (pawn.Map == null || pawn.Map != other.Map || !pawn.Spawned || !other.Spawned)
                 return (ThoughtState)false;
             // Do nothing if pawn is carried 
             if (pawn.CarriedBy != null)
