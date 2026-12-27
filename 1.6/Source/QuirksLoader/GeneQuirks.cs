@@ -41,7 +41,6 @@ namespace RJW_Genes_Quirks
             granted.Add(tracker, list ?? new List<QuirkDef>());
         }
 
-        /// <param name="genes">The tracker that changed; mytosis builds a new one before it is the pawn's.</param>
         public static void Sync(Pawn pawn, Pawn_GeneTracker genes)
         {
             if (Scribe.mode != LoadSaveMode.Inactive || pawn == null || genes == null) return;
@@ -127,13 +126,7 @@ namespace RJW_Genes_Quirks
         }
     }
 
-    [HarmonyPatch(typeof(Patch_OrgasmMytosis), nameof(Patch_OrgasmMytosis.Multiply))]
-    public static class Patch_Mytosis_CopyQuirks
-    {
-        public static void Postfix(Pawn toMultiply, Pawn __result) => QuirkCopy.CopyQuirks(toMultiply, __result);
-    }
-
-    /// <summary>The game's pawn duplication (Anomaly): otherwise the copy gets random quirks.</summary>
+    /// <summary>The game's pawn duplication (Anomaly, and mytosis): otherwise the copy gets random quirks.</summary>
     [HarmonyPatch(typeof(GameComponent_PawnDuplicator), nameof(GameComponent_PawnDuplicator.Duplicate))]
     public static class Patch_Duplicate_CopyQuirks
     {

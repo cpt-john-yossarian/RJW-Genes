@@ -88,56 +88,25 @@ namespace RJW_Genes
 		{
 			if (RJW_Genes_Settings.rjw_genes_detailed_debug) ModLog.Message("Hitting Multiply of Mytosis Pawn!");
 
-            PawnGenerationRequest request = new PawnGenerationRequest(
-                kind: toMultiply.kindDef,
-                faction: toMultiply.Faction,
-                forceGenerateNewPawn: true,
-                developmentalStages: DevelopmentalStage.Adult,
-                allowDowned: true,
-                canGeneratePawnRelations: false,
-                colonistRelationChanceFactor: 0,
-                allowFood: false,
-                allowAddictions: false,
-                relationWithExtraPawnChanceFactor: 0,
-                forbidAnyTitle: true,
-                forceNoBackstory: true,
-                fixedGender: toMultiply.gender,
-                fixedIdeo: toMultiply.Ideo
-                );
-
-            /*
-             * Devnote: Adding these will lead to deadly issues! 
-				fixedBiologicalAge: toMultiply.ageTracker.AgeBiologicalTicks,
-				fixedChronologicalAge: toMultiply.ageTracker.AgeChronologicalTicks,
-            */
-
-            Pawn copy = PawnGenerator.GeneratePawn(request);
-            
-
-            copy.gender = toMultiply.gender;
-            // Every tracker stays the clone's own, only the values are copied. Sharing one links both pawns.
-            copy.ageTracker.AgeBiologicalTicks = toMultiply.ageTracker.AgeBiologicalTicks;
-            copy.ageTracker.AgeChronologicalTicks = toMultiply.ageTracker.AgeChronologicalTicks;
+            Pawn copy = DuplicateAsClone(toMultiply);
             copy.Name = CreateCloneName(toMultiply,2);
+            // Duplicate caps it at the biological age
+            copy.ageTracker.AgeChronologicalTicks = toMultiply.ageTracker.AgeChronologicalTicks;
 
-            // Before the genes, as they add their own traits
-            CopyBackstoryAndTraits(copy, toMultiply.story);
-            copy.genes = CopyGeneTracker(copy,toMultiply.genes);
-            // After the genes, as they change parts and add hediffs. The game's Duplicate uses the same order.
-            copy.health = CopyRelevantHediffs(copy, toMultiply);
-            Patch_CopyPartSizes.CopyResizingState(toMultiply, copy);
-            // Ghouls and other mutants stay what they are, as in the game's Duplicate.
-            if (toMultiply.mutant != null)
-                MutantUtility.SetPawnAsMutantInstantly(copy, toMultiply.mutant.Def, toMultiply.GetRotStage());
-            Patch_CopyPartSizes.CopyOrientation(toMultiply, copy);
+            // The clone starts fresh: Duplicate copied the original's needs and memories.
+            copy.needs.mood?.thoughts.memories.Memories.Clear();
+            copy.needs.AddOrRemoveNeedsAsAppropriate(); // e.g. a slave's suppression
+            foreach (Need need in copy.needs.AllNeeds)
+                need.SetInitialLevel();
 
-            copy.records = new Pawn_RecordsTracker(copy);
+            foreach (Hediff hediff in copy.health.hediffSet.hediffs)
+                if (hediff.Bleeding)
+                    hediff.Tended(1.0f,1.0f);
 
             // Same parents, so original and clone are siblings. Lovers and friends stay with the original.
             foreach (DirectPawnRelation relation in toMultiply.relations.DirectRelations)
                 if (relation.def == PawnRelationDefOf.Parent)
                     copy.relations.AddDirectRelation(relation.def, relation.otherPawn);
-            CopySkills(copy, toMultiply.skills);
 
             copy.equipment.DestroyAllEquipment();
             copy.apparel.DestroyAll();
@@ -154,19 +123,6 @@ namespace RJW_Genes
 
             // Birthmother doesn't show as relation (See log below)
             // copy.relations.AddDirectRelation(PawnRelationDefOf.ParentBirth, toMultiply);
-
-
-            copy.style = CopyStyleTracker(copy, toMultiply.style);
-            CopyAppearance(copy.story, toMultiply.story);
-
-            // SetXenotypeDirect clears the name, so it goes first.
-            if (ModsConfig.BiotechActive)
-                copy.genes.SetXenotypeDirect(toMultiply.genes.Xenotype);
-            copy.genes.xenotypeName = toMultiply.genes.xenotypeName;
-            copy.genes.iconDef = toMultiply.genes.iconDef;
-            copy.story.favoriteColor = toMultiply.story.favoriteColor;
-            copy.Notify_DisabledWorkTypesChanged();
-            copy.Drawer.renderer.SetAllGraphicsDirty();
 
             Find.LetterStack.ReceiveLetter("Orgasmic Mytosis", $"{toMultiply.NameShortColored} performed mytosis on orgasm! The pawn and its clone entered a regenerative state.",
                 RimWorld.LetterDefOf.NeutralEvent, copy);
@@ -188,133 +144,30 @@ namespace RJW_Genes
             return toCopyFrom.Name;
         }
 
-        private static Pawn_GeneTracker CopyGeneTracker(Pawn toCopyTo, Pawn_GeneTracker toCopyFrom)
+        /// <summary>
+        /// The game's Duplicate, without what must stay with the original. The defs are only blocked during the call:
+        /// removing the copies afterwards would start births (PatchLitteredBirth), blocking them for good would change the Anomaly obelisk.
+        /// </summary>
+        private static Pawn DuplicateAsClone(Pawn original)
         {
-            var tracker = new Pawn_GeneTracker(toCopyTo);
-            // Due to Overwrite logics, we first add Endogenes and then a second pass on xenogenes
-
-            // Pass 1: Endogenes
-            foreach (Gene gene in toCopyFrom.GenesListForReading) {
-                GeneDef def = gene.def;
-                if (!toCopyFrom.Xenogenes.Contains(gene))
-                    tracker.AddGene(def, false);
-            }
-
-            // Pass 2: Xenogenes
-            foreach (Gene gene in toCopyFrom.GenesListForReading)
+            List<HediffDef> blocked = original.health.hediffSet.hediffs
+                .Where(hed => hed.def.duplicationAllowed && StaysWithOriginal(hed)).Select(hed => hed.def).Distinct().ToList();
+            try
             {
-                GeneDef def = gene.def;
-                if (toCopyFrom.Xenogenes.Contains(gene))
-                    tracker.AddGene(def, true);
+                foreach (HediffDef def in blocked)
+                    def.duplicationAllowed = false;
+                return Find.PawnDuplicator.Duplicate(original);
             }
-
-            tracker.Reset();
-            return tracker;
-        }
-
-        private static void CopyBackstoryAndTraits(Pawn copy, Pawn_StoryTracker original)
-        {
-            copy.story.Childhood = original.Childhood;
-            copy.story.Adulthood = original.Adulthood;
-
-            copy.story.traits.allTraits.Clear();
-            foreach (Trait trait in original.traits.allTraits)
-                if (trait.sourceGene == null)
-                    copy.story.traits.GainTrait(new Trait(trait.def, trait.Degree, trait.ScenForced));
-        }
-
-        private static void CopyAppearance(Pawn_StoryTracker copy, Pawn_StoryTracker original)
-        {
-            copy.headType = original.headType;
-            copy.bodyType = original.bodyType;
-            copy.hairDef = original.hairDef;
-            copy.furDef = original.furDef;
-            copy.SkinColorBase = original.SkinColorBase;
-            copy.skinColorOverride = original.skinColorOverride;
-            copy.HairColor = original.HairColor;
-        }
-
-        private static void CopySkills(Pawn copy, Pawn_SkillTracker original)
-        {
-            copy.skills.skills.Clear();
-            foreach (SkillRecord skill in original.skills)
-                copy.skills.skills.Add(new SkillRecord(copy, skill.def)
-                {
-                    levelInt = skill.levelInt,
-                    passion = skill.passion,
-                    xpSinceLastLevel = skill.xpSinceLastLevel,
-                    xpSinceMidnight = skill.xpSinceMidnight
-                });
-        }
-
-        private static Pawn_HealthTracker CopyRelevantHediffs(Pawn toCopyTo, Pawn copiedFrom)
-        {
-            var toCopyFrom = copiedFrom.health;
-            var tracker = toCopyTo.health;
-            // Step 0: Remove everything, Reset 
-            tracker.RemoveAllHediffs();
-            tracker.Reset();
-            // Step 1: Copy the hediffs, following the game's GameComponent_PawnDuplicator.CopyHediffs
-            bool sameBody = toCopyTo.RaceProps.body == copiedFrom.RaceProps.body;
-            foreach (Hediff hed in toCopyFrom.hediffSet.hediffs)
+            finally
             {
-                // Issue #130: LoveThrall is a strange Hediff that has a lot of background logic, we skip it 
-                if (hed.def.defName == "Hediff_LoveThrall" || !hed.def.duplicationAllowed)
-                    continue;
-
-                // Issue #184: Copying Pregnancies is super bad, so we do not touch pregnancies (RJW's, the game's) or labor
-                if (hed is Hediff_BasePregnancy || hed is HediffWithParents)
-                    continue;
-
-                // The clone grows a natural part instead of a bionic one. Injuries and missing sub-parts
-                // of the bionic are skipped too, they could destroy the natural part (e.g. a heart).
-                if (IsBionicPart(hed) || (!hed.def.keepOnBodyPartRestoration && IsOnBionicPart(hed.Part, toCopyFrom.hediffSet)))
-                    continue;
-
-                BodyPartRecord part = hed.Part;
-                if (part != null)
-                {
-                    if (!sameBody)
-                        part = toCopyTo.RaceProps.body.AllParts.Find(bpr => bpr.def == hed.Part.def);
-                    if (part == null || !tracker.hediffSet.HasBodyPart(part))
-                        continue;
-                }
-
-                Hediff copiedHediff = HediffMaker.MakeHediff(hed.def, toCopyTo, part);
-                copiedHediff.CopyFrom(hed);
-                tracker.hediffSet.AddDirect(copiedHediff);
+                foreach (HediffDef def in blocked)
+                    def.duplicationAllowed = true;
             }
-
-            // Step 2: Tend bleeding wounds
-            foreach (Hediff copiedHediff in tracker.hediffSet.hediffs)
-            {
-                if (copiedHediff.Bleeding)
-                    copiedHediff.Tended(1.0f,1.0f);
-            }
-            
-            return tracker;
         }
 
-        private static bool IsBionicPart(Hediff hed) => hed is Hediff_AddedPart && !hed.def.organicAddedBodypart;
-
-        private static bool IsOnBionicPart(BodyPartRecord part, HediffSet hediffSet)
-        {
-            for (; part != null; part = part.parent)
-                if (hediffSet.hediffs.Any(hed => hed.Part == part && IsBionicPart(hed)))
-                    return true;
-            return false;
-        }
-
-        private static Pawn_StyleTracker CopyStyleTracker(Pawn toCopyTo, Pawn_StyleTracker toCopyFrom)
-        {
-            var tracker = new Pawn_StyleTracker(toCopyTo);
-
-            tracker.beardDef = toCopyFrom.beardDef;
-            tracker.BodyTattoo = toCopyFrom.BodyTattoo;
-            tracker.FaceTattoo = toCopyFrom.FaceTattoo;
-
-            return tracker; 
-        }
+        // Issue #184: pregnancies and labor (RJW's, the game's). Issue #130: LoveThrall has a lot of background logic (class of another mod).
+        private static bool StaysWithOriginal(Hediff hed) =>
+            hed is Hediff_BasePregnancy || hed is HediffWithParents || hed.GetType().Name == "Hediff_LoveThrall";
 
         private static String RandomNamePostFix(int numberOfParts)
         {

@@ -3,6 +3,9 @@
 	<!-- Fertilin strings -->
 	<AbilityDisabledNoFertilinGene>Pawn doesn't have required fertilin gene.</AbilityDisabledNoFertilinGene>
 	<AbilityDisabledNoFertilin>Not enough fertilin to cast.</AbilityDisabledNoFertilin>
+	<!-- Fertilin bar tooltip. SUGGESTED TEXT -->
+	<NeverSeekFertilin>Never seek fertilin.</NeverSeekFertilin>
+	<SeekFertilinBelow>Seek fertilin below</SeekFertilinBelow>
 	<MentalBreakNoFertilin>This happened because of low fertilin.</MentalBreakNoFertilin>
 	
 	<AlertLowFertilin>Low fertilin</AlertLowFertilin>

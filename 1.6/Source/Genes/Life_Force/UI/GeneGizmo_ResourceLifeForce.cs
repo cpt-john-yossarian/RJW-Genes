@@ -45,11 +45,11 @@ namespace RJW_Genes
 			{
 				if (this.gene.targetValue <= 0f)
 				{
-					text += "NeverSeekFertilin";
+					text += "NeverSeekFertilin".Translate();
 				}
 				else
 				{
-					text = text + ("SeekFertilinBelow" + ": ") + this.gene.PostProcessValue(this.gene.targetValue);
+					text = text + ("SeekFertilinBelow".Translate() + ": ") + this.gene.PostProcessValue(this.gene.targetValue);
 				}
 			}
 			if (!this.drainGenes.NullOrEmpty<IGeneResourceDrain>())

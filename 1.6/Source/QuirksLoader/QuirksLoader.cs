@@ -8,7 +8,7 @@ namespace RJW_Genes_Quirks
     /// <summary>
     /// Loaded only when RJW Quirks (rjw.quirks) is active, see LoadFolders.xml.
     /// Genes give quirks (QuirkGrantExtension), genes satisfy partners' quirks (QirkExtension),
-    /// and Orgasmic Mytosis copies quirks.
+    /// and pawn duplication (Orgasmic Mytosis too) copies quirks.
     /// </summary>
     [StaticConstructorOnStartup]
     public static class QuirksLoader
