@@ -16,7 +16,7 @@ namespace RJW_Genes
             if (!pawn.IsHashIntervalTick(3000,delta))
                 return;
 
-            if ((bool)(pawn?.genes?.HasActiveGene(GeneDefOf.rjw_genes_no_sex_need)))
+            if (Active) // also the android gene, rjw_genes_SexDisabled
             {
                 var sex_need = pawn?.needs?.TryGetNeed<rjw.Need_Sex>();
                 if (sex_need != null)

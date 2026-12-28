@@ -32,6 +32,7 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - Orgasmic Mytosis: health conditions keep their severity and their side (left/right). Bionic limbs become whole natural limbs. Pregnancies, labor and conditions that forbid duplication are not copied.
 - Orgasmic Mytosis now makes the clone with the game's own pawn duplication, so abilities are copied too and other mods' duplication support applies. Implants (e.g. a joywire) are no longer copied, like bionics. The clone still starts without the original's memories, mood and needs, and keeps the original's chronological age.
 - Orgasmic Mytosis: a love thrall's bond (ReSplice: Charmweavers) really stays with the original.
+- Androids (Vanilla Races Expanded - Android): the "sex disabled" gene now really keeps the sex need steady.
 - The fertilin bar's tooltip shows proper text for the "seek fertilin" setting.
 - Orgasmic Mytosis and the game's pawn duplication keep the sizes and fluids of RJW parts. Before, the copy got new random ones.
 - With RJW Quirks: the game's pawn duplication (Anomaly) gives the copy the original's quirks instead of random ones.

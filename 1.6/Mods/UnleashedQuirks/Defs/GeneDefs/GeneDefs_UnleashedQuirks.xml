@@ -11,8 +11,8 @@
 
 	<GeneDef ParentName="RJWGeneUnleashedQuirk">
 		<defName>rjw_genes_receptive</defName>
-		<label>receptive</label> <!-- SUGGESTED TEXT -->
-		<description>Carriers of this gene strongly prefer to be on the receiving end during sex, being penetrated whenever they can. Gives the Passive quirk.</description> <!-- SUGGESTED TEXT -->
+		<label>receptive</label>
+		<description>Carriers of this gene strongly prefer to be on the receiving end during sex, being penetrated whenever they can. Gives the Passive quirk.</description>
 		<iconPath>Genes/Icons/Loose_Anus</iconPath>
 		<displayOrderInCategory>30</displayOrderInCategory>
 		<exclusionTags>
@@ -31,8 +31,8 @@
 
 	<GeneDef ParentName="RJWGeneUnleashedQuirk">
 		<defName>rjw_genes_dominant_mount</defName>
-		<label>dominant mount</label> <!-- SUGGESTED TEXT -->
-		<description>Carriers of this gene strongly prefer to be on top during sex, doing the penetrating whenever they can. Gives the Active quirk.</description> <!-- SUGGESTED TEXT -->
+		<label>dominant mount</label>
+		<description>Carriers of this gene strongly prefer to be on top during sex, doing the penetrating whenever they can. Gives the Active quirk.</description>
 		<iconPath>Genes/Icons/Big_Male_Genitalia</iconPath>
 		<displayOrderInCategory>31</displayOrderInCategory>
 		<exclusionTags>
@@ -51,8 +51,8 @@
 
 	<GeneDef ParentName="RJWGeneUnleashedQuirk">
 		<defName>rjw_genes_youth_seeker</defName>
-		<label>youth seeker</label> <!-- SUGGESTED TEXT -->
-		<description>Carriers of this gene are drawn to partners younger than themselves, judged by how far through their natural lifespan each one is. Gives the Prefers younger quirk.</description> <!-- SUGGESTED TEXT -->
+		<label>youth seeker</label>
+		<description>Carriers of this gene are drawn to partners younger than themselves, judged by how far through their natural lifespan each one is. Gives the Prefers younger quirk.</description>
 		<iconPath>Genes/Icons/FleshPurity</iconPath>
 		<displayOrderInCategory>32</displayOrderInCategory>
 		<exclusionTags>
@@ -71,8 +71,8 @@
 
 	<GeneDef ParentName="RJWGeneUnleashedQuirk">
 		<defName>rjw_genes_elder_seeker</defName>
-		<label>elder seeker</label> <!-- SUGGESTED TEXT -->
-		<description>Carriers of this gene are drawn to partners older than themselves, judged by how far through their natural lifespan each one is. Gives the Prefers older quirk.</description> <!-- SUGGESTED TEXT -->
+		<label>elder seeker</label>
+		<description>Carriers of this gene are drawn to partners older than themselves, judged by how far through their natural lifespan each one is. Gives the Prefers older quirk.</description>
 		<iconPath>Genes/Icons/Queen</iconPath>
 		<displayOrderInCategory>33</displayOrderInCategory>
 		<exclusionTags>

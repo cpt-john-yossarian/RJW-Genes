@@ -6,8 +6,8 @@
 <Defs>
 	<WantsAndQuirks.WantDef MayRequire="vegapnk.cumpilation">
 		<defName>rjw_genes_want_cum</defName>
-		<label>swallow some cum</label> <!-- SUGGESTED TEXT -->
-		<description>I've been craving the taste of cum. A few good mouthfuls should do it.</description> <!-- SUGGESTED TEXT -->
+		<label>swallow some cum</label>
+		<description>I've been craving the taste of cum. A few good mouthfuls should do it.</description>
 		<iconPath>UI/WantIcons/Lovin</iconPath>
 		<reward>800</reward>
 		<commonality>0</commonality>
