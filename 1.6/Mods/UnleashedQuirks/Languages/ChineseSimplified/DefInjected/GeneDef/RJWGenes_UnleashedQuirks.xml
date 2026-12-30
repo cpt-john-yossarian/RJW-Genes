@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_receptive.label>接受方</rjw_genes_receptive.label>
+  <rjw_genes_receptive.description>这种基因的携带者强烈偏好在性爱中作为接受方，尽可能被插入。获得Passive怪癖。</rjw_genes_receptive.description>
+  <rjw_genes_dominant_mount.label>主导方</rjw_genes_dominant_mount.label>
+  <rjw_genes_dominant_mount.description>这种基因的携带者强烈偏好在性爱中处于上位，尽可能由自己插入。获得Active怪癖。</rjw_genes_dominant_mount.description>
+  <rjw_genes_youth_seeker.label>偏好较年轻伴侣</rjw_genes_youth_seeker.label>
+  <rjw_genes_youth_seeker.description>这种基因的携带者会被比自己年轻的成年伴侣吸引，以各自走过的自然寿命比例来判断。获得Prefers younger怪癖。</rjw_genes_youth_seeker.description>
+  <rjw_genes_elder_seeker.label>偏好较年长伴侣</rjw_genes_elder_seeker.label>
+  <rjw_genes_elder_seeker.description>这种基因的携带者会被比自己年长的伴侣吸引，以各自走过的自然寿命比例来判断。获得Prefers older怪癖。</rjw_genes_elder_seeker.description>
+</LanguageData>

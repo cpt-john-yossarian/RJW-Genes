@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_gender.label>성별</rjw_genes_gender.label>
+  <rjw_genes_genitalia_type.label>외형 - 성기 유형</rjw_genes_genitalia_type.label>
+  <rjw_genes_genitalia_extras.label>성기 개수</rjw_genes_genitalia_extras.label>
+  <rjw_genes_genitalia_size.label>성기 크기 / 특성</rjw_genes_genitalia_size.label>
+  <rjw_genes_breeding.label>번식</rjw_genes_breeding.label>
+  <rjw_genes_fluids.label>체액</rjw_genes_fluids.label>
+  <rjw_genes_damage.label>성기 관련 손상</rjw_genes_damage.label>
+  <rjw_genes_special.label>성기 특수 능력</rjw_genes_special.label>
+  <rjw_genes_fertilin.label>정력정수</rjw_genes_fertilin.label>
+  <rjw_genes_diseases.label>유전성 성병</rjw_genes_diseases.label>
+</LanguageData>

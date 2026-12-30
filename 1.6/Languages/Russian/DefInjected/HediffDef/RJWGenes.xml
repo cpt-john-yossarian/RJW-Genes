@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <Bioscaffold.label>биокаркас</Bioscaffold.label>
+  <Bioscaffold.description>В матке этой женщины установлена сетка биокаркаса. Она создаёт благоприятную среду, в которой ещё не рождённый ребёнок растёт быстрее.</Bioscaffold.description>
+  <rjw_genes_aphrodisiac_pheromone.label>вызванное либидо</rjw_genes_aphrodisiac_pheromone.label>
+  <rjw_genes_aphrodisiac_pheromone.description>половое влечение растёт из-за запаха феромонов-афродизиаков.</rjw_genes_aphrodisiac_pheromone.description>
+  <rjw_genes_aphrodisiac_pheromone.stages.0.label>проходит</rjw_genes_aphrodisiac_pheromone.stages.0.label>
+  <rjw_genes_aphrodisiac_pheromone.stages.1.label>умеренно</rjw_genes_aphrodisiac_pheromone.stages.1.label>
+  <rjw_genes_aphrodisiac_pheromone.stages.2.label>сильно</rjw_genes_aphrodisiac_pheromone.stages.2.label>
+  <rjw_genes_disease_carrier_storage.label>накопленные генетические болезни</rjw_genes_disease_carrier_storage.label>
+  <rjw_genes_disease_carrier_storage.description>Этот персонаж может переносить генетические болезни, не заражаясь ими.</rjw_genes_disease_carrier_storage.description>
+  <rjw_genes_disease_carrier_storage.stages.0.label>активно</rjw_genes_disease_carrier_storage.stages.0.label>
+  <rjw_genes_evergrowth_sideeffect.label>генитальная гордыня</rjw_genes_evergrowth_sideeffect.label>
+  <rjw_genes_evergrowth_sideeffect.description>наука зашла слишком далеко: такой инструмент требует постоянного внимания.</rjw_genes_evergrowth_sideeffect.description>
+  <rjw_genes_evergrowth_sideeffect.stages.0.label>слабо</rjw_genes_evergrowth_sideeffect.stages.0.label>
+  <rjw_genes_evergrowth_sideeffect.stages.1.label>умеренно</rjw_genes_evergrowth_sideeffect.stages.1.label>
+  <rjw_genes_evergrowth_sideeffect.stages.2.label>сильно</rjw_genes_evergrowth_sideeffect.stages.2.label>
+  <rjw_genes_fertilin_lost.label>потеря фертилина</rjw_genes_fertilin_lost.label>
+  <rjw_genes_fertilin_lost.description>Доля потерянного фертилина.</rjw_genes_fertilin_lost.description>
+  <rjw_genes_succubus_drained.label>Истощение</rjw_genes_succubus_drained.label>
+  <rjw_genes_succubus_drained.description>Из этого персонажа вытянули жизненные силы. Повторить это можно только после полного восстановления.</rjw_genes_succubus_drained.description>
+  <rjw_genes_succubus_drained.stages.0.label>слабо</rjw_genes_succubus_drained.stages.0.label>
+  <rjw_genes_succubus_drained.stages.1.label>умеренно</rjw_genes_succubus_drained.stages.1.label>
+  <rjw_genes_succubus_drained.stages.2.label>тяжело</rjw_genes_succubus_drained.stages.2.label>
+  <rjw_genes_fertilin_craving.label>фертилиновое голодание</rjw_genes_fertilin_craving.label>
+  <rjw_genes_fertilin_craving.description>слабость из-за нехватки фертилина.</rjw_genes_fertilin_craving.description>
+  <rjw_genes_fertilin_craving.stages.0.label>слабо</rjw_genes_fertilin_craving.stages.0.label>
+  <rjw_genes_fertilin_craving.stages.1.label>умеренно</rjw_genes_fertilin_craving.stages.1.label>
+  <rjw_genes_fertilin_craving.stages.2.label>сильно</rjw_genes_fertilin_craving.stages.2.label>
+  <rjw_genes_naked_prowess.label>нагая мощь</rjw_genes_naked_prowess.label>
+  <rjw_genes_naked_prowess.description>Движимый фертилином, этот человек стал намного сильнее и выносливее.</rjw_genes_naked_prowess.description>
+  <rjw_genes_feminization_progress.label>феминизация</rjw_genes_feminization_progress.label>
+  <rjw_genes_feminization_progress.description>Что-то меняет этого персонажа: при сексе могут появиться женские черты.</rjw_genes_feminization_progress.description>
+  <rjw_genes_feminization_progress.stages.0.label>незначительно</rjw_genes_feminization_progress.stages.0.label>
+  <rjw_genes_feminization_progress.stages.1.label>слабо</rjw_genes_feminization_progress.stages.1.label>
+  <rjw_genes_feminization_progress.stages.2.label>тяжело</rjw_genes_feminization_progress.stages.2.label>
+  <rjw_genes_feminization_progress.stages.3.label>критически</rjw_genes_feminization_progress.stages.3.label>
+  <rjw_genes_twinkification_progress.label>твинкификация</rjw_genes_twinkification_progress.label>
+  <rjw_genes_twinkification_progress.description>Что-то меняет этого персонажа: при сексе он может превратиться в милого твинка, пригодного к оплодотворению.</rjw_genes_twinkification_progress.description>
+  <rjw_genes_twinkification_progress.stages.0.label>незначительно</rjw_genes_twinkification_progress.stages.0.label>
+  <rjw_genes_twinkification_progress.stages.1.label>слабо</rjw_genes_twinkification_progress.stages.1.label>
+  <rjw_genes_twinkification_progress.stages.2.label>тяжело</rjw_genes_twinkification_progress.stages.2.label>
+  <rjw_genes_twinkification_progress.stages.3.label>критически</rjw_genes_twinkification_progress.stages.3.label>
+  <rjw_genes_orgasm_rush_hediff.label>прилив от оргазма</rjw_genes_orgasm_rush_hediff.label>
+  <rjw_genes_orgasm_rush_hediff.description>Оргазм выводит носителей этого гена за пределы обычных возможностей.</rjw_genes_orgasm_rush_hediff.description>
+  <rjw_genes_orgasm_rush_hediff.stages.0.label>бодрость</rjw_genes_orgasm_rush_hediff.stages.0.label>
+  <rjw_genes_orgasm_rush_hediff.stages.1.label>заряд</rjw_genes_orgasm_rush_hediff.stages.1.label>
+  <rjw_genes_orgasm_rush_hediff.stages.2.label>сверхзаряд</rjw_genes_orgasm_rush_hediff.stages.2.label>
+  <rjw_genes_orgasmic_mytosis_hediff.label>Оргазмическая нестабильность</rjw_genes_orgasmic_mytosis_hediff.label>
+  <rjw_genes_orgasmic_mytosis_hediff.description>С каждым оргазмом носители этого гена становятся всё нестабильнее. На критическом уровне начинается митоз.</rjw_genes_orgasmic_mytosis_hediff.description>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.0.label>стабильно</rjw_genes_orgasmic_mytosis_hediff.stages.0.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.1.label>возбуждённо</rjw_genes_orgasmic_mytosis_hediff.stages.1.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.2.label>нестабильно</rjw_genes_orgasmic_mytosis_hediff.stages.2.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.3.label>критически</rjw_genes_orgasmic_mytosis_hediff.stages.3.label>
+  <rjw_genes_mytosis_shock_hediff.label>Шок после митоза</rjw_genes_mytosis_shock_hediff.label>
+  <rjw_genes_mytosis_shock_hediff.description>Недавно (успешно) завершился митоз. Это изнурительный процесс, и нужно время на восстановление. Пока оно идёт, новый митоз не начнётся.</rjw_genes_mytosis_shock_hediff.description>
+  <rjw_genes_mytosis_shock_hediff.stages.0.label>проходит</rjw_genes_mytosis_shock_hediff.stages.0.label>
+  <rjw_genes_mytosis_shock_hediff.stages.1.label>недавно</rjw_genes_mytosis_shock_hediff.stages.1.label>
+  <rjw_genes_genetic_rut.label>Течка</rjw_genes_genetic_rut.label>
+  <rjw_genes_genetic_rut.description>Течка этого персонажа вызвана генами.</rjw_genes_genetic_rut.description>
+  <rjw_genes_genetic_rut.stages.0.label>затихает</rjw_genes_genetic_rut.stages.0.label>
+  <rjw_genes_genetic_rut.stages.1.label>в разгаре</rjw_genes_genetic_rut.stages.1.label>
+  <LimbicStimulator.label>лимбический стимулятор</LimbicStimulator.label>
+  <LimbicStimulator.labelNoun>лимбический стимулятор</LimbicStimulator.labelNoun>
+  <LimbicStimulator.description>Вживлённый лимбический стимулятор.</LimbicStimulator.description>
+  <OvaryAgitator.label>стимулятор яичников</OvaryAgitator.label>
+  <OvaryAgitator.description>Вживлённый стимулятор яичников.</OvaryAgitator.description>
+  <Scrambler.label>дезориентатор</Scrambler.label>
+  <Scrambler.labelNoun>дезориентатор</Scrambler.labelNoun>
+  <Scrambler.description>Вживлённый дезориентатор.</Scrambler.description>
+</LanguageData>

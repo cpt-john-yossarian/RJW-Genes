@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_flirt.label>флирт</rjw_genes_flirt.label>
+  <rjw_genes_flirt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] с [RECIPIENT_nameDef] [TalkTopicLight].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [TalkTopicLight] с [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [TalkTopicLight] в разговоре с [RECIPIENT_nameDef].</li>
+    <li>talkedabout(p=4)-&gt;болтает</li>
+    <li>talkedabout-&gt;беседует</li>
+    <li>talkedabout-&gt;говорит</li>
+    <li>talkedabout-&gt;шутит</li>
+    <li>talkedabout-&gt;обменивается парой слов</li>
+    <li>commentedabout-&gt;высказывается</li>
+    <li>commentedabout-&gt;шутит</li>
+    <li>commentedabout-&gt;говорит пару слов</li>
+  </rjw_genes_flirt.logRulesInitiator.rulesStrings>
+</LanguageData>

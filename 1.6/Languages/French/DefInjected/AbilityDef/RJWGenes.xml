@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_ability_cockeater.label>manger un pénis</rjw_genes_ability_cockeater.label>
+  <rjw_genes_ability_cockeater.description>Mange le pénis d'une autre personne et rend de la fertiline selon sa taille.</rjw_genes_ability_cockeater.description>
+  <rjw_genes_ability_cocoonweaver.label>cocon</rjw_genes_ability_cocoonweaver.label>
+  <rjw_genes_ability_cocoonweaver.description>Enferme la victime dans un cocon (autonome). La victime ne peut pas bouger, mais elle peut être fécondée.</rjw_genes_ability_cocoonweaver.description>
+  <rjw_genes_ability_flight.label>voler</rjw_genes_ability_flight.label>
+  <rjw_genes_ability_flight.description>Vole jusqu'à un endroit proche grâce aux ailes.</rjw_genes_ability_flight.description>
+  <rjw_genes_ability_flight.verbProperties.label>voler</rjw_genes_ability_flight.verbProperties.label>
+  <rjw_genes_ability_mating_call.label>Appel à l'accouplement</rjw_genes_ability_mating_call.label>
+  <rjw_genes_ability_mating_call.description>Appelle les animaux proches pour qu'ils s'accouplent avec moi.</rjw_genes_ability_mating_call.description>
+  <rjw_genes_ability_mating_call.confirmationDialogText>Se faire saillir par des animaux n'est pas une mince affaire.\nCela peut finir par un esprit brisé, des organes génitaux déchirés et des grossesses hybrides.\nC'est peut-être ce que vous voulez.\nLe personnage va « se soumettre » et des insectes, par exemple, pourraient l'enfermer dans un cocon.\n\nVoulez-vous vraiment continuer ?</rjw_genes_ability_mating_call.confirmationDialogText>
+  <rjw_genes_ability_naked_prowess.label>prouesse nue</rjw_genes_ability_naked_prowess.label>
+  <rjw_genes_ability_naked_prowess.description>Renforce la force et la résistance du corps nu grâce à la fertiline.</rjw_genes_ability_naked_prowess.description>
+  <rjw_genes_ability_paralysingkiss.label>baiser paralysant</rjw_genes_ability_paralysingkiss.label>
+  <rjw_genes_ability_paralysingkiss.description>Paralyse brièvement quelqu'un d'un baiser.</rjw_genes_ability_paralysingkiss.description>
+  <rjw_genes_ability_pheromone_spit.label>crachat de phéromones</rjw_genes_ability_pheromone_spit.label>
+  <rjw_genes_ability_pheromone_spit.description>Crache une boule concentrée de phéromones animales pour marquer une cible. Les animaux proches tenteront de s'accoupler avec elle. Cela concerne tous les animaux : hostiles, amicaux et sauvages.</rjw_genes_ability_pheromone_spit.description>
+  <rjw_genes_ability_pussyheal.label>soin par le sexe</rjw_genes_ability_pussyheal.label>
+  <rjw_genes_ability_pussyheal.description>Viole une autre personne pour la soigner grâce au pouvoir de guérison particulier du vagin.</rjw_genes_ability_pussyheal.description>
+  <rjw_genes_ability_seduce.label>séduire</rjw_genes_ability_seduce.label>
+  <rjw_genes_ability_seduce.description>Séduit la cible pour qu'elle s'approche.</rjw_genes_ability_seduce.description>
+</LanguageData>

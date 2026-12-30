@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <AbilityDisabledNoFertilinGene>필요한 정력정수 유전자가 없습니다.</AbilityDisabledNoFertilinGene>
+  <AbilityDisabledNoFertilin>사용할 정력정수가 부족합니다.</AbilityDisabledNoFertilin>
+  <NeverSeekFertilin>정력정수를 찾지 않습니다.</NeverSeekFertilin>
+  <SeekFertilinBelow>미만일 경우 정력정수 찾기</SeekFertilinBelow>
+  <MentalBreakNoFertilin>정력정수가 부족해서 일어난 일입니다.</MentalBreakNoFertilin>
+  <AlertLowFertilin>정력정수 낮음</AlertLowFertilin>
+  <AlertLowFertilinDesc>정력정수가 부족한 정착민이 있습니다. 이제 정력정수를 얻기 위해 강간이나 수간까지 고려할 만큼 절박해집니다(이미 그러고 있지 않았다면). 정력정수가 바닥나면 이성을 잃고 닥치는 대로 강간하기 시작합니다</AlertLowFertilinDesc>
+  <SuccubusLeaving>{0}(은)는 정착민들에게서 충분히 배를 채우고 이제 떠납니다.</SuccubusLeaving>
+  <rjw_genes_sexdemon_visit_incident_label>음란한 꿈</rjw_genes_sexdemon_visit_incident_label>
+  <rjw_genes_sexdemon_visit_incident_description>정착민들의 음란한 꿈이 서큐버스를 불러들였습니다.\n\n며칠 동안 머물며 정착민들을 유혹하려 할 것입니다. 정착민들의 잠자리 솜씨에 감탄하면 정착지에 합류하기로 할 수도 있습니다.</rjw_genes_sexdemon_visit_incident_description>
+  <rjw_genes_succubus_joins_letter_label>손님 합류</rjw_genes_succubus_joins_letter_label>
+  <rjw_genes_succubus_joins_letter_description>{0}의 마음에 이곳이 쏙 들었습니다. 이제 여기에 머물기로 했습니다.</rjw_genes_succubus_joins_letter_description>
+  <KR_Reason_organ_harvest_rjw_genes_cock_eaten>자지를 물어뜯어 먹음</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+</LanguageData>

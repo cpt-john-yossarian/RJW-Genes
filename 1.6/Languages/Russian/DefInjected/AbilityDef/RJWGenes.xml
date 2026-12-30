@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_ability_cockeater.label>съесть член</rjw_genes_ability_cockeater.label>
+  <rjw_genes_ability_cockeater.description>Съесть член другого персонажа. Восстанавливает фертилин в зависимости от размера члена.</rjw_genes_ability_cockeater.description>
+  <rjw_genes_ability_cocoonweaver.label>кокон</rjw_genes_ability_cocoonweaver.label>
+  <rjw_genes_ability_cocoonweaver.description>Заматывает жертву в (самоподдерживающийся) кокон. Жертва не может двигаться, но её можно оплодотворить.</rjw_genes_ability_cocoonweaver.description>
+  <rjw_genes_ability_flight.label>полёт</rjw_genes_ability_flight.label>
+  <rjw_genes_ability_flight.description>Перелететь на небольшое расстояние с помощью крыльев.</rjw_genes_ability_flight.description>
+  <rjw_genes_ability_flight.verbProperties.label>полёт</rjw_genes_ability_flight.verbProperties.label>
+  <rjw_genes_ability_mating_call.label>Брачный зов</rjw_genes_ability_mating_call.label>
+  <rjw_genes_ability_mating_call.description>Призывает ближайших животных спариться со мной.</rjw_genes_ability_mating_call.description>
+  <rjw_genes_ability_mating_call.confirmationDialogText>Спаривание с животными — дело нелёгкое.\nОно может закончиться сломленной психикой, разрывами гениталий и беременностью гибридами.\nМожет быть, этого вы и хотите.\nПерсонаж «покорится», и, например, насекомые могут заключить его в кокон.\n\nТочно продолжить?</rjw_genes_ability_mating_call.confirmationDialogText>
+  <rjw_genes_ability_naked_prowess.label>нагая мощь</rjw_genes_ability_naked_prowess.label>
+  <rjw_genes_ability_naked_prowess.description>Усилить нагое тело фертилином, сделав его сильнее и выносливее.</rjw_genes_ability_naked_prowess.description>
+  <rjw_genes_ability_paralysingkiss.label>парализующий поцелуй</rjw_genes_ability_paralysingkiss.label>
+  <rjw_genes_ability_paralysingkiss.description>Ненадолго парализовать кого-нибудь поцелуем.</rjw_genes_ability_paralysingkiss.description>
+  <rjw_genes_ability_pheromone_spit.label>феромоновый плевок</rjw_genes_ability_pheromone_spit.label>
+  <rjw_genes_ability_pheromone_spit.description>Плюнуть сгустком звериных феромонов и пометить цель. Животные поблизости попытаются с ней спариться. Это касается всех животных: враждебных, дружелюбных и диких.</rjw_genes_ability_pheromone_spit.description>
+  <rjw_genes_ability_pussyheal.label>лечение сексом</rjw_genes_ability_pussyheal.label>
+  <rjw_genes_ability_pussyheal.description>Изнасиловать другого персонажа и вылечить его особой целебной силой своей вагины.</rjw_genes_ability_pussyheal.description>
+  <rjw_genes_ability_seduce.label>соблазнить</rjw_genes_ability_seduce.label>
+  <rjw_genes_ability_seduce.description>Соблазнить цель, чтобы она подошла к соблазнителю.</rjw_genes_ability_seduce.description>
+</LanguageData>

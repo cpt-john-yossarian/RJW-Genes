@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_receptive.label>받아들이는 쪽</rjw_genes_receptive.label>
+  <rjw_genes_receptive.description>이 유전자의 보유자는 섹스할 때 받아들이는 쪽을 강하게 선호하며, 가능하면 언제나 삽입당하려 합니다. Passive 기벽을 줍니다.</rjw_genes_receptive.description>
+  <rjw_genes_dominant_mount.label>주도하는 쪽</rjw_genes_dominant_mount.label>
+  <rjw_genes_dominant_mount.description>이 유전자의 보유자는 섹스할 때 위에 있는 것을 강하게 선호하며, 가능하면 언제나 삽입하려 합니다. Active 기벽을 줍니다.</rjw_genes_dominant_mount.description>
+  <rjw_genes_youth_seeker.label>연하 선호</rjw_genes_youth_seeker.label>
+  <rjw_genes_youth_seeker.description>이 유전자의 보유자는 자신보다 나이가 적은 성인 상대에게 끌립니다. 각자가 자연 수명을 얼마나 살았는지로 판단합니다. Prefers younger 기벽을 줍니다.</rjw_genes_youth_seeker.description>
+  <rjw_genes_elder_seeker.label>연상 선호</rjw_genes_elder_seeker.label>
+  <rjw_genes_elder_seeker.description>이 유전자의 보유자는 자신보다 나이가 많은 상대에게 끌립니다. 각자가 자연 수명을 얼마나 살았는지로 판단합니다. Prefers older 기벽을 줍니다.</rjw_genes_elder_seeker.description>
+</LanguageData>

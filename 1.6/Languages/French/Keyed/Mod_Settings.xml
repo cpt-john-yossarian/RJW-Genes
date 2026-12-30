@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_settings_genitalia_resizing_age>Âge du changement de taille des organes génitaux :</rjw_genes_settings_genitalia_resizing_age>
+  <rjw_genes_settings_genitalia_resizing_postfix> ans</rjw_genes_settings_genitalia_resizing_postfix>
+  <rjw_genes_settings_genitalia_resizing_age_explanation>À cet âge (en années biologiques), les gènes qui changent la taille s'appliquent. Cela évite les changements et les problèmes liés à la croissance des personnages, mais c'est aussi par « éthique ».</rjw_genes_settings_genitalia_resizing_age_explanation>
+  <rjw_genes_settings_fertilin_gain_from_animals>Fertiline obtenue des animaux :</rjw_genes_settings_fertilin_gain_from_animals>
+  <rjw_genes_settings_fertilin_gain_from_animals_explanation>% de fertiline obtenue (par rapport à un humain).</rjw_genes_settings_fertilin_gain_from_animals_explanation>
+  <rjw_genes_settings_sexdemon_spawn_key>Visites de démons du sexe</rjw_genes_settings_sexdemon_spawn_key>
+  <rjw_genes_settings_sexdemon_spawn_explanation>Si l'option est activée, des incubes et des succubes peuvent apparaître lors d'un événement.</rjw_genes_settings_sexdemon_spawn_explanation>
+  <rjw_genes_settings_sexdemon_group_spawn_key>Groupes de démons du sexe</rjw_genes_settings_sexdemon_group_spawn_key>
+  <rjw_genes_settings_sexdemon_group_spawn_explanation>Plusieurs démons du sexe peuvent apparaître lors d'un même événement</rjw_genes_settings_sexdemon_group_spawn_explanation>
+  <rjw_genes_settings_sexdemon_succubi_spawn_key>Succubes</rjw_genes_settings_sexdemon_succubi_spawn_key>
+  <rjw_genes_settings_sexdemon_succubi_spawn_explanation>Autoriser les succubes à apparaître lors de cet événement</rjw_genes_settings_sexdemon_succubi_spawn_explanation>
+  <rjw_genes_settings_sexdemon_incubi_spawn_key>Incubes</rjw_genes_settings_sexdemon_incubi_spawn_key>
+  <rjw_genes_settings_sexdemon_incubi_spawn_explanation>Autoriser les incubes à apparaître lors de cet événement</rjw_genes_settings_sexdemon_incubi_spawn_explanation>
+  <rjw_genes_settings_regret_stealing_love_key>Regret après l'amour volé</rjw_genes_settings_regret_stealing_love_key>
+  <rjw_genes_settings_regret_stealing_love_explanation>Si l'option est désactivée, la séduction ne donne pas de mauvaises pensées aux personnages.</rjw_genes_settings_regret_stealing_love_explanation>
+  <rjw_genes_settings_animal_mating_needs_penis_key>Accouplement animal : vérifier les organes</rjw_genes_settings_animal_mating_needs_penis_key>
+  <rjw_genes_settings_animal_mating_needs_penis_explanation>Si l'option est activée, seuls les animaux qui « peuvent violer » réagissent à une impulsion d'accouplement. En général, seuls les mâles s'accouplent alors.</rjw_genes_settings_animal_mating_needs_penis_explanation>
+  <rjw_genes_genetic_disease_header_key>MST génétiques</rjw_genes_genetic_disease_header_key>
+  <rjw_genes_settings_genetic_disease_spread_key>Propagation des MST génétiques</rjw_genes_settings_genetic_disease_spread_key>
+  <rjw_genes_settings_genetic_disease_spread_explanation>Si la case est cochée, certains gènes se propagent lors des rapports sexuels.</rjw_genes_settings_genetic_disease_spread_explanation>
+  <rjw_genes_genetic_disease_as_endogenes_key>MST génétiques en gènes germinaux</rjw_genes_genetic_disease_as_endogenes_key>
+  <rjw_genes_genetic_disease_as_endogenes_explanation>Si la case est cochée, les maladies génétiques sont ajoutées comme gènes germinaux. Sinon, elles le sont comme xénogènes.</rjw_genes_genetic_disease_as_endogenes_explanation>
+  <rjw_genes_genetic_disease_spread_only_on_penetrative_sex_key>MST génétiques seulement avec pénétration</rjw_genes_genetic_disease_spread_only_on_penetrative_sex_key>
+  <rjw_genes_genetic_disease_spread_only_on_penetrative_sex_explanation>Si la case est cochée, les MST génétiques ne se propagent qu'avec pénétration. Sinon, tout type de rapport compte.</rjw_genes_genetic_disease_spread_only_on_penetrative_sex_explanation>
+  <rjw_genes_settings_generous_donor_cheatmode_key>donneur généreux : mode triche</rjw_genes_settings_generous_donor_cheatmode_key>
+  <rjw_genes_settings_generous_donor_cheatmode_explanation>Si l'option est activée, les personnages ayant « donneur généreux » ne sont ni drainés ni à court de fertiline. Ils peuvent donc nourrir succubes et incubes sans arrêt. Cela rend leur entretien bien plus facile, et vous ne devriez pas l'utiliser.</rjw_genes_settings_generous_donor_cheatmode_explanation>
+  <rjw_genes_settings_detailed_debug_key>débogage détaillé</rjw_genes_settings_detailed_debug_key>
+  <rjw_genes_settings_detailed_debug_explanation>Ajoute au journal des informations détaillées sur les interactions et les gènes.</rjw_genes_settings_detailed_debug_explanation>
+  <rjw_genes_settings_reset_key>Réinitialiser les valeurs par défaut</rjw_genes_settings_reset_key>
+  <rjw_genes_settings_reset_confirm>Réinitialiser tous les réglages de RJW Genes de cette page à leurs valeurs par défaut ?</rjw_genes_settings_reset_confirm>
+</LanguageData>

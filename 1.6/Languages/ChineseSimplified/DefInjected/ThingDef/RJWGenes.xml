@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <Bioscaffold.label>生物支架</Bioscaffold.label>
+  <Bioscaffold.description>由纳米机械构建的一次性有机网格材料，应在怀孕前植入女性的子宫。它为胎儿提供富含养分的环境，使其生长更快。</Bioscaffold.description>
+  <LimbicStimulator.label>边缘系统刺激器</LimbicStimulator.label>
+  <LimbicStimulator.description>一种深植于大脑奖赏中枢的植入物，持续缓慢地释放化学刺激，大大增加对爱爱的需求。据说这种需求会强烈到驱使人们强迫他人，即使他们平时不会这样做。爱爱之后的清醒会让植入者感到极乐，但如果他们平时不会强迫他人，也可能会感到懊悔，至少在习惯之前是这样。</LimbicStimulator.description>
+  <OvaryAgitator.label>卵巢激发器</OvaryAgitator.label>
+  <OvaryAgitator.description>一种粗糙的奴隶贩子植入物，用于增加排卵时释放的卵子数量，从而提高每次怀孕生下多个孩子的可能性。它的使用主要限于缺乏克隆设施的边缘世界，因为大多数文明统一的世界都已将其取缔。\n\n虽然它最初能提高生育能力，但植入物会在数年内慢慢耗尽受害者的卵巢，直至不育。被植入者的盟友会被激怒。</OvaryAgitator.description>
+  <Scrambler.label>扰脑器</Scrambler.label>
+  <Scrambler.description>一种类似颅钉的奴隶贩子植入物，能通过复杂的纳米电极网络将令人迷乱的影像直接注入大脑的视觉皮层。被植入者往往会回避社交，以减少额外的刺激。由于思维混乱，他们的身体也会变得温顺，很容易任人摆布。被植入者的盟友会被激怒。</Scrambler.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <AbilityDisabledNoFertilinGene>No tiene el gen de fertilina necesario.</AbilityDisabledNoFertilinGene>
+  <AbilityDisabledNoFertilin>No hay suficiente fertilina para usarlo.</AbilityDisabledNoFertilin>
+  <NeverSeekFertilin>No buscar nunca fertilina.</NeverSeekFertilin>
+  <SeekFertilinBelow>Buscar fertilina por debajo de</SeekFertilinBelow>
+  <MentalBreakNoFertilin>Ha ocurrido por tener poca fertilina.</MentalBreakNoFertilin>
+  <AlertLowFertilin>Fertilina baja</AlertLowFertilin>
+  <AlertLowFertilinDesc>Un colono tiene poca fertilina. Su desesperación ya es tal que puede recurrir a la violación o al bestialismo para obtenerla (si no lo hacía ya). Si la fertilina llega a cero, perderá la razón y empezará a violar al azar</AlertLowFertilinDesc>
+  <SuccubusLeaving>{0} ya se ha alimentado bastante de tus colonos y ahora se marcha.</SuccubusLeaving>
+  <rjw_genes_sexdemon_visit_incident_label>Sueños húmedos</rjw_genes_sexdemon_visit_incident_label>
+  <rjw_genes_sexdemon_visit_incident_description>Los sueños húmedos de tus colonos han atraído a unos súcubos.\n\nSe quedarán un par de días e intentarán seducir a tus colonos. Quizá decidan unirse a la colonia si les impresionan las dotes sexuales de tus colonos.</rjw_genes_sexdemon_visit_incident_description>
+  <rjw_genes_succubus_joins_letter_label>Un huésped se une</rjw_genes_succubus_joins_letter_label>
+  <rjw_genes_succubus_joins_letter_description>A {0} le gusta estar aquí y ha decidido quedarse.</rjw_genes_succubus_joins_letter_description>
+  <KR_Reason_organ_harvest_rjw_genes_cock_eaten>Arrancó un pene de un mordisco y se lo comió</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+</LanguageData>

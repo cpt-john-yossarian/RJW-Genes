@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <Bioscaffold.label>bioéchafaudage</Bioscaffold.label>
+  <Bioscaffold.description>Un treillis organique à usage unique, construit par des nanites, à installer dans l'utérus d'une femme avant la grossesse. Il offre un milieu enrichi où le bébé à naître grandit plus vite.</Bioscaffold.description>
+  <LimbicStimulator.label>stimulateur limbique</LimbicStimulator.label>
+  <LimbicStimulator.description>Un implant de stimulation chimique perpétuelle à libération lente, logé au plus profond du centre de la récompense du cerveau, qui augmente fortement le besoin de faire l'amour. On dit que ce besoin devient si fort qu'il peut pousser des gens à s'imposer aux autres, même s'ils ne le feraient pas autrement. La clarté d'après l'amour plonge le porteur dans la béatitude, mais il peut aussi éprouver du regret s'il a forcé quelqu'un contre sa nature, du moins jusqu'à ce qu'il s'y habitue.</LimbicStimulator.description>
+  <OvaryAgitator.label>agitateur ovarien</OvaryAgitator.label>
+  <OvaryAgitator.description>Un implant d'esclavagiste rudimentaire qui augmente le nombre d'ovules libérés à l'ovulation, et donc la probabilité d'avoir plusieurs enfants par grossesse. Son usage se limite surtout aux mondes périphériques sans installations de clonage, car la plupart des mondes civilisés et unifiés l'ont interdit.\n\nS'il améliore d'abord la fertilité, l'implant épuise lentement les ovaires de la victime en quelques années, jusqu'à la stérilité. Les alliés des victimes seront furieux.</OvaryAgitator.description>
+  <Scrambler.label>brouilleur mental</Scrambler.label>
+  <Scrambler.description>Un implant d'esclavagiste, semblable à la tenaille mentale, qui injecte des images déroutantes directement dans le cortex visuel par un réseau complexe de nanoélectrodes. Les victimes ont tendance à s'isoler pour limiter les stimulations. Leur confusion les rend aussi physiquement dociles, et il est facile de s'imposer à elles. Les alliés des victimes seront furieux.</Scrambler.description>
+</LanguageData>

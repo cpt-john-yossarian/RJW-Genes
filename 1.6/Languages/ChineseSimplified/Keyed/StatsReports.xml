@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <StatsReport_NoChildren>没有孩子。</StatsReport_NoChildren>
+  <StatsReport_ManyChildren>孩子不少。</StatsReport_ManyChildren>
+  <StatsReport_VeryManyChildren>孩子非常多。</StatsReport_VeryManyChildren>
+  <RJW_Genes_GenitalsNotAlterable>无法对{PAWN_nameDef}的生殖器进行基因适配或改变。</RJW_Genes_GenitalsNotAlterable>
+</LanguageData>

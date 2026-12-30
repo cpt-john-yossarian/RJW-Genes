@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.label>정액 팽창 상쇄</RJW_Genes_Cumpilation_Cumflation_Counter.label>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.labelNoun>정액 팽창 상쇄</RJW_Genes_Cumpilation_Cumflation_Counter.labelNoun>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.description>꽤 잘 견디는 모양입니다.</RJW_Genes_Cumpilation_Cumflation_Counter.description>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.stages.0.label>상쇄: 조금</RJW_Genes_Cumpilation_Cumflation_Counter.stages.0.label>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.stages.1.label>상쇄: 약간</RJW_Genes_Cumpilation_Cumflation_Counter.stages.1.label>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.stages.2.label>상쇄: 보통</RJW_Genes_Cumpilation_Cumflation_Counter.stages.2.label>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.stages.3.label>상쇄: 강함</RJW_Genes_Cumpilation_Cumflation_Counter.stages.3.label>
+  <RJW_Genes_Cumpilation_Cumflation_Counter.stages.4.label>상쇄: 극심함</RJW_Genes_Cumpilation_Cumflation_Counter.stages.4.label>
+  <rjw_genes_filled_living_cumbucket.label>채워진 살아 있는 정액통</rjw_genes_filled_living_cumbucket.label>
+  <rjw_genes_filled_living_cumbucket.description>이 캐릭터는 (채워진) 살아 있는 정액통입니다. 아낌없는 기증 덕분에, 가져갈 수 있는 정액을 천천히 만들어 냅니다.</rjw_genes_filled_living_cumbucket.description>
+  <rjw_genes_filled_living_cumbucket.stages.0.label>약간</rjw_genes_filled_living_cumbucket.stages.0.label>
+  <rjw_genes_filled_living_cumbucket.stages.1.label>보통</rjw_genes_filled_living_cumbucket.stages.1.label>
+  <rjw_genes_filled_living_cumbucket.stages.2.label>가득 참</rjw_genes_filled_living_cumbucket.stages.2.label>
+  <rjw_genes_filled_living_cumbucket.stages.3.label>넘침</rjw_genes_filled_living_cumbucket.stages.3.label>
+  <rjw_genes_filled_living_cumbucket.stages.4.label>살아 있는 저장고</rjw_genes_filled_living_cumbucket.stages.4.label>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.label>정액 채움 상쇄</RJW_Genes_Cumpilation_Cumstuffed_Counter.label>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.labelNoun>정액 채움 상쇄</RJW_Genes_Cumpilation_Cumstuffed_Counter.labelNoun>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.description>꽤 잘 견디는 모양입니다.</RJW_Genes_Cumpilation_Cumstuffed_Counter.description>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.0.label>상쇄: 조금 부풂</RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.0.label>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.1.label>상쇄: 부풂</RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.1.label>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.2.label>상쇄: 가득 참</RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.2.label>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.3.label>상쇄: 꽉 참</RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.3.label>
+  <RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.4.label>상쇄: 터질 듯함</RJW_Genes_Cumpilation_Cumstuffed_Counter.stages.4.label>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.label>곤충 정액 채움 상쇄</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.label>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.labelNoun>곤충 정액 채움 상쇄</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.labelNoun>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.description>꽤 잘 견디는 모양입니다.</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.description>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.0.label>상쇄: 조금 부풂</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.0.label>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.1.label>상쇄: 부풂</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.1.label>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.2.label>상쇄: 가득 참</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.2.label>
+  <RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.3.label>상쇄: 터질 듯함</RJW_Genes_Cumpilation_InsectSpunkStuffed_Counter.stages.3.label>
+</LanguageData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <DomSuccubusTail_Tailjob_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [INITIATOR_nameDef] ласкает хвостом: [RECIPIENT_nameDef].</li>
+  </DomSuccubusTail_Tailjob_RP.rulePack.rulesStrings>
+  <DomSuccubusTail_Vaginal_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [INITIATOR_nameDef] проникает хвостом в вагину: [RECIPIENT_nameDef].</li>
+  </DomSuccubusTail_Vaginal_RP.rulePack.rulesStrings>
+  <DomSuccubusTail_Anal_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [INITIATOR_nameDef] проникает хвостом в анус: [RECIPIENT_nameDef].</li>
+  </DomSuccubusTail_Anal_RP.rulePack.rulesStrings>
+  <DomSuccubusTail_Envelop_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [INITIATOR_nameDef] обхватывает хвостом член: [RECIPIENT_nameDef].</li>
+  </DomSuccubusTail_Envelop_RP.rulePack.rulesStrings>
+  <SubSuccubusTail_Tailjob_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [RECIPIENT_nameDef] ласкает хвостом: [INITIATOR_nameDef].</li>
+  </SubSuccubusTail_Tailjob_RP.rulePack.rulesStrings>
+  <SubSuccubusTail_Vaginal_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [RECIPIENT_nameDef] проникает хвостом в вагину: [INITIATOR_nameDef].</li>
+  </SubSuccubusTail_Vaginal_RP.rulePack.rulesStrings>
+  <SubSuccubusTail_Anal_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [RECIPIENT_nameDef] проникает хвостом в анус: [INITIATOR_nameDef].</li>
+  </SubSuccubusTail_Anal_RP.rulePack.rulesStrings>
+  <SubSuccubusTail_Envelop_RP.rulePack.rulesStrings>
+    <li>sent-&gt; [RECIPIENT_nameDef] обхватывает хвостом член: [INITIATOR_nameDef].</li>
+  </SubSuccubusTail_Envelop_RP.rulePack.rulesStrings>
+</LanguageData>

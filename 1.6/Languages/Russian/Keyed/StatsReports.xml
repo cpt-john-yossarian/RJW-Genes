@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <StatsReport_NoChildren>Нет детей.</StatsReport_NoChildren>
+  <StatsReport_ManyChildren>Довольно много детей.</StatsReport_ManyChildren>
+  <StatsReport_VeryManyChildren>Очень много детей.</StatsReport_VeryManyChildren>
+  <RJW_Genes_GenitalsNotAlterable>Гениталии персонажа {PAWN_nameDef} нельзя генетически приспособить или изменить.</RJW_Genes_GenitalsNotAlterable>
+</LanguageData>

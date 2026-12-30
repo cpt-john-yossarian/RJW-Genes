@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_gender.label>genre</rjw_genes_gender.label>
+  <rjw_genes_genitalia_type.label>cosmétique - type d'organes génitaux</rjw_genes_genitalia_type.label>
+  <rjw_genes_genitalia_extras.label>nombre d'organes génitaux</rjw_genes_genitalia_extras.label>
+  <rjw_genes_genitalia_size.label>taille et attributs des organes génitaux</rjw_genes_genitalia_size.label>
+  <rjw_genes_breeding.label>reproduction</rjw_genes_breeding.label>
+  <rjw_genes_fluids.label>fluides</rjw_genes_fluids.label>
+  <rjw_genes_damage.label>dégâts génitaux</rjw_genes_damage.label>
+  <rjw_genes_special.label>capacités génitales spéciales</rjw_genes_special.label>
+  <rjw_genes_fertilin.label>fertiline</rjw_genes_fertilin.label>
+  <rjw_genes_diseases.label>MST génétiques</rjw_genes_diseases.label>
+</LanguageData>

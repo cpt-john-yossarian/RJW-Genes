@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_ability_cockeater.label>comer pene</rjw_genes_ability_cockeater.label>
+  <rjw_genes_ability_cockeater.description>Come el pene de otra persona y recupera fertilina según su tamaño.</rjw_genes_ability_cockeater.description>
+  <rjw_genes_ability_cocoonweaver.label>capullo</rjw_genes_ability_cocoonweaver.label>
+  <rjw_genes_ability_cocoonweaver.description>Envuelve a la víctima en un capullo (que se mantiene solo). La víctima no puede moverse, pero se la puede fecundar.</rjw_genes_ability_cocoonweaver.description>
+  <rjw_genes_ability_flight.label>volar</rjw_genes_ability_flight.label>
+  <rjw_genes_ability_flight.description>Vuela a un lugar cercano con tus alas.</rjw_genes_ability_flight.description>
+  <rjw_genes_ability_flight.verbProperties.label>volar</rjw_genes_ability_flight.verbProperties.label>
+  <rjw_genes_ability_mating_call.label>Llamada de apareamiento</rjw_genes_ability_mating_call.label>
+  <rjw_genes_ability_mating_call.description>Llama a los animales cercanos para que se apareen conmigo.</rjw_genes_ability_mating_call.description>
+  <rjw_genes_ability_mating_call.confirmationDialogText>Dejarse montar por animales no es asunto fácil.\nPuede acabar en una mente rota, genitales desgarrados y embarazos híbridos.\nQuizá sea lo que quieres.\nEl personaje se «someterá» y, por ejemplo, los insectos podrían envolverlo en un capullo.\n\n¿Seguro que quieres continuar?</rjw_genes_ability_mating_call.confirmationDialogText>
+  <rjw_genes_ability_naked_prowess.label>poderío desnudo</rjw_genes_ability_naked_prowess.label>
+  <rjw_genes_ability_naked_prowess.description>Refuerza con fertilina la fuerza y la resistencia de tu cuerpo desnudo.</rjw_genes_ability_naked_prowess.description>
+  <rjw_genes_ability_paralysingkiss.label>beso paralizante</rjw_genes_ability_paralysingkiss.label>
+  <rjw_genes_ability_paralysingkiss.description>Paraliza brevemente a alguien con un beso.</rjw_genes_ability_paralysingkiss.description>
+  <rjw_genes_ability_pheromone_spit.label>escupitajo de feromonas</rjw_genes_ability_pheromone_spit.label>
+  <rjw_genes_ability_pheromone_spit.description>Escupe una bola concentrada de feromonas animales para marcar a un objetivo. Los animales cercanos intentarán aparearse con él. Eso incluye a todos los animales: hostiles, amistosos y salvajes.</rjw_genes_ability_pheromone_spit.description>
+  <rjw_genes_ability_pussyheal.label>curación sexual</rjw_genes_ability_pussyheal.label>
+  <rjw_genes_ability_pussyheal.description>Viola a otra persona para curarla con el poder curativo especial de tu vagina.</rjw_genes_ability_pussyheal.description>
+  <rjw_genes_ability_seduce.label>seducir</rjw_genes_ability_seduce.label>
+  <rjw_genes_ability_seduce.description>Seduce al objetivo para que se acerque.</rjw_genes_ability_seduce.description>
+</LanguageData>

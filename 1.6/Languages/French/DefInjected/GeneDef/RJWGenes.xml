@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_mechbreeder.label>géniteur de mécanoïdes</rjw_genes_mechbreeder.label>
+  <rjw_genes_mechbreeder.description>Les porteurs de ce gène peuvent donner naissance à des mécanoïdes sans être blessés.</rjw_genes_mechbreeder.description>
+  <rjw_genes_zoophile.label>zoophile</rjw_genes_zoophile.label>
+  <rjw_genes_zoophile.description>Les porteurs de ce gène sont attirés sexuellement par les animaux.</rjw_genes_zoophile.description>
+  <rjw_genes_fertile_anus.label>anus fertile</rjw_genes_fertile_anus.label>
+  <rjw_genes_fertile_anus.description>Les porteurs de ce gène ont un utérus fonctionnel même sans vagin. Chez les hommes, il est relié à la cavité anale et permet une grossesse normale.</rjw_genes_fertile_anus.description>
+  <rjw_genes_insectincubator.label>incubateur à insectes</rjw_genes_insectincubator.label>
+  <rjw_genes_insectincubator.description>Les porteurs de ce gène fécondent les œufs d'insectes déposés en eux.</rjw_genes_insectincubator.description>
+  <rjw_genes_insectbreeder.label>fécondateur d'insectes</rjw_genes_insectbreeder.label>
+  <rjw_genes_insectbreeder.description>Les porteurs de ce gène peuvent féconder des œufs avec n'importe quel pénis fertile.</rjw_genes_insectbreeder.description>
+  <rjw_genes_fervent_ovipositor.label>ovipositeur ardent</rjw_genes_fervent_ovipositor.label>
+  <rjw_genes_fervent_ovipositor.description>Les porteurs de ce gène dotés d'un ovipositeur femelle (qui produit des œufs) en produisent beaucoup plus vite.</rjw_genes_fervent_ovipositor.description>
+  <rjw_genes_mating_call.label>appel à l'accouplement</rjw_genes_mating_call.label>
+  <rjw_genes_mating_call.description>Les porteurs de ce gène peuvent appeler les animaux proches et les inviter à s'accoupler.</rjw_genes_mating_call.description>
+  <rjw_genes_pheromone_spit.label>crachat de phéromones</rjw_genes_pheromone_spit.label>
+  <rjw_genes_pheromone_spit.description>Les porteurs de ce gène peuvent libérer sur autrui une bouffée de phéromones qui attire les animaux proches et leur donne envie de s'accoupler.</rjw_genes_pheromone_spit.description>
+  <rjw_genes_hardwired_progenity.label>instinct de procréation</rjw_genes_hardwired_progenity.label>
+  <rjw_genes_hardwired_progenity.description>Les porteurs de ce gène ont besoin de procréer. Sans enfants, ils subissent des effets négatifs ; avec une descendance nombreuse, leurs capacités augmentent.</rjw_genes_hardwired_progenity.description>
+  <rjw_genes_basic_rut.label>rut</rjw_genes_basic_rut.label>
+  <rjw_genes_basic_rut.description>Les porteurs de ce gène peuvent entrer en rut, ce qui augmente fortement leur activité sexuelle.</rjw_genes_basic_rut.description>
+  <rjw_genes_succubus_wings.label>ailes de succube</rjw_genes_succubus_wings.label>
+  <rjw_genes_succubus_wings.description>Les porteurs de ce gène développent des ailes de succube.</rjw_genes_succubus_wings.description>
+  <rjw_genes_succubus_tail.label>queue de succube</rjw_genes_succubus_tail.label>
+  <rjw_genes_succubus_tail.description>Les porteurs de ce gène développent une queue élancée terminée par un cœur, qui peut agir comme un cinquième membre habile.</rjw_genes_succubus_tail.description>
+  <rjw_genes_unbreakable.label>incassable</rjw_genes_unbreakable.label>
+  <rjw_genes_unbreakable.description>Les porteurs de ce gène ne subissent aucun malus d'humeur ou social après un viol, et ne peuvent pas être brisés longtemps.</rjw_genes_unbreakable.description>
+  <rjw_genes_elasticity.label>élasticité</rjw_genes_elasticity.label>
+  <rjw_genes_elasticity.description>Les porteurs de ce gène ne sont pas blessés par l'étirement dû à de grosses pénétrations ou à de grands volumes de fluide.</rjw_genes_elasticity.description>
+  <rjw_genes_genetic_disease_immunity.label>immunité aux maladies génétiques</rjw_genes_genetic_disease_immunity.label>
+  <rjw_genes_genetic_disease_immunity.description>Les porteurs de ce gène sont immunisés contre les MST génétiques et certains autres gènes aux effets secondaires négatifs.</rjw_genes_genetic_disease_immunity.description>
+  <rjw_genes_disease_carrier.label>porteur de maladies</rjw_genes_disease_carrier.label>
+  <rjw_genes_disease_carrier.description>Les porteurs de ce gène n'ont aucun symptôme des MST génétiques, mais peuvent les transmettre lors des rapports.</rjw_genes_disease_carrier.description>
+  <rjw_genes_minor_vulnerability.label>vulnérabilité mineure</rjw_genes_minor_vulnerability.label>
+  <rjw_genes_minor_vulnerability.description>Les porteurs de ce gène sont un peu plus vulnérables et des cibles de viol légèrement plus attirantes.</rjw_genes_minor_vulnerability.description>
+  <rjw_genes_major_vulnerability.label>vulnérabilité majeure</rjw_genes_major_vulnerability.label>
+  <rjw_genes_major_vulnerability.description>Les porteurs de ce gène sont plus vulnérables et des cibles de viol plus attirantes.</rjw_genes_major_vulnerability.description>
+  <rjw_genes_infectious_blocked_masturbation.label>blocage de la masturbation contagieux</rjw_genes_infectious_blocked_masturbation.label>
+  <rjw_genes_infectious_blocked_masturbation.description>Les porteurs de ce gène ne peuvent pas se masturber : il leur faut un partenaire ou du matériel.</rjw_genes_infectious_blocked_masturbation.description>
+  <rjw_genes_infectious_low_fertility.label>faible fertilité contagieuse</rjw_genes_infectious_low_fertility.label>
+  <rjw_genes_infectious_low_fertility.description>Les porteurs de cette maladie génétique ont une fertilité réduite.</rjw_genes_infectious_low_fertility.description>
+  <rjw_genes_infectious_increased_sex_need.label>besoin sexuel accru contagieux</rjw_genes_infectious_increased_sex_need.label>
+  <rjw_genes_infectious_increased_sex_need.description>Les porteurs de cette maladie génétique ont besoin de plus de sexe.</rjw_genes_infectious_increased_sex_need.description>
+  <rjw_genes_infectious_major_increased_sex_need.label>besoin sexuel fortement accru contagieux</rjw_genes_infectious_major_increased_sex_need.label>
+  <rjw_genes_infectious_major_increased_sex_need.description>Les porteurs de cette maladie génétique ont besoin de beaucoup plus de sexe.</rjw_genes_infectious_major_increased_sex_need.description>
+  <rjw_genes_infectious_hypersexuality.label>hypersexualité contagieuse</rjw_genes_infectious_hypersexuality.label>
+  <rjw_genes_infectious_hypersexuality.description>Les porteurs de cette maladie génétique sont hypersexuels et peuvent transmettre ce gène lors des rapports.</rjw_genes_infectious_hypersexuality.description>
+  <rjw_genes_infectious_bisexuality.label>bisexualité contagieuse</rjw_genes_infectious_bisexuality.label>
+  <rjw_genes_infectious_bisexuality.description>Les porteurs de cette maladie génétique sont bisexuels et peuvent transmettre ce gène lors des rapports.</rjw_genes_infectious_bisexuality.description>
+  <rjw_genes_infectious_homosexuality.label>homosexualité contagieuse</rjw_genes_infectious_homosexuality.label>
+  <rjw_genes_infectious_homosexuality.description>Les porteurs de cette maladie génétique sont homosexuels et peuvent transmettre ce gène lors des rapports.</rjw_genes_infectious_homosexuality.description>
+  <rjw_genes_fluctual_sexual_needs.label>besoins sexuels fluctuants</rjw_genes_fluctual_sexual_needs.label>
+  <rjw_genes_fluctual_sexual_needs.description>Les porteurs de cette maladie génétique peuvent soudain avoir besoin de sexe, et gagnent un peu d'énergie pour se soulager rapidement.</rjw_genes_fluctual_sexual_needs.description>
+  <rjw_genes_size_blinded.label>aveuglé par la taille</rjw_genes_size_blinded.label>
+  <rjw_genes_size_blinded.description>Les porteurs de cette maladie génétique sont bien plus attirés par les personnes au pénis énorme.</rjw_genes_size_blinded.description>
+  <rjw_genes_stretcher.label>dilatateur génétique</rjw_genes_stretcher.label>
+  <rjw_genes_stretcher.description>Les porteurs de ce gène peuvent modifier les gènes de leurs partenaires sexuels pour qu'ils préfèrent les gros pénis.</rjw_genes_stretcher.description>
+  <rjw_genes_infectious_rut.label>Rut</rjw_genes_infectious_rut.label>
+  <rjw_genes_infectious_rut.description>Les porteurs de ce gène peuvent entrer en rut, ce qui augmente fortement leur activité sexuelle.</rjw_genes_infectious_rut.description>
+  <rjw_genes_extra_penis.label>pénis supplémentaire</rjw_genes_extra_penis.label>
+  <rjw_genes_extra_penis.description>Les hommes porteurs de ce gène développent un pénis supplémentaire.</rjw_genes_extra_penis.description>
+  <rjw_genes_no_penis.label>sans pénis</rjw_genes_no_penis.label>
+  <rjw_genes_no_penis.description>Les hommes porteurs de ce gène n'ont pas de pénis.</rjw_genes_no_penis.description>
+  <rjw_genes_extra_vagina.label>vagin supplémentaire</rjw_genes_extra_vagina.label>
+  <rjw_genes_extra_vagina.description>Les femmes porteuses de ce gène développent un vagin supplémentaire.</rjw_genes_extra_vagina.description>
+  <rjw_genes_no_vagina.label>sans vagin</rjw_genes_no_vagina.label>
+  <rjw_genes_no_vagina.description>Les femmes porteuses de ce gène n'ont pas de vagin.</rjw_genes_no_vagina.description>
+  <rjw_genes_extra_breasts.label>seins supplémentaires</rjw_genes_extra_breasts.label>
+  <rjw_genes_extra_breasts.description>Les femmes porteuses de ce gène développent une paire de seins supplémentaire.</rjw_genes_extra_breasts.description>
+  <rjw_genes_no_breasts.label>sans seins</rjw_genes_no_breasts.label>
+  <rjw_genes_no_breasts.description>Les femmes porteuses de ce gène n'ont pas de seins, seulement des tétons.</rjw_genes_no_breasts.description>
+  <rjw_genes_extra_anus.label>anus supplémentaire</rjw_genes_extra_anus.label>
+  <rjw_genes_extra_anus.description>Les porteurs de ce gène ont un anus supplémentaire.</rjw_genes_extra_anus.description>
+  <rjw_genes_no_anus.label>sans anus</rjw_genes_no_anus.label>
+  <rjw_genes_no_anus.description>Les porteurs de ce gène n'ont pas d'anus.</rjw_genes_no_anus.description>
+  <rjw_genes_futa.label>futanari</rjw_genes_futa.label>
+  <rjw_genes_futa.description>Les hommes porteurs de ce gène développent en plus des organes féminins, et les femmes des organes masculins.</rjw_genes_futa.description>
+  <rjw_genes_femboy.label>femboy</rjw_genes_femboy.label>
+  <rjw_genes_femboy.description>Les hommes porteurs de ce gène sont considérés comme des femmes malgré leur pénis</rjw_genes_femboy.description>
+  <rjw_genes_featureless_chest.label>torse lisse</rjw_genes_featureless_chest.label>
+  <rjw_genes_featureless_chest.description>Les porteurs de ce gène n'ont ni seins ni tétons.</rjw_genes_featureless_chest.description>
+  <rjw_genes_udder.label>pis</rjw_genes_udder.label>
+  <rjw_genes_udder.description>Les porteurs de ce gène ont un pis et des seins.</rjw_genes_udder.description>
+  <rjw_genes_no_fluid.label>sans fluides</rjw_genes_no_fluid.label>
+  <rjw_genes_no_fluid.description>Les porteurs de ce gène ne produisent aucun fluide sexuel.</rjw_genes_no_fluid.description>
+  <rjw_genes_much_fluid.label>beaucoup de fluides</rjw_genes_much_fluid.label>
+  <rjw_genes_much_fluid.description>Les porteurs de ce gène produisent beaucoup de fluides sexuels.</rjw_genes_much_fluid.description>
+  <rjw_genes_very_much_fluid.label>énormément de fluides</rjw_genes_very_much_fluid.label>
+  <rjw_genes_very_much_fluid.description>Les porteurs de ce gène produisent une quantité excessive de fluides sexuels.</rjw_genes_very_much_fluid.description>
+  <rjw_genes_fluid_insect_spunk.label>sperme d'insecte</rjw_genes_fluid_insect_spunk.label>
+  <rjw_genes_fluid_insect_spunk.description>Les porteurs de ce gène produisent du sperme d'insecte au lieu de sperme normal.</rjw_genes_fluid_insect_spunk.description>
+  <rjw_genes_fluid_cum_breasts.label>seins à sperme</rjw_genes_fluid_cum_breasts.label>
+  <rjw_genes_fluid_cum_breasts.description>Les porteurs de ce gène produisent du sperme par les seins au lieu de lait.</rjw_genes_fluid_cum_breasts.description>
+  <rjw_genes_fluid_milk_penis.label>pénis à lait</rjw_genes_fluid_milk_penis.label>
+  <rjw_genes_fluid_milk_penis.description>Les porteurs de ce gène produisent du lait par le pénis au lieu de sperme.</rjw_genes_fluid_milk_penis.description>
+  <rjw_genes_generous_donor.label>donneur généreux</rjw_genes_generous_donor.label>
+  <rjw_genes_generous_donor.description>Les porteurs de ce gène n'ont pas faim après avoir donné des fluides pendant le sexe.</rjw_genes_generous_donor.description>
+  <rjw_genes_big_male_genitalia.label>grands organes génitaux masculins</rjw_genes_big_male_genitalia.label>
+  <rjw_genes_big_male_genitalia.description>Les porteurs de ce gène ont un pénis plus gros. (La taille change au 20e anniversaire)</rjw_genes_big_male_genitalia.description>
+  <rjw_genes_small_male_genitalia.label>petits organes génitaux masculins</rjw_genes_small_male_genitalia.label>
+  <rjw_genes_small_male_genitalia.description>Les porteurs de ce gène ont un pénis plus petit. (La taille change au 20e anniversaire)</rjw_genes_small_male_genitalia.description>
+  <rjw_genes_loose_female_genitalia.label>organes génitaux féminins larges</rjw_genes_loose_female_genitalia.label>
+  <rjw_genes_loose_female_genitalia.description>Les porteurs de ce gène ont un vagin spacieux. (La taille change au 20e anniversaire)</rjw_genes_loose_female_genitalia.description>
+  <rjw_genes_tight_female_genitalia.label>organes génitaux féminins serrés</rjw_genes_tight_female_genitalia.label>
+  <rjw_genes_tight_female_genitalia.description>Les porteurs de ce gène ont un vagin serré. (La taille change au 20e anniversaire)</rjw_genes_tight_female_genitalia.description>
+  <rjw_genes_big_breasts.label>gros seins</rjw_genes_big_breasts.label>
+  <rjw_genes_big_breasts.description>Les porteurs de ce gène ont des seins plus gros. (La taille change au 20e anniversaire)</rjw_genes_big_breasts.description>
+  <rjw_genes_small_breasts.label>petits seins</rjw_genes_small_breasts.label>
+  <rjw_genes_small_breasts.description>Les porteurs de ce gène ont des seins plus petits. (La taille change au 20e anniversaire)</rjw_genes_small_breasts.description>
+  <rjw_genes_loose_anus.label>anus large</rjw_genes_loose_anus.label>
+  <rjw_genes_loose_anus.description>Les porteurs de ce gène ont un anus spacieux. (La taille change au 20e anniversaire)</rjw_genes_loose_anus.description>
+  <rjw_genes_tight_anus.label>anus serré</rjw_genes_tight_anus.label>
+  <rjw_genes_tight_anus.description>Les porteurs de ce gène ont un anus serré. (La taille change au 20e anniversaire)</rjw_genes_tight_anus.description>
+  <rjw_genes_evergrowth.label>croissance éternelle</rjw_genes_evergrowth.label>
+  <rjw_genes_evergrowth.description>L'une des modifications génétiques les plus regrettées des mondes scintillants : les organes génitaux (principaux) grandissent sans fin. Cela agit sur la taille et la quantité de fluides. Une croissance excessive peut aussi nuire à la stabilité mentale ! (La taille change au 20e anniversaire)</rjw_genes_evergrowth.description>
+  <rjw_genes_equine_genitalia.label>organes génitaux équins</rjw_genes_equine_genitalia.label>
+  <rjw_genes_equine_genitalia.description>Les porteurs de ce gène ont des organes génitaux équins.</rjw_genes_equine_genitalia.description>
+  <rjw_genes_human_genitalia.label>organes génitaux humains</rjw_genes_human_genitalia.label>
+  <rjw_genes_human_genitalia.description>Les porteurs de ce gène ont des organes génitaux humains.</rjw_genes_human_genitalia.description>
+  <rjw_genes_canine_genitalia.label>organes génitaux canins</rjw_genes_canine_genitalia.label>
+  <rjw_genes_canine_genitalia.description>Les porteurs de ce gène ont des organes génitaux canins.</rjw_genes_canine_genitalia.description>
+  <rjw_genes_feline_genitalia.label>organes génitaux félins</rjw_genes_feline_genitalia.label>
+  <rjw_genes_feline_genitalia.description>Les porteurs de ce gène ont des organes génitaux félins.</rjw_genes_feline_genitalia.description>
+  <rjw_genes_demonic_genitalia.label>organes génitaux démoniaques</rjw_genes_demonic_genitalia.label>
+  <rjw_genes_demonic_genitalia.description>Les porteurs de ce gène ont des organes génitaux démoniaques.</rjw_genes_demonic_genitalia.description>
+  <rjw_genes_dragon_genitalia.label>organes génitaux draconiques</rjw_genes_dragon_genitalia.label>
+  <rjw_genes_dragon_genitalia.description>Les porteurs de ce gène ont des organes génitaux draconiques.</rjw_genes_dragon_genitalia.description>
+  <rjw_genes_slime_genitalia.label>organes génitaux de slime</rjw_genes_slime_genitalia.label>
+  <rjw_genes_slime_genitalia.description>Les porteurs de ce gène ont des organes génitaux de slime.</rjw_genes_slime_genitalia.description>
+  <rjw_genes_demonicT_genitalia.label>organes génitaux à tentacules démoniaques</rjw_genes_demonicT_genitalia.label>
+  <rjw_genes_demonicT_genitalia.description>Les porteurs de ce gène ont des organes génitaux à tentacules démoniaques.</rjw_genes_demonicT_genitalia.description>
+  <rjw_genes_crocodilian_genitalia.label>organes génitaux crocodiliens</rjw_genes_crocodilian_genitalia.label>
+  <rjw_genes_crocodilian_genitalia.description>Les porteurs de ce gène ont des organes génitaux crocodiliens.</rjw_genes_crocodilian_genitalia.description>
+  <rjw_genes_racoon_genitalia.label>organes génitaux de raton laveur</rjw_genes_racoon_genitalia.label>
+  <rjw_genes_racoon_genitalia.description>Les porteurs de ce gène ont des organes génitaux de raton laveur.</rjw_genes_racoon_genitalia.description>
+  <rjw_genes_reptilian_genitalia.label>organes génitaux reptiliens</rjw_genes_reptilian_genitalia.label>
+  <rjw_genes_reptilian_genitalia.description>Les porteurs de ce gène ont des organes génitaux reptiliens.</rjw_genes_reptilian_genitalia.description>
+  <rjw_genes_Needle_genitalia.label>organes génitaux étroits</rjw_genes_Needle_genitalia.label>
+  <rjw_genes_Needle_genitalia.description>Les porteurs de ce gène ont des organes génitaux très fins.</rjw_genes_Needle_genitalia.description>
+  <rjw_genes_ovipositor_genitalia.label>organes génitaux d'insecte</rjw_genes_ovipositor_genitalia.label>
+  <rjw_genes_ovipositor_genitalia.description>Les porteurs de ce gène ont des ovipositeurs semblables à ceux des insectes.</rjw_genes_ovipositor_genitalia.description>
+  <rjw_genes_rodent_genitalia.label>organes génitaux de rongeur</rjw_genes_rodent_genitalia.label>
+  <rjw_genes_rodent_genitalia.description>Les porteurs de ce gène ont des organes génitaux de rongeur.</rjw_genes_rodent_genitalia.description>
+  <rjw_genes_cloacal_genitalia.label>organes génitaux cloacaux</rjw_genes_cloacal_genitalia.label>
+  <rjw_genes_cloacal_genitalia.description>Les porteurs de ce gène ont des organes génitaux cloacaux.</rjw_genes_cloacal_genitalia.description>
+  <rjw_genes_lifeforce.label>fertiline</rjw_genes_lifeforce.label>
+  <rjw_genes_lifeforce.description>Les porteurs de ce gène ont une réserve de force biologique alimentée par une ressource appelée fertiline. Cette ressource peut être obtenue et utilisée de différentes manières, dont certaines sont débloquées par d'autres gènes.\n\nLes porteurs perdent 5 fertilines par jour du fait de l'entropie biologique.\n\nLe gène reste inactif tant que le porteur ne peut pas avoir de rapports sexuels.</rjw_genes_lifeforce.description>
+  <rjw_genes_lifeforce.resourceLabel>fertiline</rjw_genes_lifeforce.resourceLabel>
+  <rjw_genes_lifeforce.resourceDescription>Une réserve de force biologique qui peut être obtenue et utilisée de différentes manières.\n\nLa fertiline augmente en absorbant du sperme, en général par le sexe oral ou avec du sperme stocké.\n\nSi la fertiline tombe à zéro, {PAWN_nameDef} en souffrira beaucoup et pourrait tenter d'en obtenir par la force.</rjw_genes_lifeforce.resourceDescription>
+  <rjw_genes_lifeforce.customEffectDescriptions.0>Donne une réserve de fertiline.</rjw_genes_lifeforce.customEffectDescriptions.0>
+  <rjw_genes_lifeforce.symbolPack.prefixSymbols.0.symbol>ferti</rjw_genes_lifeforce.symbolPack.prefixSymbols.0.symbol>
+  <rjw_genes_lifeforce_drain.label>drain de fertiline</rjw_genes_lifeforce_drain.label>
+  <rjw_genes_lifeforce_drain.labelShortAdj>drainant</rjw_genes_lifeforce_drain.labelShortAdj>
+  <rjw_genes_lifeforce_drain.description>Les porteurs perdent quotidiennement 7.5 fertilines supplémentaires du fait de l'entropie biologique.</rjw_genes_lifeforce_drain.description>
+  <rjw_genes_lifeforce_drain.resourceLabel>fertiline</rjw_genes_lifeforce_drain.resourceLabel>
+  <rjw_genes_pussyhealing.label>vagin guérisseur</rjw_genes_pussyhealing.label>
+  <rjw_genes_pussyhealing.labelShortAdj>guérisseur</rjw_genes_pussyhealing.labelShortAdj>
+  <rjw_genes_pussyhealing.description>Les porteurs de ce gène peuvent soigner les blessures d'autrui par le sexe vaginal.</rjw_genes_pussyhealing.description>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.0.symbol>vie</rjw_genes_pussyhealing.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.1.symbol>vagi</rjw_genes_pussyhealing.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.2.symbol>soin</rjw_genes_pussyhealing.symbolPack.suffixSymbols.2.symbol>
+  <rjw_genes_cockeater.label>mangeur de pénis</rjw_genes_cockeater.label>
+  <rjw_genes_cockeater.labelShortAdj>mangeur de pénis</rjw_genes_cockeater.labelShortAdj>
+  <rjw_genes_cockeater.description>Les porteurs de ce gène peuvent manger des pénis pour refaire leur réserve de fertiline. Le pénis est consommé au passage.</rjw_genes_cockeater.description>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.0.symbol>vie</rjw_genes_cockeater.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.1.symbol>pénis</rjw_genes_cockeater.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.2.symbol>mange</rjw_genes_cockeater.symbolPack.suffixSymbols.2.symbol>
+  <rjw_genes_paralysingkiss.label>baiser paralysant</rjw_genes_paralysingkiss.label>
+  <rjw_genes_paralysingkiss.labelShortAdj>baiser paralysant</rjw_genes_paralysingkiss.labelShortAdj>
+  <rjw_genes_paralysingkiss.description>Les porteurs de ce gène peuvent étourdir brièvement un ennemi d'un baiser.</rjw_genes_paralysingkiss.description>
+  <rjw_genes_paralysingkiss.symbolPack.suffixSymbols.0.symbol>choc</rjw_genes_paralysingkiss.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_paralysingkiss.symbolPack.suffixSymbols.1.symbol>baiser</rjw_genes_paralysingkiss.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_seduce.label>séduction</rjw_genes_seduce.label>
+  <rjw_genes_seduce.labelShortAdj>séduction</rjw_genes_seduce.labelShortAdj>
+  <rjw_genes_seduce.description>Les porteurs de ce gène peuvent séduire quelqu'un pour coucher avec.</rjw_genes_seduce.description>
+  <rjw_genes_seduce.symbolPack.suffixSymbols.0.symbol>choc</rjw_genes_seduce.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_seduce.symbolPack.suffixSymbols.1.symbol>baiser</rjw_genes_seduce.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_naked_prowess.label>prouesse nue</rjw_genes_naked_prowess.label>
+  <rjw_genes_naked_prowess.description>Les porteurs de ce gène peuvent augmenter temporairement leur force et leur résistance lorsqu'ils sont nus.</rjw_genes_naked_prowess.description>
+  <rjw_genes_cum_eater.label>mangeur de sperme</rjw_genes_cum_eater.label>
+  <rjw_genes_cum_eater.description>Les porteurs de ce gène peuvent absorber de la fertiline en mangeant du sperme : par le sexe oral, comme nourriture, ou en l'aspirant des personnes qui en sont remplies.</rjw_genes_cum_eater.description>
+  <rjw_genes_fertilin_absorber.label>absorbeur de fertiline</rjw_genes_fertilin_absorber.label>
+  <rjw_genes_fertilin_absorber.description>Les porteurs de ce gène peuvent absorber par le vagin et l'anus la fertiline du sperme.</rjw_genes_fertilin_absorber.description>
+  <rjw_genes_lifeforce_empath.label>fertiline empathique</rjw_genes_lifeforce_empath.label>
+  <rjw_genes_lifeforce_empath.description>Les porteurs de ce gène produisent de la fertiline si les personnes proches sont sexuellement satisfaites. Attention : les personnes frustrées feront perdre de la fertiline à votre empathe !</rjw_genes_lifeforce_empath.description>
+  <rjw_genes_drainer.label>draineur de vitalité</rjw_genes_drainer.label>
+  <rjw_genes_drainer.description>Les porteurs de ce gène peuvent absorber beaucoup de fertiline en drainant la vitalité du partenaire. Cela se fait passivement lors d'un rapport avec une personne non drainée qui n'a pas ce gène.</rjw_genes_drainer.description>
+  <rjw_genes_hypersexual.label>hypersexualité</rjw_genes_hypersexual.label>
+  <rjw_genes_hypersexual.description>Les porteurs de ce gène sont hypersexuels (nymphomanes).</rjw_genes_hypersexual.description>
+  <rjw_genes_rapist.label>violeur</rjw_genes_rapist.label>
+  <rjw_genes_rapist.description>Les porteurs de ce gène sont plus enclins à forcer sexuellement les autres.</rjw_genes_rapist.description>
+  <rjw_genes_masochist.label>masochiste</rjw_genes_masochist.label>
+  <rjw_genes_masochist.description>Les porteurs de ce gène aiment qu'on leur inflige de la douleur.</rjw_genes_masochist.description>
+  <rjw_genes_homosexual.label>homosexuel</rjw_genes_homosexual.label>
+  <rjw_genes_homosexual.description>Les porteurs de ce gène sont homosexuels.</rjw_genes_homosexual.description>
+  <rjw_genes_bisexual.label>bisexuel</rjw_genes_bisexual.label>
+  <rjw_genes_bisexual.description>Les porteurs de ce gène sont bisexuels.</rjw_genes_bisexual.description>
+  <rjw_genes_no_sex_need.label>asexuel</rjw_genes_no_sex_need.label>
+  <rjw_genes_no_sex_need.description>Les porteurs de ce gène n'ont pas d'intérêt sexuel pour les autres. Ils peuvent quand même avoir des rapports, mais leur besoin de sexe ne baisse pas avec le temps.</rjw_genes_no_sex_need.description>
+  <rjw_genes_littered_births.label>naissances multiples</rjw_genes_littered_births.label>
+  <rjw_genes_littered_births.description>Les femmes porteuses de ce gène donnent naissance à plusieurs bébés au lieu d'un seul, avec une chance d'en avoir de deux à quatre par grossesse.</rjw_genes_littered_births.description>
+  <rjw_genes_pregnancy_overwrite.label>déplacement du sperme</rjw_genes_pregnancy_overwrite.label>
+  <rjw_genes_pregnancy_overwrite.description>Les porteurs de ce gène peuvent « remplacer » une grossesse en cours : l'avancement est conservé, mais le père change.</rjw_genes_pregnancy_overwrite.description>
+  <rjw_genes_blocked_masturbation.label>pas de masturbation</rjw_genes_blocked_masturbation.label>
+  <rjw_genes_blocked_masturbation.description>Les porteurs de ce gène ne peuvent pas se masturber : il leur faut un partenaire ou du matériel.</rjw_genes_blocked_masturbation.description>
+  <rjw_genes_orgasm_rush.label>montée orgasmique</rjw_genes_orgasm_rush.label>
+  <rjw_genes_orgasm_rush.description>À l'orgasme, les porteurs de ce gène reçoivent un regain d'énergie (le besoin de sommeil est en partie comblé).</rjw_genes_orgasm_rush.description>
+  <rjw_genes_youth_fountain.label>fontaine de jouvence</rjw_genes_youth_fountain.label>
+  <rjw_genes_youth_fountain.description>Les porteurs de ce gène rajeunissent leurs partenaires sexuels. (Le partenaire reste adulte)</rjw_genes_youth_fountain.description>
+  <rjw_genes_sex_age_drain.label>drain d'âge sexuel</rjw_genes_sex_age_drain.label>
+  <rjw_genes_sex_age_drain.description>Les porteurs de ce gène drainent des années à leurs partenaires sexuels. (Le personnage reste adulte)</rjw_genes_sex_age_drain.description>
+  <rjw_genes_aphrodisiac_pheromones.label>phéromones aphrodisiaques</rjw_genes_aphrodisiac_pheromones.label>
+  <rjw_genes_aphrodisiac_pheromones.description>Les porteurs de ce gène produisent une phéromone aphrodisiaque qui augmente le besoin sexuel des personnes proches.</rjw_genes_aphrodisiac_pheromones.description>
+  <rjw_genes_sexual_mytosis.label>mitose orgasmique</rjw_genes_sexual_mytosis.label>
+  <rjw_genes_sexual_mytosis.description>Les porteurs de ce gène ont des archites régénératrices défaillantes, de plus en plus instables à chaque orgasme, jusqu'à une mitose. Il en résulte un personnage (biologiquement) identique, et les deux jumeaux entrent en régénération. De plus, les orgasmes peuvent être multiples : plus l'instabilité est forte, plus ils viennent vite.</rjw_genes_sexual_mytosis.description>
+  <rjw_genes_hormonal_saliva.label>salive hormonale</rjw_genes_hormonal_saliva.label>
+  <rjw_genes_hormonal_saliva.description>Les porteurs de ce gène ont une salive qui stimule la croissance du pénis. Un contact régulier entraîne une croissance visible.</rjw_genes_hormonal_saliva.description>
+  <rjw_genes_cocoonweaver.label>tisseur de cocons</rjw_genes_cocoonweaver.label>
+  <rjw_genes_cocoonweaver.labelShortAdj>tisse-cocon</rjw_genes_cocoonweaver.labelShortAdj>
+  <rjw_genes_cocoonweaver.description>Les porteurs de ce gène peuvent produire un cocon pour préparer des victimes sans défense (ou consentantes) à la reproduction.</rjw_genes_cocoonweaver.description>
+  <rjw_genes_sex_tamer.label>dompteur sexuel</rjw_genes_sex_tamer.label>
+  <rjw_genes_sex_tamer.labelShortAdj>dompteur</rjw_genes_sex_tamer.labelShortAdj>
+  <rjw_genes_sex_tamer.description>Les porteurs de ce gène peuvent rendre les animaux plus intelligents et dociles pendant les rapports, ce qui améliore leur dressage.</rjw_genes_sex_tamer.description>
+  <rjw_genes_sexual_genetic_swap.label>échange génétique sexuel</rjw_genes_sexual_genetic_swap.label>
+  <rjw_genes_sexual_genetic_swap.description>Les porteurs de ce gène peuvent échanger un gène avec leur partenaire sexuel. Les gènes échangés sont toujours germinaux.</rjw_genes_sexual_genetic_swap.description>
+  <rjw_genes_sexual_genetic_thief.label>voleur de gènes sexuel</rjw_genes_sexual_genetic_thief.label>
+  <rjw_genes_sexual_genetic_thief.description>Les porteurs de ce gène peuvent voler un gène à leur partenaire sexuel. Les gènes volés sont toujours des xénogènes.</rjw_genes_sexual_genetic_thief.description>
+  <rjw_genes_feminizer.label>féminiseur</rjw_genes_feminizer.label>
+  <rjw_genes_feminizer.description>Les porteurs de ce gène transforment peu à peu leurs partenaires masculins en femmes.</rjw_genes_feminizer.description>
+  <rjw_genes_twinkifier.label>twinkificateur</rjw_genes_twinkifier.label>
+  <rjw_genes_twinkifier.description>Les porteurs de ce gène transforment peu à peu leurs partenaires masculins en jolis twinks fécondables.</rjw_genes_twinkifier.description>
+  <rjw_genes_electric_satisfaction.label>satisfaction électrique</rjw_genes_electric_satisfaction.label>
+  <rjw_genes_electric_satisfaction.description>Les porteurs de ce gène produisent à l'orgasme une charge électrique dans les appareils proches, suffisante pour charger des batteries.</rjw_genes_electric_satisfaction.description>
+  <rjw_genes_female_only.label>femme</rjw_genes_female_only.label>
+  <rjw_genes_female_only.description>Les porteurs de ce gène sont uniquement des femmes.</rjw_genes_female_only.description>
+  <rjw_genes_male_only.label>homme</rjw_genes_male_only.label>
+  <rjw_genes_male_only.description>Les porteurs de ce gène sont uniquement des hommes.</rjw_genes_male_only.description>
+  <rjw_genes_gender_fluid.label>genre fluide</rjw_genes_gender_fluid.label>
+  <rjw_genes_gender_fluid.description>Les porteurs de ce gène peuvent changer de sexe biologique chaque jour.</rjw_genes_gender_fluid.description>
+</LanguageData>

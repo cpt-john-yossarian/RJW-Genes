@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <RemoveBioscaffold.label>удалить биокаркас</RemoveBioscaffold.label>
+  <RemoveBioscaffold.description>Удалить биокаркас.</RemoveBioscaffold.description>
+  <RemoveBioscaffold.jobString>Удаляет биокаркас.</RemoveBioscaffold.jobString>
+  <RemoveLimbicStimulator.label>удалить лимбический стимулятор</RemoveLimbicStimulator.label>
+  <RemoveLimbicStimulator.description>Удалить лимбический стимулятор.</RemoveLimbicStimulator.description>
+  <RemoveLimbicStimulator.jobString>Удаляет лимбический стимулятор.</RemoveLimbicStimulator.jobString>
+  <RemoveOvaryAgitator.label>удалить стимулятор яичников</RemoveOvaryAgitator.label>
+  <RemoveOvaryAgitator.description>Удалить стимулятор яичников.</RemoveOvaryAgitator.description>
+  <RemoveOvaryAgitator.jobString>Удаляет стимулятор яичников.</RemoveOvaryAgitator.jobString>
+  <InstallBioscaffold.label>вживить биокаркас</InstallBioscaffold.label>
+  <InstallBioscaffold.description>Вживить биокаркас.</InstallBioscaffold.description>
+  <InstallBioscaffold.jobString>Вживляет биокаркас.</InstallBioscaffold.jobString>
+  <InstallLimbicStimulator.label>вживить лимбический стимулятор</InstallLimbicStimulator.label>
+  <InstallLimbicStimulator.description>Вживить лимбический стимулятор.</InstallLimbicStimulator.description>
+  <InstallLimbicStimulator.jobString>Вживляет лимбический стимулятор.</InstallLimbicStimulator.jobString>
+  <InstallOvaryAgitator.label>вживить стимулятор яичников</InstallOvaryAgitator.label>
+  <InstallOvaryAgitator.description>Вживить стимулятор яичников.</InstallOvaryAgitator.description>
+  <InstallOvaryAgitator.jobString>Вживляет стимулятор яичников.</InstallOvaryAgitator.jobString>
+  <InstallScrambler.label>вживить дезориентатор</InstallScrambler.label>
+  <InstallScrambler.description>Вживить дезориентатор.</InstallScrambler.description>
+  <InstallScrambler.jobString>Вживляет дезориентатор.</InstallScrambler.jobString>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_receptive.label>receptivo</rjw_genes_receptive.label>
+  <rjw_genes_receptive.description>Los portadores de este gen prefieren claramente el papel receptivo en el sexo y que los penetren siempre que pueden. Da la peculiaridad Passive.</rjw_genes_receptive.description>
+  <rjw_genes_dominant_mount.label>montador dominante</rjw_genes_dominant_mount.label>
+  <rjw_genes_dominant_mount.description>Los portadores de este gen prefieren claramente estar encima durante el sexo y penetrar siempre que pueden. Da la peculiaridad Active.</rjw_genes_dominant_mount.description>
+  <rjw_genes_youth_seeker.label>preferencia por parejas más jóvenes</rjw_genes_youth_seeker.label>
+  <rjw_genes_youth_seeker.description>Los portadores de este gen se sienten atraídos por parejas adultas más jóvenes que ellos, según qué parte de su vida natural ha recorrido cada uno. Da la peculiaridad Prefers younger.</rjw_genes_youth_seeker.description>
+  <rjw_genes_elder_seeker.label>preferencia por parejas mayores</rjw_genes_elder_seeker.label>
+  <rjw_genes_elder_seeker.description>Los portadores de este gen se sienten atraídos por parejas mayores que ellos, según qué parte de su vida natural ha recorrido cada uno. Da la peculiaridad Prefers older.</rjw_genes_elder_seeker.description>
+</LanguageData>

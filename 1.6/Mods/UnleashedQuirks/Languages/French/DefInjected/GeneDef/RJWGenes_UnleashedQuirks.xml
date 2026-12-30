@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_receptive.label>réceptif</rjw_genes_receptive.label>
+  <rjw_genes_receptive.description>Les porteurs de ce gène préfèrent nettement le rôle réceptif pendant le sexe et être pénétrés dès que possible. Donne la particularité Passive.</rjw_genes_receptive.description>
+  <rjw_genes_dominant_mount.label>monteur dominant</rjw_genes_dominant_mount.label>
+  <rjw_genes_dominant_mount.description>Les porteurs de ce gène préfèrent nettement être au-dessus pendant le sexe et pénétrer dès que possible. Donne la particularité Active.</rjw_genes_dominant_mount.description>
+  <rjw_genes_youth_seeker.label>préférence pour les partenaires plus jeunes</rjw_genes_youth_seeker.label>
+  <rjw_genes_youth_seeker.description>Les porteurs de ce gène sont attirés par des partenaires adultes plus jeunes qu'eux, selon la part de vie naturelle que chacun a parcourue. Donne la particularité Prefers younger.</rjw_genes_youth_seeker.description>
+  <rjw_genes_elder_seeker.label>préférence pour les partenaires plus âgés</rjw_genes_elder_seeker.label>
+  <rjw_genes_elder_seeker.description>Les porteurs de ce gène sont attirés par des partenaires plus âgés qu'eux, selon la part de vie naturelle que chacun a parcourue. Donne la particularité Prefers older.</rjw_genes_elder_seeker.description>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_receptive.label>принимающая роль</rjw_genes_receptive.label>
+  <rjw_genes_receptive.description>Носители этого гена предпочитают принимающую роль в сексе и при любой возможности хотят, чтобы проникали в них. Даёт причуду Passive.</rjw_genes_receptive.description>
+  <rjw_genes_dominant_mount.label>доминирующая роль</rjw_genes_dominant_mount.label>
+  <rjw_genes_dominant_mount.description>Носители этого гена предпочитают быть сверху во время секса и при любой возможности сами проникают в партнёра. Даёт причуду Active.</rjw_genes_dominant_mount.description>
+  <rjw_genes_youth_seeker.label>предпочтение партнёров моложе</rjw_genes_youth_seeker.label>
+  <rjw_genes_youth_seeker.description>Взрослых носителей этого гена влечёт к взрослым партнёрам моложе себя. Сравнивается, какую часть естественной продолжительности жизни прожил каждый из них. Даёт причуду Prefers younger.</rjw_genes_youth_seeker.description>
+  <rjw_genes_elder_seeker.label>предпочтение партнёров старше</rjw_genes_elder_seeker.label>
+  <rjw_genes_elder_seeker.description>Носителей этого гена влечёт к партнёрам старше себя. Сравнивается, какую часть естественной продолжительности жизни прожил каждый из них. Даёт причуду Prefers older.</rjw_genes_elder_seeker.description>
+</LanguageData>

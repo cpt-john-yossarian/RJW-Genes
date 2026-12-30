@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <StatsReport_NoChildren>N'a pas d'enfants.</StatsReport_NoChildren>
+  <StatsReport_ManyChildren>A pas mal d'enfants.</StatsReport_ManyChildren>
+  <StatsReport_VeryManyChildren>A énormément d'enfants.</StatsReport_VeryManyChildren>
+  <RJW_Genes_GenitalsNotAlterable>Impossible d'adapter ou de modifier génétiquement les organes génitaux de {PAWN_nameDef}.</RJW_Genes_GenitalsNotAlterable>
+</LanguageData>

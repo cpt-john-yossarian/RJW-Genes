@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_ability_cockeater.label>吃掉阴茎</rjw_genes_ability_cockeater.label>
+  <rjw_genes_ability_cockeater.description>吃掉另一个人的阴茎，根据其大小恢复精原质。</rjw_genes_ability_cockeater.description>
+  <rjw_genes_ability_cocoonweaver.label>结茧</rjw_genes_ability_cocoonweaver.label>
+  <rjw_genes_ability_cocoonweaver.description>将受害者织入一个（能自我维持的）茧中。受害者无法移动，但可以被交配。</rjw_genes_ability_cocoonweaver.description>
+  <rjw_genes_ability_flight.label>飞行</rjw_genes_ability_flight.label>
+  <rjw_genes_ability_flight.description>用翅膀飞到附近的位置。</rjw_genes_ability_flight.description>
+  <rjw_genes_ability_flight.verbProperties.label>飞行</rjw_genes_ability_flight.verbProperties.label>
+  <rjw_genes_ability_mating_call.label>求偶呼唤</rjw_genes_ability_mating_call.label>
+  <rjw_genes_ability_mating_call.description>呼唤附近的动物来与我交配。</rjw_genes_ability_mating_call.description>
+  <rjw_genes_ability_mating_call.confirmationDialogText>被动物交配可不是件轻松的事。\n这可能导致精神崩溃、生殖器撕裂和怀上杂交后代。\n也许这正是你想要的。\n此人会“屈服”，例如虫族可能会将其裹入茧中。\n\n确定要继续吗？</rjw_genes_ability_mating_call.confirmationDialogText>
+  <rjw_genes_ability_naked_prowess.label>裸体神力</rjw_genes_ability_naked_prowess.label>
+  <rjw_genes_ability_naked_prowess.description>用精原质增强裸露身体的力量和韧性。</rjw_genes_ability_naked_prowess.description>
+  <rjw_genes_ability_paralysingkiss.label>麻痹之吻</rjw_genes_ability_paralysingkiss.label>
+  <rjw_genes_ability_paralysingkiss.description>用一个吻短暂麻痹某人。</rjw_genes_ability_paralysingkiss.description>
+  <rjw_genes_ability_pheromone_spit.label>信息素喷吐</rjw_genes_ability_pheromone_spit.label>
+  <rjw_genes_ability_pheromone_spit.description>吐出一团浓缩的动物信息素来标记目标。附近的动物会试图与目标交配。这包括所有动物：敌对的、友好的和野生的。</rjw_genes_ability_pheromone_spit.description>
+  <rjw_genes_ability_pussyheal.label>性爱治疗</rjw_genes_ability_pussyheal.label>
+  <rjw_genes_ability_pussyheal.description>强奸另一个人，用你阴道的特殊治愈力量为其疗伤。</rjw_genes_ability_pussyheal.description>
+  <rjw_genes_ability_seduce.label>引诱</rjw_genes_ability_seduce.label>
+  <rjw_genes_ability_seduce.description>引诱目标走向施放者。</rjw_genes_ability_seduce.description>
+</LanguageData>

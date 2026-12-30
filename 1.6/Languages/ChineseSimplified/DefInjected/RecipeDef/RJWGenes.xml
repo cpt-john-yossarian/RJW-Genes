@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <RemoveBioscaffold.label>移除生物支架</RemoveBioscaffold.label>
+  <RemoveBioscaffold.description>移除生物支架。</RemoveBioscaffold.description>
+  <RemoveBioscaffold.jobString>正在移除生物支架。</RemoveBioscaffold.jobString>
+  <RemoveLimbicStimulator.label>移除边缘系统刺激器</RemoveLimbicStimulator.label>
+  <RemoveLimbicStimulator.description>移除边缘系统刺激器。</RemoveLimbicStimulator.description>
+  <RemoveLimbicStimulator.jobString>正在移除边缘系统刺激器。</RemoveLimbicStimulator.jobString>
+  <RemoveOvaryAgitator.label>移除卵巢激发器</RemoveOvaryAgitator.label>
+  <RemoveOvaryAgitator.description>移除卵巢激发器。</RemoveOvaryAgitator.description>
+  <RemoveOvaryAgitator.jobString>正在移除卵巢激发器。</RemoveOvaryAgitator.jobString>
+  <InstallBioscaffold.label>安装生物支架</InstallBioscaffold.label>
+  <InstallBioscaffold.description>安装生物支架。</InstallBioscaffold.description>
+  <InstallBioscaffold.jobString>正在安装生物支架。</InstallBioscaffold.jobString>
+  <InstallLimbicStimulator.label>安装边缘系统刺激器</InstallLimbicStimulator.label>
+  <InstallLimbicStimulator.description>安装边缘系统刺激器。</InstallLimbicStimulator.description>
+  <InstallLimbicStimulator.jobString>正在安装边缘系统刺激器。</InstallLimbicStimulator.jobString>
+  <InstallOvaryAgitator.label>安装卵巢激发器</InstallOvaryAgitator.label>
+  <InstallOvaryAgitator.description>安装卵巢激发器。</InstallOvaryAgitator.description>
+  <InstallOvaryAgitator.jobString>正在安装卵巢激发器。</InstallOvaryAgitator.jobString>
+  <InstallScrambler.label>安装扰脑器</InstallScrambler.label>
+  <InstallScrambler.description>安装扰脑器。</InstallScrambler.description>
+  <InstallScrambler.jobString>正在安装扰脑器。</InstallScrambler.jobString>
+</LanguageData>

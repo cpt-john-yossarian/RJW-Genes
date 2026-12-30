@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_lifeforce_randomrape.label>강간충동</rjw_genes_lifeforce_randomrape.label>
+  <rjw_genes_lifeforce_randomrape.beginLetterLabel>강간충동</rjw_genes_lifeforce_randomrape.beginLetterLabel>
+  <rjw_genes_lifeforce_randomrape.beginLetter>{0}(은)는 생명력이 바닥나 얻을 곳을 찾고 있습니다.</rjw_genes_lifeforce_randomrape.beginLetter>
+  <rjw_genes_lifeforce_randomrape.recoveryMessage>{0}(은)는 더 이상 닥치는 대로 강간하지 않습니다.</rjw_genes_lifeforce_randomrape.recoveryMessage>
+  <rjw_genes_lifeforce_randomrape.baseInspectLine>상태: 강간충동</rjw_genes_lifeforce_randomrape.baseInspectLine>
+</LanguageData>

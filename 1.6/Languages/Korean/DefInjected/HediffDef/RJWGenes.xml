@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <Bioscaffold.label>생체 지지체</Bioscaffold.label>
+  <Bioscaffold.description>이 여성의 자궁에는 생체 지지체 그물이 있어, 태아가 더 빨리 자라도록 풍부한 환경을 제공합니다.</Bioscaffold.description>
+  <rjw_genes_aphrodisiac_pheromone.label>유발된 성욕</rjw_genes_aphrodisiac_pheromone.label>
+  <rjw_genes_aphrodisiac_pheromone.description>최음 페로몬 냄새를 맡아 성욕이 높아지고 있습니다.</rjw_genes_aphrodisiac_pheromone.description>
+  <rjw_genes_aphrodisiac_pheromone.stages.0.label>사라지는 중</rjw_genes_aphrodisiac_pheromone.stages.0.label>
+  <rjw_genes_aphrodisiac_pheromone.stages.1.label>보통</rjw_genes_aphrodisiac_pheromone.stages.1.label>
+  <rjw_genes_aphrodisiac_pheromone.stages.2.label>강함</rjw_genes_aphrodisiac_pheromone.stages.2.label>
+  <rjw_genes_disease_carrier_storage.label>보관된 유전병</rjw_genes_disease_carrier_storage.label>
+  <rjw_genes_disease_carrier_storage.description>이 캐릭터는 감염되지 않고 유전병을 지니고 다닐 수 있습니다.</rjw_genes_disease_carrier_storage.description>
+  <rjw_genes_disease_carrier_storage.stages.0.label>활성</rjw_genes_disease_carrier_storage.stages.0.label>
+  <rjw_genes_evergrowth_sideeffect.label>성기 과잉</rjw_genes_evergrowth_sideeffect.label>
+  <rjw_genes_evergrowth_sideeffect.description>과학이 너무 멀리 갔습니다. 이런 물건은 끊임없이 돌봐야 합니다.</rjw_genes_evergrowth_sideeffect.description>
+  <rjw_genes_evergrowth_sideeffect.stages.0.label>가벼움</rjw_genes_evergrowth_sideeffect.stages.0.label>
+  <rjw_genes_evergrowth_sideeffect.stages.1.label>보통</rjw_genes_evergrowth_sideeffect.stages.1.label>
+  <rjw_genes_evergrowth_sideeffect.stages.2.label>강함</rjw_genes_evergrowth_sideeffect.stages.2.label>
+  <rjw_genes_fertilin_lost.label>정력정수 손실</rjw_genes_fertilin_lost.label>
+  <rjw_genes_fertilin_lost.description>잃은 정력정수의 비율입니다.</rjw_genes_fertilin_lost.description>
+  <rjw_genes_succubus_drained.label>활력 고갈</rjw_genes_succubus_drained.label>
+  <rjw_genes_succubus_drained.description>이 캐릭터는 활력을 빼앗겼습니다. 완전히 회복될 때까지 다시 빼앗을 수 없습니다.</rjw_genes_succubus_drained.description>
+  <rjw_genes_succubus_drained.stages.0.label>가벼움</rjw_genes_succubus_drained.stages.0.label>
+  <rjw_genes_succubus_drained.stages.1.label>보통</rjw_genes_succubus_drained.stages.1.label>
+  <rjw_genes_succubus_drained.stages.2.label>심각함</rjw_genes_succubus_drained.stages.2.label>
+  <rjw_genes_fertilin_craving.label>정력정수 갈망</rjw_genes_fertilin_craving.label>
+  <rjw_genes_fertilin_craving.description>정력정수가 바닥나 약해졌습니다.</rjw_genes_fertilin_craving.description>
+  <rjw_genes_fertilin_craving.stages.0.label>가벼움</rjw_genes_fertilin_craving.stages.0.label>
+  <rjw_genes_fertilin_craving.stages.1.label>보통</rjw_genes_fertilin_craving.stages.1.label>
+  <rjw_genes_fertilin_craving.stages.2.label>심각함</rjw_genes_fertilin_craving.stages.2.label>
+  <rjw_genes_naked_prowess.label>알몸의 위력</rjw_genes_naked_prowess.label>
+  <rjw_genes_naked_prowess.description>정력정수에 힘입어 이 사람의 힘과 회복력이 크게 높아졌습니다.</rjw_genes_naked_prowess.description>
+  <rjw_genes_feminization_progress.label>여성화</rjw_genes_feminization_progress.label>
+  <rjw_genes_feminization_progress.description>무언가가 이 캐릭터를 바꾸고 있습니다. 섹스를 하면 여성의 특징이 나타날 수 있습니다.</rjw_genes_feminization_progress.description>
+  <rjw_genes_feminization_progress.stages.0.label>미미함</rjw_genes_feminization_progress.stages.0.label>
+  <rjw_genes_feminization_progress.stages.1.label>가벼움</rjw_genes_feminization_progress.stages.1.label>
+  <rjw_genes_feminization_progress.stages.2.label>심각함</rjw_genes_feminization_progress.stages.2.label>
+  <rjw_genes_feminization_progress.stages.3.label>위급함</rjw_genes_feminization_progress.stages.3.label>
+  <rjw_genes_twinkification_progress.label>트윙크화</rjw_genes_twinkification_progress.label>
+  <rjw_genes_twinkification_progress.description>무언가가 이 캐릭터를 바꾸고 있습니다. 섹스를 하면 임신할 수 있는 귀여운 트윙크로 변할 수 있습니다.</rjw_genes_twinkification_progress.description>
+  <rjw_genes_twinkification_progress.stages.0.label>미미함</rjw_genes_twinkification_progress.stages.0.label>
+  <rjw_genes_twinkification_progress.stages.1.label>가벼움</rjw_genes_twinkification_progress.stages.1.label>
+  <rjw_genes_twinkification_progress.stages.2.label>심각함</rjw_genes_twinkification_progress.stages.2.label>
+  <rjw_genes_twinkification_progress.stages.3.label>위급함</rjw_genes_twinkification_progress.stages.3.label>
+  <rjw_genes_orgasm_rush_hediff.label>오르가즘 활력</rjw_genes_orgasm_rush_hediff.label>
+  <rjw_genes_orgasm_rush_hediff.description>이 유전자의 보유자는 오르가즘을 느끼면 평소의 한계를 넘어섭니다.</rjw_genes_orgasm_rush_hediff.description>
+  <rjw_genes_orgasm_rush_hediff.stages.0.label>들뜸</rjw_genes_orgasm_rush_hediff.stages.0.label>
+  <rjw_genes_orgasm_rush_hediff.stages.1.label>충전됨</rjw_genes_orgasm_rush_hediff.stages.1.label>
+  <rjw_genes_orgasm_rush_hediff.stages.2.label>초충전됨</rjw_genes_orgasm_rush_hediff.stages.2.label>
+  <rjw_genes_orgasmic_mytosis_hediff.label>오르가즘 불안정</rjw_genes_orgasmic_mytosis_hediff.label>
+  <rjw_genes_orgasmic_mytosis_hediff.description>이 유전자의 보유자는 오르가즘을 느낄 때마다 더 불안정해집니다. 위급한 수준에 이르면 분열이 시작됩니다.</rjw_genes_orgasmic_mytosis_hediff.description>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.0.label>안정됨</rjw_genes_orgasmic_mytosis_hediff.stages.0.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.1.label>동요함</rjw_genes_orgasmic_mytosis_hediff.stages.1.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.2.label>불안정함</rjw_genes_orgasmic_mytosis_hediff.stages.2.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.3.label>위급함</rjw_genes_orgasmic_mytosis_hediff.stages.3.label>
+  <rjw_genes_mytosis_shock_hediff.label>분열 쇼크</rjw_genes_mytosis_shock_hediff.label>
+  <rjw_genes_mytosis_shock_hediff.description>최근 분열을 (성공적으로) 겪었습니다. 몸에 큰 부담을 주는 과정이라 재생할 시간이 필요합니다. 재생하는 동안에는 새로 분열할 수 없습니다.</rjw_genes_mytosis_shock_hediff.description>
+  <rjw_genes_mytosis_shock_hediff.stages.0.label>사라지는 중</rjw_genes_mytosis_shock_hediff.stages.0.label>
+  <rjw_genes_mytosis_shock_hediff.stages.1.label>갓 겪음</rjw_genes_mytosis_shock_hediff.stages.1.label>
+  <rjw_genes_genetic_rut.label>발정</rjw_genes_genetic_rut.label>
+  <rjw_genes_genetic_rut.description>유전적 영향으로 이 캐릭터는 발정기입니다.</rjw_genes_genetic_rut.description>
+  <rjw_genes_genetic_rut.stages.0.label>가라앉는 중</rjw_genes_genetic_rut.stages.0.label>
+  <rjw_genes_genetic_rut.stages.1.label>발정 중</rjw_genes_genetic_rut.stages.1.label>
+  <LimbicStimulator.label>변연계 자극기</LimbicStimulator.label>
+  <LimbicStimulator.labelNoun>변연계 자극기</LimbicStimulator.labelNoun>
+  <LimbicStimulator.description>이식된 변연계 자극기입니다.</LimbicStimulator.description>
+  <OvaryAgitator.label>난소 자극기</OvaryAgitator.label>
+  <OvaryAgitator.description>이식된 난소 자극기입니다.</OvaryAgitator.description>
+  <Scrambler.label>정신 교란기</Scrambler.label>
+  <Scrambler.labelNoun>정신 교란기</Scrambler.labelNoun>
+  <Scrambler.description>이식된 정신 교란기입니다.</Scrambler.description>
+</LanguageData>

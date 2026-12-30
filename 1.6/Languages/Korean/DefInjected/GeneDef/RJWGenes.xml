@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_mechbreeder.label>메카노이드 번식자</rjw_genes_mechbreeder.label>
+  <rjw_genes_mechbreeder.description>이 유전자의 보유자는 다치지 않고 메카노이드를 낳을 수 있습니다.</rjw_genes_mechbreeder.description>
+  <rjw_genes_zoophile.label>수간 성향</rjw_genes_zoophile.label>
+  <rjw_genes_zoophile.description>이 유전자의 보유자는 동물에게 성적으로 끌립니다.</rjw_genes_zoophile.description>
+  <rjw_genes_fertile_anus.label>임신 가능한 항문</rjw_genes_fertile_anus.label>
+  <rjw_genes_fertile_anus.description>이 유전자의 보유자는 보지가 없어도 제대로 기능하는 자궁을 가집니다. 남성의 경우 자궁이 항문강과 이어져 있으며 정상적으로 임신합니다.</rjw_genes_fertile_anus.description>
+  <rjw_genes_insectincubator.label>곤충 인큐베이터</rjw_genes_insectincubator.label>
+  <rjw_genes_insectincubator.description>이 유전자의 보유자는 몸속에 낳아진 곤충 알을 수정시킵니다.</rjw_genes_insectincubator.description>
+  <rjw_genes_insectbreeder.label>곤충 수정자</rjw_genes_insectbreeder.label>
+  <rjw_genes_insectbreeder.description>이 유전자의 보유자는 생식 능력이 있는 어떤 자지로든 알을 수정시킬 수 있습니다.</rjw_genes_insectbreeder.description>
+  <rjw_genes_fervent_ovipositor.label>왕성한 산란관</rjw_genes_fervent_ovipositor.label>
+  <rjw_genes_fervent_ovipositor.description>이 유전자의 보유자는 암컷(알을 만드는) 산란관이 있으면 알을 훨씬 빨리 만듭니다.</rjw_genes_fervent_ovipositor.description>
+  <rjw_genes_mating_call.label>짝짓기 부름</rjw_genes_mating_call.label>
+  <rjw_genes_mating_call.description>이 유전자의 보유자는 주변 동물을 불러 교미하자고 유도할 수 있습니다.</rjw_genes_mating_call.description>
+  <rjw_genes_pheromone_spit.label>페로몬 뱉기</rjw_genes_pheromone_spit.label>
+  <rjw_genes_pheromone_spit.description>이 유전자의 보유자는 다른 이에게 페로몬을 뿜어 주변 동물이 교미하고 싶어 하게 만들 수 있습니다.</rjw_genes_pheromone_spit.description>
+  <rjw_genes_hardwired_progenity.label>타고난 번식 본능</rjw_genes_hardwired_progenity.label>
+  <rjw_genes_hardwired_progenity.description>이 유전자의 보유자는 자손을 남겨야 합니다. 자녀가 없으면 나쁜 영향을 받고, 자손이 많아지면 능력이 높아집니다.</rjw_genes_hardwired_progenity.description>
+  <rjw_genes_basic_rut.label>발정</rjw_genes_basic_rut.label>
+  <rjw_genes_basic_rut.description>이 유전자의 보유자는 발정기에 들어갈 수 있으며, 이때 성적 활동이 크게 늘어납니다.</rjw_genes_basic_rut.description>
+  <rjw_genes_succubus_wings.label>서큐버스 날개</rjw_genes_succubus_wings.label>
+  <rjw_genes_succubus_wings.description>이 유전자의 보유자는 서큐버스 날개가 자랍니다.</rjw_genes_succubus_wings.description>
+  <rjw_genes_succubus_tail.label>서큐버스 꼬리</rjw_genes_succubus_tail.label>
+  <rjw_genes_succubus_tail.description>이 유전자의 보유자는 끝이 하트 모양인 가느다란 꼬리가 자라며, 민첩한 다섯 번째 다리 역할을 할 수 있습니다.</rjw_genes_succubus_tail.description>
+  <rjw_genes_unbreakable.label>꺾이지 않음</rjw_genes_unbreakable.label>
+  <rjw_genes_unbreakable.description>이 유전자의 보유자는 강간을 당해도 기분이나 관계에 불이익을 받지 않으며, 오랫동안 정신이 무너져 있지 않습니다.</rjw_genes_unbreakable.description>
+  <rjw_genes_elasticity.label>탄력성</rjw_genes_elasticity.label>
+  <rjw_genes_elasticity.description>이 유전자의 보유자는 큰 것이 삽입되거나 많은 액체로 늘어나도 다치지 않습니다.</rjw_genes_elasticity.description>
+  <rjw_genes_genetic_disease_immunity.label>유전병 면역</rjw_genes_genetic_disease_immunity.label>
+  <rjw_genes_genetic_disease_immunity.description>이 유전자의 보유자는 유전성 성병과 나쁜 부작용이 있는 일부 유전자에 면역입니다.</rjw_genes_genetic_disease_immunity.description>
+  <rjw_genes_disease_carrier.label>질병 보균자</rjw_genes_disease_carrier.label>
+  <rjw_genes_disease_carrier.description>이 유전자의 보유자는 유전성 성병의 증상이 없지만, 성관계로 옮길 수는 있습니다.</rjw_genes_disease_carrier.description>
+  <rjw_genes_minor_vulnerability.label>가벼운 취약성</rjw_genes_minor_vulnerability.label>
+  <rjw_genes_minor_vulnerability.description>이 유전자의 보유자는 조금 더 취약하며, 강간의 표적이 될 가능성이 약간 높습니다.</rjw_genes_minor_vulnerability.description>
+  <rjw_genes_major_vulnerability.label>심각한 취약성</rjw_genes_major_vulnerability.label>
+  <rjw_genes_major_vulnerability.description>이 유전자의 보유자는 더 취약하며, 강간의 표적이 될 가능성이 높습니다.</rjw_genes_major_vulnerability.description>
+  <rjw_genes_infectious_blocked_masturbation.label>전염성 자위 불능</rjw_genes_infectious_blocked_masturbation.label>
+  <rjw_genes_infectious_blocked_masturbation.description>이 유전자의 보유자는 자위를 할 수 없으며, 상대나 기구가 필요합니다.</rjw_genes_infectious_blocked_masturbation.description>
+  <rjw_genes_infectious_low_fertility.label>전염성 생식력 저하</rjw_genes_infectious_low_fertility.label>
+  <rjw_genes_infectious_low_fertility.description>이 유전병의 보유자는 생식력이 낮습니다.</rjw_genes_infectious_low_fertility.description>
+  <rjw_genes_infectious_increased_sex_need.label>전염성 성욕 증가</rjw_genes_infectious_increased_sex_need.label>
+  <rjw_genes_infectious_increased_sex_need.description>이 유전병의 보유자는 더 많은 섹스가 필요합니다.</rjw_genes_infectious_increased_sex_need.description>
+  <rjw_genes_infectious_major_increased_sex_need.label>전염성 성욕 대폭 증가</rjw_genes_infectious_major_increased_sex_need.label>
+  <rjw_genes_infectious_major_increased_sex_need.description>이 유전병의 보유자는 훨씬 더 많은 섹스가 필요합니다.</rjw_genes_infectious_major_increased_sex_need.description>
+  <rjw_genes_infectious_hypersexuality.label>전염성 과잉 성욕</rjw_genes_infectious_hypersexuality.label>
+  <rjw_genes_infectious_hypersexuality.description>이 유전병의 보유자는 성욕이 지나치게 강하며, 성관계 중 이 유전자를 옮길 수 있습니다.</rjw_genes_infectious_hypersexuality.description>
+  <rjw_genes_infectious_bisexuality.label>전염성 양성애</rjw_genes_infectious_bisexuality.label>
+  <rjw_genes_infectious_bisexuality.description>이 유전병의 보유자는 양성애자이며, 성관계 중 이 유전자를 옮길 수 있습니다.</rjw_genes_infectious_bisexuality.description>
+  <rjw_genes_infectious_homosexuality.label>전염성 동성애</rjw_genes_infectious_homosexuality.label>
+  <rjw_genes_infectious_homosexuality.description>이 유전병의 보유자는 동성애자이며, 성관계 중 이 유전자를 옮길 수 있습니다.</rjw_genes_infectious_homosexuality.description>
+  <rjw_genes_fluctual_sexual_needs.label>들쭉날쭉한 성욕</rjw_genes_fluctual_sexual_needs.label>
+  <rjw_genes_fluctual_sexual_needs.description>이 유전병의 보유자는 갑자기 섹스가 필요해질 수 있으며, 빨리 해소할 상대를 찾도록 기운을 조금 얻습니다.</rjw_genes_fluctual_sexual_needs.description>
+  <rjw_genes_size_blinded.label>크기에 눈멂</rjw_genes_size_blinded.label>
+  <rjw_genes_size_blinded.description>이 유전병의 보유자는 자지가 거대한 상대에게 훨씬 더 강하게 끌립니다.</rjw_genes_size_blinded.description>
+  <rjw_genes_stretcher.label>유전적 확장자</rjw_genes_stretcher.label>
+  <rjw_genes_stretcher.description>이 유전자의 보유자는 성관계 상대의 유전자를 바꾸어 큰 자지를 좋아하게 만들 수 있습니다.</rjw_genes_stretcher.description>
+  <rjw_genes_infectious_rut.label>발정</rjw_genes_infectious_rut.label>
+  <rjw_genes_infectious_rut.description>이 유전자의 보유자는 발정기에 들어갈 수 있으며, 이때 성적 활동이 크게 늘어납니다.</rjw_genes_infectious_rut.description>
+  <rjw_genes_extra_penis.label>추가 자지</rjw_genes_extra_penis.label>
+  <rjw_genes_extra_penis.description>이 유전자를 가진 남성은 자지가 하나 더 자랍니다.</rjw_genes_extra_penis.description>
+  <rjw_genes_no_penis.label>자지 없음</rjw_genes_no_penis.label>
+  <rjw_genes_no_penis.description>이 유전자를 가진 남성은 자지가 없습니다.</rjw_genes_no_penis.description>
+  <rjw_genes_extra_vagina.label>추가 보지</rjw_genes_extra_vagina.label>
+  <rjw_genes_extra_vagina.description>이 유전자를 가진 여성은 보지가 하나 더 자랍니다.</rjw_genes_extra_vagina.description>
+  <rjw_genes_no_vagina.label>보지 없음</rjw_genes_no_vagina.label>
+  <rjw_genes_no_vagina.description>이 유전자를 가진 여성은 보지가 없습니다.</rjw_genes_no_vagina.description>
+  <rjw_genes_extra_breasts.label>추가 가슴</rjw_genes_extra_breasts.label>
+  <rjw_genes_extra_breasts.description>이 유전자를 가진 여성은 가슴이 한 쌍 더 자랍니다.</rjw_genes_extra_breasts.description>
+  <rjw_genes_no_breasts.label>가슴 없음</rjw_genes_no_breasts.label>
+  <rjw_genes_no_breasts.description>이 유전자를 가진 여성은 가슴이 없고 유두만 있습니다.</rjw_genes_no_breasts.description>
+  <rjw_genes_extra_anus.label>추가 항문</rjw_genes_extra_anus.label>
+  <rjw_genes_extra_anus.description>이 유전자의 보유자는 항문이 하나 더 있습니다.</rjw_genes_extra_anus.description>
+  <rjw_genes_no_anus.label>항문 없음</rjw_genes_no_anus.label>
+  <rjw_genes_no_anus.description>이 유전자의 보유자는 항문이 없습니다.</rjw_genes_no_anus.description>
+  <rjw_genes_futa.label>후타나리</rjw_genes_futa.label>
+  <rjw_genes_futa.description>이 유전자를 가진 남성은 여성 성기가, 여성은 남성 성기가 추가로 자랍니다.</rjw_genes_futa.description>
+  <rjw_genes_femboy.label>펨보이</rjw_genes_femboy.label>
+  <rjw_genes_femboy.description>이 유전자를 가진 남성은 자지가 있어도 여성으로 여겨집니다</rjw_genes_femboy.description>
+  <rjw_genes_featureless_chest.label>밋밋한 가슴</rjw_genes_featureless_chest.label>
+  <rjw_genes_featureless_chest.description>이 유전자의 보유자는 가슴도 유두도 없습니다.</rjw_genes_featureless_chest.description>
+  <rjw_genes_udder.label>젖통</rjw_genes_udder.label>
+  <rjw_genes_udder.description>이 유전자의 보유자는 젖통과 가슴을 모두 가집니다.</rjw_genes_udder.description>
+  <rjw_genes_no_fluid.label>체액 없음</rjw_genes_no_fluid.label>
+  <rjw_genes_no_fluid.description>이 유전자의 보유자는 성적 체액을 만들지 않습니다.</rjw_genes_no_fluid.description>
+  <rjw_genes_much_fluid.label>많은 체액</rjw_genes_much_fluid.label>
+  <rjw_genes_much_fluid.description>이 유전자의 보유자는 성적 체액을 많이 만듭니다.</rjw_genes_much_fluid.description>
+  <rjw_genes_very_much_fluid.label>아주 많은 체액</rjw_genes_very_much_fluid.label>
+  <rjw_genes_very_much_fluid.description>이 유전자의 보유자는 성적 체액을 지나치게 많이 만듭니다.</rjw_genes_very_much_fluid.description>
+  <rjw_genes_fluid_insect_spunk.label>곤충 정액</rjw_genes_fluid_insect_spunk.label>
+  <rjw_genes_fluid_insect_spunk.description>이 유전자의 보유자는 보통 정액 대신 곤충 정액을 만듭니다.</rjw_genes_fluid_insect_spunk.description>
+  <rjw_genes_fluid_cum_breasts.label>정액 가슴</rjw_genes_fluid_cum_breasts.label>
+  <rjw_genes_fluid_cum_breasts.description>이 유전자의 보유자는 가슴에서 젖 대신 정액이 나옵니다.</rjw_genes_fluid_cum_breasts.description>
+  <rjw_genes_fluid_milk_penis.label>젖 나오는 자지</rjw_genes_fluid_milk_penis.label>
+  <rjw_genes_fluid_milk_penis.description>이 유전자의 보유자는 자지에서 정액 대신 젖이 나옵니다.</rjw_genes_fluid_milk_penis.description>
+  <rjw_genes_generous_donor.label>관대한 제공자</rjw_genes_generous_donor.label>
+  <rjw_genes_generous_donor.description>이 유전자의 보유자는 섹스 중 체액을 내주어도 배고파지지 않습니다.</rjw_genes_generous_donor.description>
+  <rjw_genes_big_male_genitalia.label>큰 남성 성기</rjw_genes_big_male_genitalia.label>
+  <rjw_genes_big_male_genitalia.description>이 유전자의 보유자는 자지가 더 큽니다. (크기는 20번째 생일에 바뀜)</rjw_genes_big_male_genitalia.description>
+  <rjw_genes_small_male_genitalia.label>작은 남성 성기</rjw_genes_small_male_genitalia.label>
+  <rjw_genes_small_male_genitalia.description>이 유전자의 보유자는 자지가 더 작습니다. (크기는 20번째 생일에 바뀜)</rjw_genes_small_male_genitalia.description>
+  <rjw_genes_loose_female_genitalia.label>헐거운 여성 성기</rjw_genes_loose_female_genitalia.label>
+  <rjw_genes_loose_female_genitalia.description>이 유전자의 보유자는 보지가 넓습니다. (크기는 20번째 생일에 바뀜)</rjw_genes_loose_female_genitalia.description>
+  <rjw_genes_tight_female_genitalia.label>조이는 여성 성기</rjw_genes_tight_female_genitalia.label>
+  <rjw_genes_tight_female_genitalia.description>이 유전자의 보유자는 보지가 꽉 조입니다. (크기는 20번째 생일에 바뀜)</rjw_genes_tight_female_genitalia.description>
+  <rjw_genes_big_breasts.label>큰 가슴</rjw_genes_big_breasts.label>
+  <rjw_genes_big_breasts.description>이 유전자의 보유자는 가슴이 더 큽니다. (크기는 20번째 생일에 바뀜)</rjw_genes_big_breasts.description>
+  <rjw_genes_small_breasts.label>작은 가슴</rjw_genes_small_breasts.label>
+  <rjw_genes_small_breasts.description>이 유전자의 보유자는 가슴이 더 작습니다. (크기는 20번째 생일에 바뀜)</rjw_genes_small_breasts.description>
+  <rjw_genes_loose_anus.label>헐거운 항문</rjw_genes_loose_anus.label>
+  <rjw_genes_loose_anus.description>이 유전자의 보유자는 항문이 넓습니다. (크기는 20번째 생일에 바뀜)</rjw_genes_loose_anus.description>
+  <rjw_genes_tight_anus.label>조이는 항문</rjw_genes_tight_anus.label>
+  <rjw_genes_tight_anus.description>이 유전자의 보유자는 항문이 꽉 조입니다. (크기는 20번째 생일에 바뀜)</rjw_genes_tight_anus.description>
+  <rjw_genes_evergrowth.label>끝없는 성장</rjw_genes_evergrowth.label>
+  <rjw_genes_evergrowth.description>번화계에서 가장 많이 후회하는 유전자 개조 중 하나입니다. (주된) 성기가 끝없이 자라며, 크기와 체액의 양에 영향을 줍니다. 지나치게 자라면 정신 안정에도 영향을 줄 수 있습니다! (크기는 20번째 생일에 바뀜)</rjw_genes_evergrowth.description>
+  <rjw_genes_equine_genitalia.label>말 성기</rjw_genes_equine_genitalia.label>
+  <rjw_genes_equine_genitalia.description>이 유전자의 보유자는 말 성기를 가집니다.</rjw_genes_equine_genitalia.description>
+  <rjw_genes_human_genitalia.label>인간 성기</rjw_genes_human_genitalia.label>
+  <rjw_genes_human_genitalia.description>이 유전자의 보유자는 인간 성기를 가집니다.</rjw_genes_human_genitalia.description>
+  <rjw_genes_canine_genitalia.label>개 성기</rjw_genes_canine_genitalia.label>
+  <rjw_genes_canine_genitalia.description>이 유전자의 보유자는 개 성기를 가집니다.</rjw_genes_canine_genitalia.description>
+  <rjw_genes_feline_genitalia.label>고양이 성기</rjw_genes_feline_genitalia.label>
+  <rjw_genes_feline_genitalia.description>이 유전자의 보유자는 고양이 성기를 가집니다.</rjw_genes_feline_genitalia.description>
+  <rjw_genes_demonic_genitalia.label>악마 성기</rjw_genes_demonic_genitalia.label>
+  <rjw_genes_demonic_genitalia.description>이 유전자의 보유자는 악마 성기를 가집니다.</rjw_genes_demonic_genitalia.description>
+  <rjw_genes_dragon_genitalia.label>용 성기</rjw_genes_dragon_genitalia.label>
+  <rjw_genes_dragon_genitalia.description>이 유전자의 보유자는 용 성기를 가집니다.</rjw_genes_dragon_genitalia.description>
+  <rjw_genes_slime_genitalia.label>슬라임 성기</rjw_genes_slime_genitalia.label>
+  <rjw_genes_slime_genitalia.description>이 유전자의 보유자는 슬라임 성기를 가집니다.</rjw_genes_slime_genitalia.description>
+  <rjw_genes_demonicT_genitalia.label>악마 촉수 성기</rjw_genes_demonicT_genitalia.label>
+  <rjw_genes_demonicT_genitalia.description>이 유전자의 보유자는 악마 촉수 성기를 가집니다.</rjw_genes_demonicT_genitalia.description>
+  <rjw_genes_crocodilian_genitalia.label>악어 성기</rjw_genes_crocodilian_genitalia.label>
+  <rjw_genes_crocodilian_genitalia.description>이 유전자의 보유자는 악어 성기를 가집니다.</rjw_genes_crocodilian_genitalia.description>
+  <rjw_genes_racoon_genitalia.label>너구리 성기</rjw_genes_racoon_genitalia.label>
+  <rjw_genes_racoon_genitalia.description>이 유전자의 보유자는 너구리 성기를 가집니다.</rjw_genes_racoon_genitalia.description>
+  <rjw_genes_reptilian_genitalia.label>파충류 성기</rjw_genes_reptilian_genitalia.label>
+  <rjw_genes_reptilian_genitalia.description>이 유전자의 보유자는 파충류 성기를 가집니다.</rjw_genes_reptilian_genitalia.description>
+  <rjw_genes_Needle_genitalia.label>가는 성기</rjw_genes_Needle_genitalia.label>
+  <rjw_genes_Needle_genitalia.description>이 유전자의 보유자는 성기가 아주 가늡니다.</rjw_genes_Needle_genitalia.description>
+  <rjw_genes_ovipositor_genitalia.label>곤충 성기</rjw_genes_ovipositor_genitalia.label>
+  <rjw_genes_ovipositor_genitalia.description>이 유전자의 보유자는 곤충과 비슷한 산란관을 가집니다.</rjw_genes_ovipositor_genitalia.description>
+  <rjw_genes_rodent_genitalia.label>설치류 성기</rjw_genes_rodent_genitalia.label>
+  <rjw_genes_rodent_genitalia.description>이 유전자의 보유자는 설치류 성기를 가집니다.</rjw_genes_rodent_genitalia.description>
+  <rjw_genes_cloacal_genitalia.label>총배설강 성기</rjw_genes_cloacal_genitalia.label>
+  <rjw_genes_cloacal_genitalia.description>이 유전자의 보유자는 총배설강 성기를 가집니다.</rjw_genes_cloacal_genitalia.description>
+  <rjw_genes_lifeforce.label>정력정수</rjw_genes_lifeforce.label>
+  <rjw_genes_lifeforce.description>이 유전자의 보유자는 정력정수를 동력원으로 삼는 생물학적 힘을 보관할 수 있습니다. 이 자원은 다양한 방법으로 얻고 쓸 수 있으며, 일부는 다른 유전자가 제공합니다.\n\n보유자는 생물학적 작용으로 매일 5만큼의 정력정수를 잃습니다.\n\n보유자가 성관계를 할 수 있게 될 때까지 이 유전자는 활성화되지 않습니다.</rjw_genes_lifeforce.description>
+  <rjw_genes_lifeforce.resourceLabel>정력정수</rjw_genes_lifeforce.resourceLabel>
+  <rjw_genes_lifeforce.resourceDescription>다양한 방법으로 얻고 쓸 수 있는 생물학적 힘의 비축분입니다.\n\n정력정수는 정액을 흡수하면 늘어나며, 보통 구강성교나 저장된 정액으로 얻습니다.\n\n정력정수가 바닥나면 {PAWN_nameDef}(은)는 매우 불행해지고, 억지로 얻으려 할 수도 있습니다.</rjw_genes_lifeforce.resourceDescription>
+  <rjw_genes_lifeforce.customEffectDescriptions.0>정력정수를 제공합니다.</rjw_genes_lifeforce.customEffectDescriptions.0>
+  <rjw_genes_lifeforce.symbolPack.prefixSymbols.0.symbol>정력의</rjw_genes_lifeforce.symbolPack.prefixSymbols.0.symbol>
+  <rjw_genes_lifeforce_drain.label>정력정수 유출</rjw_genes_lifeforce_drain.label>
+  <rjw_genes_lifeforce_drain.labelShortAdj>유출성</rjw_genes_lifeforce_drain.labelShortAdj>
+  <rjw_genes_lifeforce_drain.description>보유자는 생물학적 작용으로 매일 7.5만큼의 정력정수를 추가로 잃습니다.</rjw_genes_lifeforce_drain.description>
+  <rjw_genes_lifeforce_drain.resourceLabel>정력정수</rjw_genes_lifeforce_drain.resourceLabel>
+  <rjw_genes_pussyhealing.label>치유의 보지</rjw_genes_pussyhealing.label>
+  <rjw_genes_pussyhealing.labelShortAdj>치유의</rjw_genes_pussyhealing.labelShortAdj>
+  <rjw_genes_pussyhealing.description>이 유전자의 보유자는 질 성교로 다른 이의 상처를 치료할 수 있습니다.</rjw_genes_pussyhealing.description>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.0.symbol>생명</rjw_genes_pussyhealing.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.1.symbol>보지</rjw_genes_pussyhealing.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.2.symbol>치유</rjw_genes_pussyhealing.symbolPack.suffixSymbols.2.symbol>
+  <rjw_genes_cockeater.label>자지 포식자</rjw_genes_cockeater.label>
+  <rjw_genes_cockeater.labelShortAdj>자지 포식자</rjw_genes_cockeater.labelShortAdj>
+  <rjw_genes_cockeater.description>이 유전자의 보유자는 자지를 먹어 정력정수를 회복할 수 있습니다. 이 과정에서 자지는 사라집니다.</rjw_genes_cockeater.description>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.0.symbol>생명</rjw_genes_cockeater.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.1.symbol>자지</rjw_genes_cockeater.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.2.symbol>포식</rjw_genes_cockeater.symbolPack.suffixSymbols.2.symbol>
+  <rjw_genes_paralysingkiss.label>마비의 입맞춤</rjw_genes_paralysingkiss.label>
+  <rjw_genes_paralysingkiss.labelShortAdj>마비의 입맞춤</rjw_genes_paralysingkiss.labelShortAdj>
+  <rjw_genes_paralysingkiss.description>이 유전자의 보유자는 입맞춤으로 적을 잠시 기절시킬 수 있습니다.</rjw_genes_paralysingkiss.description>
+  <rjw_genes_paralysingkiss.symbolPack.suffixSymbols.0.symbol>기절</rjw_genes_paralysingkiss.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_paralysingkiss.symbolPack.suffixSymbols.1.symbol>키스</rjw_genes_paralysingkiss.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_seduce.label>유혹</rjw_genes_seduce.label>
+  <rjw_genes_seduce.labelShortAdj>유혹</rjw_genes_seduce.labelShortAdj>
+  <rjw_genes_seduce.description>이 유전자의 보유자는 다른 캐릭터를 유혹하여 자신과 섹스하게 만들 수 있습니다.</rjw_genes_seduce.description>
+  <rjw_genes_seduce.symbolPack.suffixSymbols.0.symbol>기절</rjw_genes_seduce.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_seduce.symbolPack.suffixSymbols.1.symbol>키스</rjw_genes_seduce.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_naked_prowess.label>알몸의 위력</rjw_genes_naked_prowess.label>
+  <rjw_genes_naked_prowess.description>이 유전자의 보유자는 알몸일 때 힘과 회복력을 잠시 높일 수 있습니다.</rjw_genes_naked_prowess.description>
+  <rjw_genes_cum_eater.label>정액 섭취자</rjw_genes_cum_eater.label>
+  <rjw_genes_cum_eater.description>이 유전자의 보유자는 정액을 먹어 정력정수를 흡수할 수 있습니다. 구강성교, 음식으로 먹는 정액, 정액으로 부푼 캐릭터에게서 빨아내는 것이 모두 포함됩니다.</rjw_genes_cum_eater.description>
+  <rjw_genes_fertilin_absorber.label>정력정수 흡수자</rjw_genes_fertilin_absorber.label>
+  <rjw_genes_fertilin_absorber.description>이 유전자의 보유자는 보지와 항문으로 정액 속의 정력정수를 흡수할 수 있습니다.</rjw_genes_fertilin_absorber.description>
+  <rjw_genes_lifeforce_empath.label>공감 정력정수</rjw_genes_lifeforce_empath.label>
+  <rjw_genes_lifeforce_empath.description>이 유전자의 보유자는 주변 캐릭터가 성적으로 만족하면 정력정수를 만듭니다. 주의: 욕구 불만인 캐릭터가 있으면 정력정수를 잃습니다!</rjw_genes_lifeforce_empath.description>
+  <rjw_genes_drainer.label>활력 흡수자</rjw_genes_drainer.label>
+  <rjw_genes_drainer.description>이 유전자의 보유자는 상대의 활력을 빼앗아 많은 정력정수를 흡수할 수 있습니다. 활력을 빼앗기지 않았고 이 유전자가 없는 캐릭터와 섹스하면 저절로 일어납니다.</rjw_genes_drainer.description>
+  <rjw_genes_hypersexual.label>과잉 성욕</rjw_genes_hypersexual.label>
+  <rjw_genes_hypersexual.description>이 유전자의 보유자는 성욕이 지나치게 강합니다(색정광).</rjw_genes_hypersexual.description>
+  <rjw_genes_rapist.label>강간범</rjw_genes_rapist.label>
+  <rjw_genes_rapist.description>이 유전자의 보유자는 다른 이에게 성관계를 강요하는 경향이 더 강합니다.</rjw_genes_rapist.description>
+  <rjw_genes_masochist.label>피학적</rjw_genes_masochist.label>
+  <rjw_genes_masochist.description>이 유전자의 보유자는 고통을 당하는 것을 즐깁니다.</rjw_genes_masochist.description>
+  <rjw_genes_homosexual.label>동성애</rjw_genes_homosexual.label>
+  <rjw_genes_homosexual.description>이 유전자의 보유자는 동성애자입니다.</rjw_genes_homosexual.description>
+  <rjw_genes_bisexual.label>양성애</rjw_genes_bisexual.label>
+  <rjw_genes_bisexual.description>이 유전자의 보유자는 양성애자입니다.</rjw_genes_bisexual.description>
+  <rjw_genes_no_sex_need.label>무성애</rjw_genes_no_sex_need.label>
+  <rjw_genes_no_sex_need.description>이 유전자의 보유자는 다른 캐릭터에게 성적 관심이 없습니다. 섹스를 할 수는 있지만 성욕이 시간이 지나도 줄어들지 않습니다.</rjw_genes_no_sex_need.description>
+  <rjw_genes_littered_births.label>다태 출산</rjw_genes_littered_births.label>
+  <rjw_genes_littered_births.description>이 유전자를 가진 여성은 아기를 한 명이 아니라 여러 명 낳으며, 임신할 때마다 두 명에서 네 명까지 낳을 수 있습니다.</rjw_genes_littered_births.description>
+  <rjw_genes_pregnancy_overwrite.label>정자 치환</rjw_genes_pregnancy_overwrite.label>
+  <rjw_genes_pregnancy_overwrite.description>이 유전자의 보유자는 이미 진행 중인 임신을 '덮어쓸' 수 있습니다. 진행도는 유지되지만 아버지가 바뀝니다.</rjw_genes_pregnancy_overwrite.description>
+  <rjw_genes_blocked_masturbation.label>자위 불능</rjw_genes_blocked_masturbation.label>
+  <rjw_genes_blocked_masturbation.description>이 유전자의 보유자는 자위를 할 수 없으며, 상대나 기구가 필요합니다.</rjw_genes_blocked_masturbation.description>
+  <rjw_genes_orgasm_rush.label>오르가즘 활력</rjw_genes_orgasm_rush.label>
+  <rjw_genes_orgasm_rush.description>이 유전자의 보유자는 오르가즘을 느끼면 기운이 솟습니다. (수면 욕구가 일부 채워짐)</rjw_genes_orgasm_rush.description>
+  <rjw_genes_youth_fountain.label>젊음의 샘</rjw_genes_youth_fountain.label>
+  <rjw_genes_youth_fountain.description>이 유전자의 보유자는 성관계 상대의 나이를 되돌립니다. (상대는 성인으로 유지됨)</rjw_genes_youth_fountain.description>
+  <rjw_genes_sex_age_drain.label>섹스 나이 흡수</rjw_genes_sex_age_drain.label>
+  <rjw_genes_sex_age_drain.description>이 유전자의 보유자는 성관계 상대에게서 나이를 흡수합니다. (캐릭터는 성인으로 유지됨)</rjw_genes_sex_age_drain.description>
+  <rjw_genes_aphrodisiac_pheromones.label>최음 페로몬</rjw_genes_aphrodisiac_pheromones.label>
+  <rjw_genes_aphrodisiac_pheromones.description>이 유전자의 보유자는 최음 페로몬을 내뿜어 주변 사람들의 성욕을 높입니다.</rjw_genes_aphrodisiac_pheromones.description>
+  <rjw_genes_sexual_mytosis.label>오르가즘 분열</rjw_genes_sexual_mytosis.label>
+  <rjw_genes_sexual_mytosis.description>이 유전자의 보유자는 고장 난 재생 아카이트를 지니고 있으며, 오르가즘이 거듭될수록 불안정해지다가 결국 분열합니다. 그 결과 (생물학적으로) 똑같은 캐릭터가 생기고, 두 쌍둥이 모두 재생 상태에 들어갑니다. 또한 여러 번 오르가즘을 느낄 수 있으며, 불안정할수록 더 빨리 찾아옵니다.</rjw_genes_sexual_mytosis.description>
+  <rjw_genes_hormonal_saliva.label>호르몬 타액</rjw_genes_hormonal_saliva.label>
+  <rjw_genes_hormonal_saliva.description>이 유전자의 보유자는 자지의 성장을 자극하는 타액을 가집니다. 자주 닿으면 눈에 띄게 커집니다.</rjw_genes_hormonal_saliva.description>
+  <rjw_genes_cocoonweaver.label>고치 직조자</rjw_genes_cocoonweaver.label>
+  <rjw_genes_cocoonweaver.labelShortAdj>고치</rjw_genes_cocoonweaver.labelShortAdj>
+  <rjw_genes_cocoonweaver.description>이 유전자의 보유자는 고치를 만들어 무력한(또는 자발적인) 피해자를 교배할 준비를 시킬 수 있습니다.</rjw_genes_cocoonweaver.description>
+  <rjw_genes_sex_tamer.label>섹스 조련사</rjw_genes_sex_tamer.label>
+  <rjw_genes_sex_tamer.labelShortAdj>조련</rjw_genes_sex_tamer.labelShortAdj>
+  <rjw_genes_sex_tamer.description>이 유전자의 보유자는 동물과 섹스하면서 지능과 온순함을 부여하여 훈련도를 높일 수 있습니다.</rjw_genes_sex_tamer.description>
+  <rjw_genes_sexual_genetic_swap.label>섹스 유전자 교환</rjw_genes_sexual_genetic_swap.label>
+  <rjw_genes_sexual_genetic_swap.description>이 유전자의 보유자는 섹스 상대와 유전자를 하나 교환할 수 있습니다. 교환된 유전자는 항상 생식유전자입니다.</rjw_genes_sexual_genetic_swap.description>
+  <rjw_genes_sexual_genetic_thief.label>섹스 유전자 도둑</rjw_genes_sexual_genetic_thief.label>
+  <rjw_genes_sexual_genetic_thief.description>이 유전자의 보유자는 섹스 상대에게서 유전자를 하나 훔칠 수 있습니다. 훔친 유전자는 항상 변형인자입니다.</rjw_genes_sexual_genetic_thief.description>
+  <rjw_genes_feminizer.label>여성화 유발자</rjw_genes_feminizer.label>
+  <rjw_genes_feminizer.description>이 유전자의 보유자는 남성 상대를 서서히 여성으로 바꿉니다.</rjw_genes_feminizer.description>
+  <rjw_genes_twinkifier.label>트윙크 유발자</rjw_genes_twinkifier.label>
+  <rjw_genes_twinkifier.description>이 유전자의 보유자는 남성 상대를 서서히 임신할 수 있는 귀여운 트윙크로 바꿉니다.</rjw_genes_twinkifier.description>
+  <rjw_genes_electric_satisfaction.label>전기 만족</rjw_genes_electric_satisfaction.label>
+  <rjw_genes_electric_satisfaction.description>이 유전자의 보유자는 오르가즘을 느낄 때 주변 전자 기기에 전하를 일으킵니다. 배터리를 충전할 만큼 강합니다.</rjw_genes_electric_satisfaction.description>
+  <rjw_genes_female_only.label>여성</rjw_genes_female_only.label>
+  <rjw_genes_female_only.description>이 유전자의 보유자는 여성뿐입니다.</rjw_genes_female_only.description>
+  <rjw_genes_male_only.label>남성</rjw_genes_male_only.label>
+  <rjw_genes_male_only.description>이 유전자의 보유자는 남성뿐입니다.</rjw_genes_male_only.description>
+  <rjw_genes_gender_fluid.label>유동적 성별</rjw_genes_gender_fluid.label>
+  <rjw_genes_gender_fluid.description>이 유전자의 보유자는 생물학적 성별이 매일 바뀔 수 있습니다.</rjw_genes_gender_fluid.description>
+</LanguageData>

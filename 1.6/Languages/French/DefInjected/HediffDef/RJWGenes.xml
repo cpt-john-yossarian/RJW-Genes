@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <Bioscaffold.label>bioéchafaudage</Bioscaffold.label>
+  <Bioscaffold.description>Cette femme a dans l'utérus un treillis de bioéchafaudage, un milieu enrichi où le bébé à naître grandit plus vite.</Bioscaffold.description>
+  <rjw_genes_aphrodisiac_pheromone.label>libido induite</rjw_genes_aphrodisiac_pheromone.label>
+  <rjw_genes_aphrodisiac_pheromone.description>le désir sexuel augmente à cause des phéromones aphrodisiaques respirées.</rjw_genes_aphrodisiac_pheromone.description>
+  <rjw_genes_aphrodisiac_pheromone.stages.0.label>s'estompe</rjw_genes_aphrodisiac_pheromone.stages.0.label>
+  <rjw_genes_aphrodisiac_pheromone.stages.1.label>modéré</rjw_genes_aphrodisiac_pheromone.stages.1.label>
+  <rjw_genes_aphrodisiac_pheromone.stages.2.label>fort</rjw_genes_aphrodisiac_pheromone.stages.2.label>
+  <rjw_genes_disease_carrier_storage.label>maladies génétiques stockées</rjw_genes_disease_carrier_storage.label>
+  <rjw_genes_disease_carrier_storage.description>Cette personne peut porter des maladies génétiques sans être infectée.</rjw_genes_disease_carrier_storage.description>
+  <rjw_genes_disease_carrier_storage.stages.0.label>actif</rjw_genes_disease_carrier_storage.stages.0.label>
+  <rjw_genes_evergrowth_sideeffect.label>hybris génitale</rjw_genes_evergrowth_sideeffect.label>
+  <rjw_genes_evergrowth_sideeffect.description>la science est allée trop loin : un tel outil demande une attention constante.</rjw_genes_evergrowth_sideeffect.description>
+  <rjw_genes_evergrowth_sideeffect.stages.0.label>mineur</rjw_genes_evergrowth_sideeffect.stages.0.label>
+  <rjw_genes_evergrowth_sideeffect.stages.1.label>modéré</rjw_genes_evergrowth_sideeffect.stages.1.label>
+  <rjw_genes_evergrowth_sideeffect.stages.2.label>fort</rjw_genes_evergrowth_sideeffect.stages.2.label>
+  <rjw_genes_fertilin_lost.label>fertiline perdue</rjw_genes_fertilin_lost.label>
+  <rjw_genes_fertilin_lost.description>Pourcentage de fertiline perdue.</rjw_genes_fertilin_lost.description>
+  <rjw_genes_succubus_drained.label>Drainé</rjw_genes_succubus_drained.label>
+  <rjw_genes_succubus_drained.description>La vitalité de cette personne a été drainée. Elle ne peut pas l'être à nouveau avant un rétablissement complet.</rjw_genes_succubus_drained.description>
+  <rjw_genes_succubus_drained.stages.0.label>mineur</rjw_genes_succubus_drained.stages.0.label>
+  <rjw_genes_succubus_drained.stages.1.label>modéré</rjw_genes_succubus_drained.stages.1.label>
+  <rjw_genes_succubus_drained.stages.2.label>grave</rjw_genes_succubus_drained.stages.2.label>
+  <rjw_genes_fertilin_craving.label>besoin de fertiline</rjw_genes_fertilin_craving.label>
+  <rjw_genes_fertilin_craving.description>faiblesse due au manque de fertiline.</rjw_genes_fertilin_craving.description>
+  <rjw_genes_fertilin_craving.stages.0.label>mineur</rjw_genes_fertilin_craving.stages.0.label>
+  <rjw_genes_fertilin_craving.stages.1.label>modéré</rjw_genes_fertilin_craving.stages.1.label>
+  <rjw_genes_fertilin_craving.stages.2.label>majeur</rjw_genes_fertilin_craving.stages.2.label>
+  <rjw_genes_naked_prowess.label>prouesse nue</rjw_genes_naked_prowess.label>
+  <rjw_genes_naked_prowess.description>Portée par la fertiline, cette personne a beaucoup plus de force et de résistance.</rjw_genes_naked_prowess.description>
+  <rjw_genes_feminization_progress.label>féminisation</rjw_genes_feminization_progress.label>
+  <rjw_genes_feminization_progress.description>Quelque chose transforme cette personne : un rapport sexuel peut faire apparaître des traits féminins.</rjw_genes_feminization_progress.description>
+  <rjw_genes_feminization_progress.stages.0.label>négligeable</rjw_genes_feminization_progress.stages.0.label>
+  <rjw_genes_feminization_progress.stages.1.label>mineur</rjw_genes_feminization_progress.stages.1.label>
+  <rjw_genes_feminization_progress.stages.2.label>grave</rjw_genes_feminization_progress.stages.2.label>
+  <rjw_genes_feminization_progress.stages.3.label>critique</rjw_genes_feminization_progress.stages.3.label>
+  <rjw_genes_twinkification_progress.label>twinkification</rjw_genes_twinkification_progress.label>
+  <rjw_genes_twinkification_progress.description>Quelque chose transforme cette personne : un rapport sexuel peut en faire un joli twink fécondable.</rjw_genes_twinkification_progress.description>
+  <rjw_genes_twinkification_progress.stages.0.label>négligeable</rjw_genes_twinkification_progress.stages.0.label>
+  <rjw_genes_twinkification_progress.stages.1.label>mineur</rjw_genes_twinkification_progress.stages.1.label>
+  <rjw_genes_twinkification_progress.stages.2.label>grave</rjw_genes_twinkification_progress.stages.2.label>
+  <rjw_genes_twinkification_progress.stages.3.label>critique</rjw_genes_twinkification_progress.stages.3.label>
+  <rjw_genes_orgasm_rush_hediff.label>montée orgasmique</rjw_genes_orgasm_rush_hediff.label>
+  <rjw_genes_orgasm_rush_hediff.description>Les porteurs de ce gène dépassent leurs limites normales lorsqu'ils ont un orgasme.</rjw_genes_orgasm_rush_hediff.description>
+  <rjw_genes_orgasm_rush_hediff.stages.0.label>remonté</rjw_genes_orgasm_rush_hediff.stages.0.label>
+  <rjw_genes_orgasm_rush_hediff.stages.1.label>chargé</rjw_genes_orgasm_rush_hediff.stages.1.label>
+  <rjw_genes_orgasm_rush_hediff.stages.2.label>surchargé</rjw_genes_orgasm_rush_hediff.stages.2.label>
+  <rjw_genes_orgasmic_mytosis_hediff.label>Instabilité orgasmique</rjw_genes_orgasmic_mytosis_hediff.label>
+  <rjw_genes_orgasmic_mytosis_hediff.description>Les porteurs de ce gène deviennent plus instables à chaque orgasme. Au niveau critique, une mitose commence.</rjw_genes_orgasmic_mytosis_hediff.description>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.0.label>stable</rjw_genes_orgasmic_mytosis_hediff.stages.0.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.1.label>agité</rjw_genes_orgasmic_mytosis_hediff.stages.1.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.2.label>instable</rjw_genes_orgasmic_mytosis_hediff.stages.2.label>
+  <rjw_genes_orgasmic_mytosis_hediff.stages.3.label>critique</rjw_genes_orgasmic_mytosis_hediff.stages.3.label>
+  <rjw_genes_mytosis_shock_hediff.label>Choc de mitose</rjw_genes_mytosis_shock_hediff.label>
+  <rjw_genes_mytosis_shock_hediff.description>Une mitose (réussie) a eu lieu récemment. C'est un processus éprouvant, qui demande un temps de régénération. Pendant ce temps, aucune nouvelle mitose ne peut commencer.</rjw_genes_mytosis_shock_hediff.description>
+  <rjw_genes_mytosis_shock_hediff.stages.0.label>s'estompe</rjw_genes_mytosis_shock_hediff.stages.0.label>
+  <rjw_genes_mytosis_shock_hediff.stages.1.label>récent</rjw_genes_mytosis_shock_hediff.stages.1.label>
+  <rjw_genes_genetic_rut.label>Rut</rjw_genes_genetic_rut.label>
+  <rjw_genes_genetic_rut.description>À cause de sa génétique, cette personne est en rut.</rjw_genes_genetic_rut.description>
+  <rjw_genes_genetic_rut.stages.0.label>se calme</rjw_genes_genetic_rut.stages.0.label>
+  <rjw_genes_genetic_rut.stages.1.label>en rut</rjw_genes_genetic_rut.stages.1.label>
+  <LimbicStimulator.label>stimulateur limbique</LimbicStimulator.label>
+  <LimbicStimulator.labelNoun>stimulateur limbique</LimbicStimulator.labelNoun>
+  <LimbicStimulator.description>Un stimulateur limbique installé.</LimbicStimulator.description>
+  <OvaryAgitator.label>agitateur ovarien</OvaryAgitator.label>
+  <OvaryAgitator.description>Un agitateur ovarien installé.</OvaryAgitator.description>
+  <Scrambler.label>brouilleur mental</Scrambler.label>
+  <Scrambler.labelNoun>brouilleur mental</Scrambler.labelNoun>
+  <Scrambler.description>Un brouilleur mental installé.</Scrambler.description>
+</LanguageData>

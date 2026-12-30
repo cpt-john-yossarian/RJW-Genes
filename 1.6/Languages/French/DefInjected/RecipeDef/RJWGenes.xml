@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <RemoveBioscaffold.label>retirer un bioéchafaudage</RemoveBioscaffold.label>
+  <RemoveBioscaffold.description>Retirer un bioéchafaudage.</RemoveBioscaffold.description>
+  <RemoveBioscaffold.jobString>Retire un bioéchafaudage.</RemoveBioscaffold.jobString>
+  <RemoveLimbicStimulator.label>retirer un stimulateur limbique</RemoveLimbicStimulator.label>
+  <RemoveLimbicStimulator.description>Retirer un stimulateur limbique.</RemoveLimbicStimulator.description>
+  <RemoveLimbicStimulator.jobString>Retire un stimulateur limbique.</RemoveLimbicStimulator.jobString>
+  <RemoveOvaryAgitator.label>retirer un agitateur ovarien</RemoveOvaryAgitator.label>
+  <RemoveOvaryAgitator.description>Retirer un agitateur ovarien.</RemoveOvaryAgitator.description>
+  <RemoveOvaryAgitator.jobString>Retire un agitateur ovarien.</RemoveOvaryAgitator.jobString>
+  <InstallBioscaffold.label>installer un bioéchafaudage</InstallBioscaffold.label>
+  <InstallBioscaffold.description>Installer un bioéchafaudage.</InstallBioscaffold.description>
+  <InstallBioscaffold.jobString>Installe un bioéchafaudage.</InstallBioscaffold.jobString>
+  <InstallLimbicStimulator.label>installer un stimulateur limbique</InstallLimbicStimulator.label>
+  <InstallLimbicStimulator.description>Installer un stimulateur limbique.</InstallLimbicStimulator.description>
+  <InstallLimbicStimulator.jobString>Installe un stimulateur limbique.</InstallLimbicStimulator.jobString>
+  <InstallOvaryAgitator.label>installer un agitateur ovarien</InstallOvaryAgitator.label>
+  <InstallOvaryAgitator.description>Installer un agitateur ovarien.</InstallOvaryAgitator.description>
+  <InstallOvaryAgitator.jobString>Installe un agitateur ovarien.</InstallOvaryAgitator.jobString>
+  <InstallScrambler.label>installer un brouilleur mental</InstallScrambler.label>
+  <InstallScrambler.description>Installer un brouilleur mental.</InstallScrambler.description>
+  <InstallScrambler.jobString>Installe un brouilleur mental.</InstallScrambler.jobString>
+</LanguageData>

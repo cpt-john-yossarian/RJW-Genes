@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_flirt.label>flirt</rjw_genes_flirt.label>
+  <rjw_genes_flirt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont [talkedabout] [TalkTopicLight].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a [talkedabout] [TalkTopicLight] avec [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] a [commentedabout] [TalkTopicLight] à [RECIPIENT_nameDef].</li>
+    <li>talkedabout(p=4)-&gt;discuté</li>
+    <li>talkedabout-&gt;échangé quelques mots au sujet</li>
+    <li>talkedabout-&gt;bavardé à propos</li>
+    <li>talkedabout-&gt;papoté à propos</li>
+    <li>talkedabout-&gt;parlé</li>
+    <li>talkedabout-&gt;plaisanté à propos</li>
+    <li>commentedabout-&gt;dit quelque chose au sujet</li>
+    <li>commentedabout-&gt;dit un mot au sujet</li>
+    <li>commentedabout-&gt;fait un commentaire à propos</li>
+    <li>commentedabout-&gt;dit une plaisanterie au sujet</li>
+  </rjw_genes_flirt.logRulesInitiator.rulesStrings>
+</LanguageData>

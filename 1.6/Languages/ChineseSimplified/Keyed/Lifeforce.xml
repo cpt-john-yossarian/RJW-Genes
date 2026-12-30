@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <AbilityDisabledNoFertilinGene>此人没有所需的精原质基因。</AbilityDisabledNoFertilinGene>
+  <AbilityDisabledNoFertilin>精原质不足，无法施放。</AbilityDisabledNoFertilin>
+  <NeverSeekFertilin>从不寻找精原质。</NeverSeekFertilin>
+  <SeekFertilinBelow>精原质寻找阈值</SeekFertilinBelow>
+  <MentalBreakNoFertilin>这是由精原质不足引起的。</MentalBreakNoFertilin>
+  <AlertLowFertilin>精原质不足</AlertLowFertilin>
+  <AlertLowFertilinDesc>一名殖民者的精原质不足。此时他们已经绝望到会考虑用强奸和兽交来获取精原质（如果之前还没有这么做的话）。精原质归零时，他们会失去理智，开始随意强奸他人</AlertLowFertilinDesc>
+  <SuccubusLeaving>{0}已经从你的殖民者身上吸取了足够的精原质，现在要离开了。</SuccubusLeaving>
+  <rjw_genes_sexdemon_visit_incident_label>春梦</rjw_genes_sexdemon_visit_incident_label>
+  <rjw_genes_sexdemon_visit_incident_description>殖民者的春梦引来了魅魔。\n\n她们会逗留几天，试图引诱你的殖民者。如果殖民者的床上功夫让她们印象深刻，她们可能会决定加入你的殖民地。</rjw_genes_sexdemon_visit_incident_description>
+  <rjw_genes_succubus_joins_letter_label>客人加入</rjw_genes_succubus_joins_letter_label>
+  <rjw_genes_succubus_joins_letter_description>{0}很喜欢这里，决定留下来。</rjw_genes_succubus_joins_letter_description>
+  <KR_Reason_organ_harvest_rjw_genes_cock_eaten>咬断并吃掉了一根阴茎</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_GoodwillChangedReason_StoleGene.label>A volé un gène</rjw_genes_GoodwillChangedReason_StoleGene.label>
+  <rjw_genes_GoodwillChangedReason_infected_with_disease.label>A infecté quelqu'un avec une maladie génétique</rjw_genes_GoodwillChangedReason_infected_with_disease.label>
+  <rjw_genes_GoodwillChangedReason_spread_genetic_disease.label>A propagé une maladie génétique</rjw_genes_GoodwillChangedReason_spread_genetic_disease.label>
+  <rjw_genes_GoodwillChangedReason_aged_pawn_with_sex_gene.label>A vieilli quelqu'un par transfert d'âge sexuel</rjw_genes_GoodwillChangedReason_aged_pawn_with_sex_gene.label>
+  <rjw_genes_GoodwillChangedReason_youthed_pawn_with_sex_gene.label>A rajeuni quelqu'un avec la fontaine de jouvence</rjw_genes_GoodwillChangedReason_youthed_pawn_with_sex_gene.label>
+  <rjw_genes_GoodwillChangedReason_OverwritePregnancy.label>A remplacé une grossesse</rjw_genes_GoodwillChangedReason_OverwritePregnancy.label>
+</LanguageData>

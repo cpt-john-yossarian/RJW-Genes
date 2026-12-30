@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_settings_genitalia_resizing_age>Возраст изменения размера гениталий:</rjw_genes_settings_genitalia_resizing_age>
+  <rjw_genes_settings_genitalia_resizing_postfix> лет</rjw_genes_settings_genitalia_resizing_postfix>
+  <rjw_genes_settings_genitalia_resizing_age_explanation>В этом (биологическом) возрасте срабатывают все гены, меняющие размер. Это нужно, чтобы избежать изменений и ошибок, связанных с ростом персонажей, а также из «этических» соображений.</rjw_genes_settings_genitalia_resizing_age_explanation>
+  <rjw_genes_settings_fertilin_gain_from_animals>Фертилин от животных:</rjw_genes_settings_fertilin_gain_from_animals>
+  <rjw_genes_settings_fertilin_gain_from_animals_explanation>Сколько % фертилина дают животные (по сравнению с людьми).</rjw_genes_settings_fertilin_gain_from_animals_explanation>
+  <rjw_genes_settings_sexdemon_spawn_key>Визиты секс-демонов</rjw_genes_settings_sexdemon_spawn_key>
+  <rjw_genes_settings_sexdemon_spawn_explanation>Если включено, инкубы и суккубы могут появляться в особом событии.</rjw_genes_settings_sexdemon_spawn_explanation>
+  <rjw_genes_settings_sexdemon_group_spawn_key>Группы секс-демонов</rjw_genes_settings_sexdemon_group_spawn_key>
+  <rjw_genes_settings_sexdemon_group_spawn_explanation>За одно событие может появиться несколько секс-демонов</rjw_genes_settings_sexdemon_group_spawn_explanation>
+  <rjw_genes_settings_sexdemon_succubi_spawn_key>Суккубы</rjw_genes_settings_sexdemon_succubi_spawn_key>
+  <rjw_genes_settings_sexdemon_succubi_spawn_explanation>Суккубы могут появляться в этом событии</rjw_genes_settings_sexdemon_succubi_spawn_explanation>
+  <rjw_genes_settings_sexdemon_incubi_spawn_key>Инкубы</rjw_genes_settings_sexdemon_incubi_spawn_key>
+  <rjw_genes_settings_sexdemon_incubi_spawn_explanation>Инкубы могут появляться в этом событии</rjw_genes_settings_sexdemon_incubi_spawn_explanation>
+  <rjw_genes_settings_regret_stealing_love_key>Сожаление о навязанной близости</rjw_genes_settings_regret_stealing_love_key>
+  <rjw_genes_settings_regret_stealing_love_explanation>Если выключено, персонажи не получают плохих мыслей из-за соблазнения.</rjw_genes_settings_regret_stealing_love_explanation>
+  <rjw_genes_settings_animal_mating_needs_penis_key>Спаривание с животными: проверка гениталий</rjw_genes_settings_animal_mating_needs_penis_key>
+  <rjw_genes_settings_animal_mating_needs_penis_explanation>Если включено, на импульс спаривания откликаются только животные, которые «могут насиловать». Обычно это значит, что спариваться начинают только самцы.</rjw_genes_settings_animal_mating_needs_penis_explanation>
+  <rjw_genes_genetic_disease_header_key>Генетические ИППП</rjw_genes_genetic_disease_header_key>
+  <rjw_genes_settings_genetic_disease_spread_key>Распространение генетических ИППП</rjw_genes_settings_genetic_disease_spread_key>
+  <rjw_genes_settings_genetic_disease_spread_explanation>Если включено, некоторые гены передаются при сексе.</rjw_genes_settings_genetic_disease_spread_explanation>
+  <rjw_genes_genetic_disease_as_endogenes_key>Генетические ИППП как наследуемые гены</rjw_genes_genetic_disease_as_endogenes_key>
+  <rjw_genes_genetic_disease_as_endogenes_explanation>Если включено, генетические болезни добавляются как наследуемые гены. Иначе они добавляются как ксеногены.</rjw_genes_genetic_disease_as_endogenes_explanation>
+  <rjw_genes_genetic_disease_spread_only_on_penetrative_sex_key>Генетические ИППП только при проникающем сексе</rjw_genes_genetic_disease_spread_only_on_penetrative_sex_key>
+  <rjw_genes_genetic_disease_spread_only_on_penetrative_sex_explanation>Если включено, генетические ИППП передаются только при проникающем сексе. Иначе подходит любой вид секса.</rjw_genes_genetic_disease_spread_only_on_penetrative_sex_explanation>
+  <rjw_genes_settings_generous_donor_cheatmode_key>щедрый донор: чит-режим</rjw_genes_settings_generous_donor_cheatmode_key>
+  <rjw_genes_settings_generous_donor_cheatmode_explanation>Если включено, персонажи с геном «щедрый донор» не истощаются и не теряют фертилин. Они могут без перерыва кормить суккубов и инкубов. Содержать тех становится намного проще, поэтому включать это не стоит.</rjw_genes_settings_generous_donor_cheatmode_explanation>
+  <rjw_genes_settings_detailed_debug_key>подробная отладка</rjw_genes_settings_detailed_debug_key>
+  <rjw_genes_settings_detailed_debug_explanation>Добавляет в журнал подробные сведения о взаимодействиях и генах.</rjw_genes_settings_detailed_debug_explanation>
+  <rjw_genes_settings_reset_key>Сбросить настройки</rjw_genes_settings_reset_key>
+  <rjw_genes_settings_reset_confirm>Вернуть все настройки RJW Genes на этой странице к значениям по умолчанию?</rjw_genes_settings_reset_confirm>
+</LanguageData>

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_mechbreeder.label>роженица механоидов</rjw_genes_mechbreeder.label>
+  <rjw_genes_mechbreeder.description>Носители этого гена могут рожать механоидов без вреда для себя.</rjw_genes_mechbreeder.description>
+  <rjw_genes_zoophile.label>зоофил</rjw_genes_zoophile.label>
+  <rjw_genes_zoophile.description>Носители этого гена испытывают сексуальное влечение к животным.</rjw_genes_zoophile.description>
+  <rjw_genes_fertile_anus.label>плодородный анус</rjw_genes_fertile_anus.label>
+  <rjw_genes_fertile_anus.description>Носители этого гена имеют действующую матку, даже если у них нет вагины. У мужчин она соединена с прямой кишкой, и беременность протекает как обычно.</rjw_genes_fertile_anus.description>
+  <rjw_genes_insectincubator.label>инкубатор насекомых</rjw_genes_insectincubator.label>
+  <rjw_genes_insectincubator.description>Носители этого гена оплодотворяют яйца насекомых, отложенные внутрь них.</rjw_genes_insectincubator.description>
+  <rjw_genes_insectbreeder.label>оплодотворитель насекомых</rjw_genes_insectbreeder.label>
+  <rjw_genes_insectbreeder.description>Носители этого гена могут оплодотворять яйца любым фертильным пенисом.</rjw_genes_insectbreeder.description>
+  <rjw_genes_fervent_ovipositor.label>усердный яйцеклад</rjw_genes_fervent_ovipositor.label>
+  <rjw_genes_fervent_ovipositor.description>Носители этого гена, имеющие женский (откладывающий яйца) яйцеклад, производят яйца намного быстрее.</rjw_genes_fervent_ovipositor.description>
+  <rjw_genes_mating_call.label>брачный зов</rjw_genes_mating_call.label>
+  <rjw_genes_mating_call.description>Носители этого гена могут подзывать ближайших животных и приглашать их к спариванию.</rjw_genes_mating_call.description>
+  <rjw_genes_pheromone_spit.label>феромоновый плевок</rjw_genes_pheromone_spit.label>
+  <rjw_genes_pheromone_spit.description>Носители этого гена могут выпустить на другого облако феромонов, которое делает его желанным для ближайших животных.</rjw_genes_pheromone_spit.description>
+  <rjw_genes_hardwired_progenity.label>врождённая тяга к потомству</rjw_genes_hardwired_progenity.label>
+  <rjw_genes_hardwired_progenity.description>Носители этого гена должны продолжать род. Без детей они испытывают негативные эффекты, а при многочисленном потомстве их способности растут.</rjw_genes_hardwired_progenity.description>
+  <rjw_genes_basic_rut.label>течка</rjw_genes_basic_rut.label>
+  <rjw_genes_basic_rut.description>Носители этого гена могут впадать в течку, и тогда их сексуальная активность резко возрастает.</rjw_genes_basic_rut.description>
+  <rjw_genes_succubus_wings.label>крылья суккуба</rjw_genes_succubus_wings.label>
+  <rjw_genes_succubus_wings.description>У носителей этого гена вырастают крылья суккуба.</rjw_genes_succubus_wings.description>
+  <rjw_genes_succubus_tail.label>хвост суккуба</rjw_genes_succubus_tail.label>
+  <rjw_genes_succubus_tail.description>У носителей этого гена вырастает тонкий хвост с сердечком на конце, который служит ловкой пятой конечностью.</rjw_genes_succubus_tail.description>
+  <rjw_genes_unbreakable.label>несломимость</rjw_genes_unbreakable.label>
+  <rjw_genes_unbreakable.description>Носители этого гена не получают штрафов к настроению и отношениям из-за изнасилования, и их невозможно надолго сломить.</rjw_genes_unbreakable.description>
+  <rjw_genes_elasticity.label>эластичность</rjw_genes_elasticity.label>
+  <rjw_genes_elasticity.description>Носители этого гена не получают травм от растяжения при проникновении чего-то крупного или от большого объёма жидкости.</rjw_genes_elasticity.description>
+  <rjw_genes_genetic_disease_immunity.label>иммунитет к генетическим болезням</rjw_genes_genetic_disease_immunity.label>
+  <rjw_genes_genetic_disease_immunity.description>Носители этого гена невосприимчивы к генетическим ИППП и некоторым другим генам с негативными последствиями.</rjw_genes_genetic_disease_immunity.description>
+  <rjw_genes_disease_carrier.label>переносчик болезней</rjw_genes_disease_carrier.label>
+  <rjw_genes_disease_carrier.description>У носителей этого гена генетические ИППП протекают без симптомов, но они могут передавать их при половом акте.</rjw_genes_disease_carrier.description>
+  <rjw_genes_minor_vulnerability.label>лёгкая уязвимость</rjw_genes_minor_vulnerability.label>
+  <rjw_genes_minor_vulnerability.description>Носители этого гена немного более уязвимы и чуть чаще становятся целью изнасилования.</rjw_genes_minor_vulnerability.description>
+  <rjw_genes_major_vulnerability.label>сильная уязвимость</rjw_genes_major_vulnerability.label>
+  <rjw_genes_major_vulnerability.description>Носители этого гена более уязвимы и чаще становятся целью изнасилования.</rjw_genes_major_vulnerability.description>
+  <rjw_genes_infectious_blocked_masturbation.label>заразный запрет мастурбации</rjw_genes_infectious_blocked_masturbation.label>
+  <rjw_genes_infectious_blocked_masturbation.description>Носители этого гена не могут мастурбировать: им нужен партнёр или приспособления.</rjw_genes_infectious_blocked_masturbation.description>
+  <rjw_genes_infectious_low_fertility.label>заразная низкая фертильность</rjw_genes_infectious_low_fertility.label>
+  <rjw_genes_infectious_low_fertility.description>У носителей этой генетической болезни снижена фертильность.</rjw_genes_infectious_low_fertility.description>
+  <rjw_genes_infectious_increased_sex_need.label>заразная повышенная потребность в сексе</rjw_genes_infectious_increased_sex_need.label>
+  <rjw_genes_infectious_increased_sex_need.description>Носители этой генетической болезни нуждаются в сексе чаще.</rjw_genes_infectious_increased_sex_need.description>
+  <rjw_genes_infectious_major_increased_sex_need.label>заразная сильно повышенная потребность в сексе</rjw_genes_infectious_major_increased_sex_need.label>
+  <rjw_genes_infectious_major_increased_sex_need.description>Носители этой генетической болезни нуждаются в сексе намного чаще.</rjw_genes_infectious_major_increased_sex_need.description>
+  <rjw_genes_infectious_hypersexuality.label>заразная гиперсексуальность</rjw_genes_infectious_hypersexuality.label>
+  <rjw_genes_infectious_hypersexuality.description>Носители этой генетической болезни гиперсексуальны и могут передать этот ген при половом акте.</rjw_genes_infectious_hypersexuality.description>
+  <rjw_genes_infectious_bisexuality.label>заразная бисексуальность</rjw_genes_infectious_bisexuality.label>
+  <rjw_genes_infectious_bisexuality.description>Носители этой генетической болезни бисексуальны и могут передать этот ген при половом акте.</rjw_genes_infectious_bisexuality.description>
+  <rjw_genes_infectious_homosexuality.label>заразная гомосексуальность</rjw_genes_infectious_homosexuality.label>
+  <rjw_genes_infectious_homosexuality.description>Носители этой генетической болезни гомосексуальны и могут передать этот ген при половом акте.</rjw_genes_infectious_homosexuality.description>
+  <rjw_genes_fluctual_sexual_needs.label>скачки сексуальной потребности</rjw_genes_fluctual_sexual_needs.label>
+  <rjw_genes_fluctual_sexual_needs.description>Носители этой генетической болезни могут внезапно захотеть секса и получают немного сил, чтобы быстро найти разрядку.</rjw_genes_fluctual_sexual_needs.description>
+  <rjw_genes_size_blinded.label>ослеплённость размером</rjw_genes_size_blinded.label>
+  <rjw_genes_size_blinded.description>Носители этой генетической болезни испытывают намного более сильное влечение к обладателям огромных членов.</rjw_genes_size_blinded.description>
+  <rjw_genes_stretcher.label>генетический растягиватель</rjw_genes_stretcher.label>
+  <rjw_genes_stretcher.description>Носители этого гена могут изменить гены своих партнёров так, что те начнут предпочитать большие члены.</rjw_genes_stretcher.description>
+  <rjw_genes_infectious_rut.label>Течка</rjw_genes_infectious_rut.label>
+  <rjw_genes_infectious_rut.description>Носители этого гена могут впадать в течку, и тогда их сексуальная активность резко возрастает.</rjw_genes_infectious_rut.description>
+  <rjw_genes_extra_penis.label>дополнительный пенис</rjw_genes_extra_penis.label>
+  <rjw_genes_extra_penis.description>У мужчин с этим геном вырастает дополнительный пенис.</rjw_genes_extra_penis.description>
+  <rjw_genes_no_penis.label>без пениса</rjw_genes_no_penis.label>
+  <rjw_genes_no_penis.description>У мужчин с этим геном нет пениса.</rjw_genes_no_penis.description>
+  <rjw_genes_extra_vagina.label>дополнительная вагина</rjw_genes_extra_vagina.label>
+  <rjw_genes_extra_vagina.description>У женщин с этим геном вырастает дополнительная вагина.</rjw_genes_extra_vagina.description>
+  <rjw_genes_no_vagina.label>без вагины</rjw_genes_no_vagina.label>
+  <rjw_genes_no_vagina.description>У женщин с этим геном нет вагины.</rjw_genes_no_vagina.description>
+  <rjw_genes_extra_breasts.label>дополнительная грудь</rjw_genes_extra_breasts.label>
+  <rjw_genes_extra_breasts.description>У женщин с этим геном вырастает ещё одна пара грудей.</rjw_genes_extra_breasts.description>
+  <rjw_genes_no_breasts.label>без груди</rjw_genes_no_breasts.label>
+  <rjw_genes_no_breasts.description>У женщин с этим геном нет груди, только соски.</rjw_genes_no_breasts.description>
+  <rjw_genes_extra_anus.label>дополнительный анус</rjw_genes_extra_anus.label>
+  <rjw_genes_extra_anus.description>У носителей этого гена есть дополнительный анус.</rjw_genes_extra_anus.description>
+  <rjw_genes_no_anus.label>без ануса</rjw_genes_no_anus.label>
+  <rjw_genes_no_anus.description>У носителей этого гена нет ануса.</rjw_genes_no_anus.description>
+  <rjw_genes_futa.label>футанари</rjw_genes_futa.label>
+  <rjw_genes_futa.description>У мужчин с этим геном вырастают ещё и женские гениталии, а у женщин — мужские.</rjw_genes_futa.description>
+  <rjw_genes_femboy.label>фембой</rjw_genes_femboy.label>
+  <rjw_genes_femboy.description>Мужчины с этим геном считаются женщинами, несмотря на пенис</rjw_genes_femboy.description>
+  <rjw_genes_featureless_chest.label>гладкий торс</rjw_genes_featureless_chest.label>
+  <rjw_genes_featureless_chest.description>У носителей этого гена нет ни груди, ни сосков.</rjw_genes_featureless_chest.description>
+  <rjw_genes_udder.label>вымя</rjw_genes_udder.label>
+  <rjw_genes_udder.description>У носителей этого гена есть и вымя, и грудь.</rjw_genes_udder.description>
+  <rjw_genes_no_fluid.label>без выделений</rjw_genes_no_fluid.label>
+  <rjw_genes_no_fluid.description>У носителей этого гена не вырабатываются половые жидкости.</rjw_genes_no_fluid.description>
+  <rjw_genes_much_fluid.label>много выделений</rjw_genes_much_fluid.label>
+  <rjw_genes_much_fluid.description>У носителей этого гена вырабатывается много половых жидкостей.</rjw_genes_much_fluid.description>
+  <rjw_genes_very_much_fluid.label>очень много выделений</rjw_genes_very_much_fluid.label>
+  <rjw_genes_very_much_fluid.description>У носителей этого гена вырабатывается чрезмерно много половых жидкостей.</rjw_genes_very_much_fluid.description>
+  <rjw_genes_fluid_insect_spunk.label>сперма насекомых</rjw_genes_fluid_insect_spunk.label>
+  <rjw_genes_fluid_insect_spunk.description>У носителей этого гена вместо обычной спермы вырабатывается сперма насекомых.</rjw_genes_fluid_insect_spunk.description>
+  <rjw_genes_fluid_cum_breasts.label>сперма из груди</rjw_genes_fluid_cum_breasts.label>
+  <rjw_genes_fluid_cum_breasts.description>Грудь носителей этого гена даёт сперму вместо молока.</rjw_genes_fluid_cum_breasts.description>
+  <rjw_genes_fluid_milk_penis.label>молоко из пениса</rjw_genes_fluid_milk_penis.label>
+  <rjw_genes_fluid_milk_penis.description>Пенис носителей этого гена даёт молоко вместо спермы.</rjw_genes_fluid_milk_penis.description>
+  <rjw_genes_generous_donor.label>щедрый донор</rjw_genes_generous_donor.label>
+  <rjw_genes_generous_donor.description>Носители этого гена, отдавая жидкости во время секса, не становятся от этого голоднее.</rjw_genes_generous_donor.description>
+  <rjw_genes_big_male_genitalia.label>большие мужские гениталии</rjw_genes_big_male_genitalia.label>
+  <rjw_genes_big_male_genitalia.description>У носителей этого гена пенис крупнее. (Размер меняется в 20-й день рождения)</rjw_genes_big_male_genitalia.description>
+  <rjw_genes_small_male_genitalia.label>маленькие мужские гениталии</rjw_genes_small_male_genitalia.label>
+  <rjw_genes_small_male_genitalia.description>У носителей этого гена пенис меньше. (Размер меняется в 20-й день рождения)</rjw_genes_small_male_genitalia.description>
+  <rjw_genes_loose_female_genitalia.label>просторные женские гениталии</rjw_genes_loose_female_genitalia.label>
+  <rjw_genes_loose_female_genitalia.description>У носителей этого гена просторная вагина. (Размер меняется в 20-й день рождения)</rjw_genes_loose_female_genitalia.description>
+  <rjw_genes_tight_female_genitalia.label>тугие женские гениталии</rjw_genes_tight_female_genitalia.label>
+  <rjw_genes_tight_female_genitalia.description>У носителей этого гена тугая вагина. (Размер меняется в 20-й день рождения)</rjw_genes_tight_female_genitalia.description>
+  <rjw_genes_big_breasts.label>большая грудь</rjw_genes_big_breasts.label>
+  <rjw_genes_big_breasts.description>У носителей этого гена грудь больше. (Размер меняется в 20-й день рождения)</rjw_genes_big_breasts.description>
+  <rjw_genes_small_breasts.label>маленькая грудь</rjw_genes_small_breasts.label>
+  <rjw_genes_small_breasts.description>У носителей этого гена грудь меньше. (Размер меняется в 20-й день рождения)</rjw_genes_small_breasts.description>
+  <rjw_genes_loose_anus.label>просторный анус</rjw_genes_loose_anus.label>
+  <rjw_genes_loose_anus.description>У носителей этого гена просторный анус. (Размер меняется в 20-й день рождения)</rjw_genes_loose_anus.description>
+  <rjw_genes_tight_anus.label>тугой анус</rjw_genes_tight_anus.label>
+  <rjw_genes_tight_anus.description>У носителей этого гена тугой анус. (Размер меняется в 20-й день рождения)</rjw_genes_tight_anus.description>
+  <rjw_genes_evergrowth.label>вечный рост</rjw_genes_evergrowth.label>
+  <rjw_genes_evergrowth.description>Одна из генных модификаций, о которых в сияющих мирах жалеют чаще всего: (основные) гениталии растут без остановки. Это влияет на размер и количество жидкостей. Чрезмерный рост может сказаться и на психике! (Размер меняется в 20-й день рождения)</rjw_genes_evergrowth.description>
+  <rjw_genes_equine_genitalia.label>лошадиные гениталии</rjw_genes_equine_genitalia.label>
+  <rjw_genes_equine_genitalia.description>У носителей этого гена лошадиные гениталии.</rjw_genes_equine_genitalia.description>
+  <rjw_genes_human_genitalia.label>человеческие гениталии</rjw_genes_human_genitalia.label>
+  <rjw_genes_human_genitalia.description>У носителей этого гена человеческие гениталии.</rjw_genes_human_genitalia.description>
+  <rjw_genes_canine_genitalia.label>собачьи гениталии</rjw_genes_canine_genitalia.label>
+  <rjw_genes_canine_genitalia.description>У носителей этого гена собачьи гениталии.</rjw_genes_canine_genitalia.description>
+  <rjw_genes_feline_genitalia.label>кошачьи гениталии</rjw_genes_feline_genitalia.label>
+  <rjw_genes_feline_genitalia.description>У носителей этого гена кошачьи гениталии.</rjw_genes_feline_genitalia.description>
+  <rjw_genes_demonic_genitalia.label>демонические гениталии</rjw_genes_demonic_genitalia.label>
+  <rjw_genes_demonic_genitalia.description>У носителей этого гена демонические гениталии.</rjw_genes_demonic_genitalia.description>
+  <rjw_genes_dragon_genitalia.label>драконьи гениталии</rjw_genes_dragon_genitalia.label>
+  <rjw_genes_dragon_genitalia.description>У носителей этого гена драконьи гениталии.</rjw_genes_dragon_genitalia.description>
+  <rjw_genes_slime_genitalia.label>слизневые гениталии</rjw_genes_slime_genitalia.label>
+  <rjw_genes_slime_genitalia.description>У носителей этого гена слизневые гениталии.</rjw_genes_slime_genitalia.description>
+  <rjw_genes_demonicT_genitalia.label>демонические щупальцевые гениталии</rjw_genes_demonicT_genitalia.label>
+  <rjw_genes_demonicT_genitalia.description>У носителей этого гена демонические щупальцевые гениталии.</rjw_genes_demonicT_genitalia.description>
+  <rjw_genes_crocodilian_genitalia.label>крокодильи гениталии</rjw_genes_crocodilian_genitalia.label>
+  <rjw_genes_crocodilian_genitalia.description>У носителей этого гена крокодильи гениталии.</rjw_genes_crocodilian_genitalia.description>
+  <rjw_genes_racoon_genitalia.label>енотовые гениталии</rjw_genes_racoon_genitalia.label>
+  <rjw_genes_racoon_genitalia.description>У носителей этого гена енотовые гениталии.</rjw_genes_racoon_genitalia.description>
+  <rjw_genes_reptilian_genitalia.label>рептильи гениталии</rjw_genes_reptilian_genitalia.label>
+  <rjw_genes_reptilian_genitalia.description>У носителей этого гена рептильи гениталии.</rjw_genes_reptilian_genitalia.description>
+  <rjw_genes_Needle_genitalia.label>узкие гениталии</rjw_genes_Needle_genitalia.label>
+  <rjw_genes_Needle_genitalia.description>У носителей этого гена очень тонкие гениталии.</rjw_genes_Needle_genitalia.description>
+  <rjw_genes_ovipositor_genitalia.label>насекомые гениталии</rjw_genes_ovipositor_genitalia.label>
+  <rjw_genes_ovipositor_genitalia.description>У носителей этого гена есть яйцеклады, как у насекомых.</rjw_genes_ovipositor_genitalia.description>
+  <rjw_genes_rodent_genitalia.label>грызуньи гениталии</rjw_genes_rodent_genitalia.label>
+  <rjw_genes_rodent_genitalia.description>У носителей этого гена грызуньи гениталии.</rjw_genes_rodent_genitalia.description>
+  <rjw_genes_cloacal_genitalia.label>клоакальные гениталии</rjw_genes_cloacal_genitalia.label>
+  <rjw_genes_cloacal_genitalia.description>У носителей этого гена клоакальные гениталии.</rjw_genes_cloacal_genitalia.description>
+  <rjw_genes_lifeforce.label>фертилин</rjw_genes_lifeforce.label>
+  <rjw_genes_lifeforce.description>Носители этого гена обладают запасом биологической силы, который питает вещество под названием фертилин. Его можно получать и тратить разными способами, часть из которых открывают другие гены.\n\nНосители теряют 5 единиц фертилина в день из-за биологической энтропии.\n\nГен неактивен, пока носитель не способен заниматься сексом.</rjw_genes_lifeforce.description>
+  <rjw_genes_lifeforce.resourceLabel>фертилин</rjw_genes_lifeforce.resourceLabel>
+  <rjw_genes_lifeforce.resourceDescription>Запас биологической силы, который можно получать и тратить разными способами.\n\nФертилин пополняют, поглощая сперму: обычно при оральном сексе или из запасов спермы.\n\nЕсли фертилин иссякнет, {PAWN_nameDef} будет очень страдать и может попытаться добыть его силой.</rjw_genes_lifeforce.resourceDescription>
+  <rjw_genes_lifeforce.customEffectDescriptions.0>Даёт запас фертилина.</rjw_genes_lifeforce.customEffectDescriptions.0>
+  <rjw_genes_lifeforce.symbolPack.prefixSymbols.0.symbol>ферт</rjw_genes_lifeforce.symbolPack.prefixSymbols.0.symbol>
+  <rjw_genes_lifeforce_drain.label>утечка фертилина</rjw_genes_lifeforce_drain.label>
+  <rjw_genes_lifeforce_drain.labelShortAdj>истощающий</rjw_genes_lifeforce_drain.labelShortAdj>
+  <rjw_genes_lifeforce_drain.description>Носители ежедневно теряют дополнительные 7.5 единиц фертилина из-за биологической энтропии.</rjw_genes_lifeforce_drain.description>
+  <rjw_genes_lifeforce_drain.resourceLabel>фертилин</rjw_genes_lifeforce_drain.resourceLabel>
+  <rjw_genes_pussyhealing.label>целебная вагина</rjw_genes_pussyhealing.label>
+  <rjw_genes_pussyhealing.labelShortAdj>целебный</rjw_genes_pussyhealing.labelShortAdj>
+  <rjw_genes_pussyhealing.description>Носители этого гена могут лечить чужие раны вагинальным сексом.</rjw_genes_pussyhealing.description>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.0.symbol>жизнь</rjw_genes_pussyhealing.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.1.symbol>вагин</rjw_genes_pussyhealing.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_pussyhealing.symbolPack.suffixSymbols.2.symbol>цел</rjw_genes_pussyhealing.symbolPack.suffixSymbols.2.symbol>
+  <rjw_genes_cockeater.label>пожиратель членов</rjw_genes_cockeater.label>
+  <rjw_genes_cockeater.labelShortAdj>пожиратель членов</rjw_genes_cockeater.labelShortAdj>
+  <rjw_genes_cockeater.description>Носители этого гена могут поедать члены, чтобы восполнить фертилин. Съеденный член утрачен навсегда.</rjw_genes_cockeater.description>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.0.symbol>жизнь</rjw_genes_cockeater.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.1.symbol>член</rjw_genes_cockeater.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_cockeater.symbolPack.suffixSymbols.2.symbol>жор</rjw_genes_cockeater.symbolPack.suffixSymbols.2.symbol>
+  <rjw_genes_paralysingkiss.label>парализующий поцелуй</rjw_genes_paralysingkiss.label>
+  <rjw_genes_paralysingkiss.labelShortAdj>парализующий поцелуй</rjw_genes_paralysingkiss.labelShortAdj>
+  <rjw_genes_paralysingkiss.description>Носители этого гена могут ненадолго оглушить врага поцелуем.</rjw_genes_paralysingkiss.description>
+  <rjw_genes_paralysingkiss.symbolPack.suffixSymbols.0.symbol>стан</rjw_genes_paralysingkiss.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_paralysingkiss.symbolPack.suffixSymbols.1.symbol>лобзай</rjw_genes_paralysingkiss.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_seduce.label>соблазнение</rjw_genes_seduce.label>
+  <rjw_genes_seduce.labelShortAdj>соблазнение</rjw_genes_seduce.labelShortAdj>
+  <rjw_genes_seduce.description>Носители этого гена могут соблазнить персонажа и склонить его к сексу с собой.</rjw_genes_seduce.description>
+  <rjw_genes_seduce.symbolPack.suffixSymbols.0.symbol>стан</rjw_genes_seduce.symbolPack.suffixSymbols.0.symbol>
+  <rjw_genes_seduce.symbolPack.suffixSymbols.1.symbol>лобзай</rjw_genes_seduce.symbolPack.suffixSymbols.1.symbol>
+  <rjw_genes_naked_prowess.label>нагая мощь</rjw_genes_naked_prowess.label>
+  <rjw_genes_naked_prowess.description>Носители этого гена могут на время повысить свою силу и выносливость, пока они обнажены.</rjw_genes_naked_prowess.description>
+  <rjw_genes_cum_eater.label>поедатель спермы</rjw_genes_cum_eater.label>
+  <rjw_genes_cum_eater.description>Носители этого гена могут поглощать фертилин, поедая сперму: при оральном сексе, употребляя сперму в пищу или высасывая её из наполненных персонажей.</rjw_genes_cum_eater.description>
+  <rjw_genes_fertilin_absorber.label>поглотитель фертилина</rjw_genes_fertilin_absorber.label>
+  <rjw_genes_fertilin_absorber.description>Носители этого гена могут поглощать фертилин из спермы вагиной и анусом.</rjw_genes_fertilin_absorber.description>
+  <rjw_genes_lifeforce_empath.label>эмпатический фертилин</rjw_genes_lifeforce_empath.label>
+  <rjw_genes_lifeforce_empath.description>Носители этого гена вырабатывают фертилин, если персонажи поблизости сексуально удовлетворены. Осторожно: из-за неудовлетворённых эмпат будет терять фертилин!</rjw_genes_lifeforce_empath.description>
+  <rjw_genes_drainer.label>похититель жизненных сил</rjw_genes_drainer.label>
+  <rjw_genes_drainer.description>Носители этого гена поглощают много фертилина, вытягивая из партнёра жизненные силы. Это происходит само собой при сексе с неистощённым персонажем, у которого нет этого гена.</rjw_genes_drainer.description>
+  <rjw_genes_hypersexual.label>гиперсексуальность</rjw_genes_hypersexual.label>
+  <rjw_genes_hypersexual.description>Носители этого гена гиперсексуальны (нимфоманы).</rjw_genes_hypersexual.description>
+  <rjw_genes_rapist.label>насильник</rjw_genes_rapist.label>
+  <rjw_genes_rapist.description>Носители этого гена более склонны к сексуальному насилию над другими.</rjw_genes_rapist.description>
+  <rjw_genes_masochist.label>мазохист</rjw_genes_masochist.label>
+  <rjw_genes_masochist.description>Носители этого гена получают удовольствие, когда им причиняют боль.</rjw_genes_masochist.description>
+  <rjw_genes_homosexual.label>гомосексуальность</rjw_genes_homosexual.label>
+  <rjw_genes_homosexual.description>Носители этого гена гомосексуальны.</rjw_genes_homosexual.description>
+  <rjw_genes_bisexual.label>бисексуальность</rjw_genes_bisexual.label>
+  <rjw_genes_bisexual.description>Носители этого гена бисексуальны.</rjw_genes_bisexual.description>
+  <rjw_genes_no_sex_need.label>асексуальность</rjw_genes_no_sex_need.label>
+  <rjw_genes_no_sex_need.description>Носители этого гена не испытывают сексуального интереса к другим. Они могут заниматься сексом, но их потребность в нём со временем не растёт.</rjw_genes_no_sex_need.description>
+  <rjw_genes_littered_births.label>многоплодные роды</rjw_genes_littered_births.label>
+  <rjw_genes_littered_births.description>Женщины с этим геном рожают не одного ребёнка, а сразу нескольких: от двух до четырёх за беременность.</rjw_genes_littered_births.description>
+  <rjw_genes_pregnancy_overwrite.label>вытеснение спермы</rjw_genes_pregnancy_overwrite.label>
+  <rjw_genes_pregnancy_overwrite.description>Носители этого гена могут «переписать» уже идущую беременность: её срок сохраняется, но отец меняется.</rjw_genes_pregnancy_overwrite.description>
+  <rjw_genes_blocked_masturbation.label>без мастурбации</rjw_genes_blocked_masturbation.label>
+  <rjw_genes_blocked_masturbation.description>Носители этого гена не могут мастурбировать: им нужен партнёр или приспособления.</rjw_genes_blocked_masturbation.description>
+  <rjw_genes_orgasm_rush.label>прилив от оргазма</rjw_genes_orgasm_rush.label>
+  <rjw_genes_orgasm_rush.description>При оргазме носители этого гена получают прилив энергии (потребность во сне частично восполняется).</rjw_genes_orgasm_rush.description>
+  <rjw_genes_youth_fountain.label>источник молодости</rjw_genes_youth_fountain.label>
+  <rjw_genes_youth_fountain.description>Носители этого гена омолаживают своих сексуальных партнёров. (Партнёр остаётся взрослым)</rjw_genes_youth_fountain.description>
+  <rjw_genes_sex_age_drain.label>сексуальное похищение возраста</rjw_genes_sex_age_drain.label>
+  <rjw_genes_sex_age_drain.description>Носители этого гена вытягивают годы из своих сексуальных партнёров. (Персонаж остаётся взрослым)</rjw_genes_sex_age_drain.description>
+  <rjw_genes_aphrodisiac_pheromones.label>феромоны-афродизиаки</rjw_genes_aphrodisiac_pheromones.label>
+  <rjw_genes_aphrodisiac_pheromones.description>Носители этого гена выделяют феромон-афродизиак, который усиливает потребность в сексе у окружающих.</rjw_genes_aphrodisiac_pheromones.description>
+  <rjw_genes_sexual_mytosis.label>оргазмический митоз</rjw_genes_sexual_mytosis.label>
+  <rjw_genes_sexual_mytosis.description>У носителей этого гена неисправные регенеративные архиты, которые с каждым новым оргазмом становятся всё нестабильнее, пока дело не доходит до митоза. В итоге появляется (биологически) идентичный персонаж, и оба близнеца восстанавливаются. Кроме того, возможны множественные оргазмы: чем выше нестабильность, тем быстрее они наступают.</rjw_genes_sexual_mytosis.description>
+  <rjw_genes_hormonal_saliva.label>гормональная слюна</rjw_genes_hormonal_saliva.label>
+  <rjw_genes_hormonal_saliva.description>Слюна носителей этого гена стимулирует рост пениса. При регулярном контакте рост становится заметным.</rjw_genes_hormonal_saliva.description>
+  <rjw_genes_cocoonweaver.label>ткач коконов</rjw_genes_cocoonweaver.label>
+  <rjw_genes_cocoonweaver.labelShortAdj>коконный</rjw_genes_cocoonweaver.labelShortAdj>
+  <rjw_genes_cocoonweaver.description>Носители этого гена могут сплести кокон, чтобы подготовить беспомощную (или согласную) жертву к оплодотворению.</rjw_genes_cocoonweaver.description>
+  <rjw_genes_sex_tamer.label>сексуальный укротитель</rjw_genes_sex_tamer.label>
+  <rjw_genes_sex_tamer.labelShortAdj>укрощающий</rjw_genes_sex_tamer.labelShortAdj>
+  <rjw_genes_sex_tamer.description>Носители этого гена во время секса с животными делают их умнее и послушнее, тем самым повышая их дрессировку.</rjw_genes_sex_tamer.description>
+  <rjw_genes_sexual_genetic_swap.label>сексуальный обмен генами</rjw_genes_sexual_genetic_swap.label>
+  <rjw_genes_sexual_genetic_swap.description>Носители этого гена могут обменяться геном с партнёром по сексу. Обменянные гены всегда наследуемые.</rjw_genes_sexual_genetic_swap.description>
+  <rjw_genes_sexual_genetic_thief.label>сексуальный похититель генов</rjw_genes_sexual_genetic_thief.label>
+  <rjw_genes_sexual_genetic_thief.description>Носители этого гена могут украсть ген у партнёра по сексу. Украденные гены всегда ксеногены.</rjw_genes_sexual_genetic_thief.description>
+  <rjw_genes_feminizer.label>феминизатор</rjw_genes_feminizer.label>
+  <rjw_genes_feminizer.description>Носители этого гена постепенно превращают своих партнёров-мужчин в женщин.</rjw_genes_feminizer.description>
+  <rjw_genes_twinkifier.label>твинкификатор</rjw_genes_twinkifier.label>
+  <rjw_genes_twinkifier.description>Носители этого гена постепенно превращают своих партнёров-мужчин в милых твинков, пригодных к оплодотворению.</rjw_genes_twinkifier.description>
+  <rjw_genes_electric_satisfaction.label>электрическое удовлетворение</rjw_genes_electric_satisfaction.label>
+  <rjw_genes_electric_satisfaction.description>Носители этого гена при оргазме создают электрический заряд в ближайших приборах. Его хватает, чтобы заряжать аккумуляторы.</rjw_genes_electric_satisfaction.description>
+  <rjw_genes_female_only.label>женский пол</rjw_genes_female_only.label>
+  <rjw_genes_female_only.description>Носители этого гена бывают только женщинами.</rjw_genes_female_only.description>
+  <rjw_genes_male_only.label>мужской пол</rjw_genes_male_only.label>
+  <rjw_genes_male_only.description>Носители этого гена бывают только мужчинами.</rjw_genes_male_only.description>
+  <rjw_genes_gender_fluid.label>изменчивый пол</rjw_genes_gender_fluid.label>
+  <rjw_genes_gender_fluid.description>У носителей этого гена биологический пол может меняться каждый день.</rjw_genes_gender_fluid.description>
+</LanguageData>

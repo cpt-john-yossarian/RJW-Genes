@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_flirt.label>추파</rjw_genes_flirt.label>
+  <rjw_genes_flirt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef](와)과 [RECIPIENT_nameDef](이)가 [TalkTopicLight][talkedabout].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef](와)과 [TalkTopicLight][talkedabout].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef](이)가 [RECIPIENT_nameDef]에게 [TalkTopicLight][commentedabout].</li>
+    <li>talkedabout(p=4)-&gt;에 대한 잡담을 함</li>
+    <li>talkedabout-&gt;에 대해 한마디씩 함</li>
+    <li>talkedabout-&gt;에 대한 이야기를 함</li>
+    <li>talkedabout-&gt;에 대한 대화를 함</li>
+    <li>talkedabout-&gt;에 대한 농담을 함</li>
+    <li>commentedabout-&gt;에 대해 말함</li>
+    <li>commentedabout-&gt;에 대해 한마디 함</li>
+    <li>commentedabout-&gt;에 대한 자신의 의견을 냄</li>
+    <li>commentedabout-&gt;에 대한 농담을 함</li>
+  </rjw_genes_flirt.logRulesInitiator.rulesStrings>
+</LanguageData>

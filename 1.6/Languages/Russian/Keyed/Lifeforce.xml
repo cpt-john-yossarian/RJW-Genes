@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <AbilityDisabledNoFertilinGene>Нет нужного гена фертилина.</AbilityDisabledNoFertilinGene>
+  <AbilityDisabledNoFertilin>Не хватает фертилина для применения.</AbilityDisabledNoFertilin>
+  <NeverSeekFertilin>Никогда не искать фертилин.</NeverSeekFertilin>
+  <SeekFertilinBelow>Искать фертилин, если уровень ниже</SeekFertilinBelow>
+  <MentalBreakNoFertilin>Причина: низкий уровень фертилина.</MentalBreakNoFertilin>
+  <AlertLowFertilin>Низкий уровень фертилина</AlertLowFertilin>
+  <AlertLowFertilinDesc>У колониста низкий уровень фертилина. Отчаяние уже так велико, что ради фертилина он может пойти на изнасилование или скотоложство (если ещё не пошёл). Когда фертилин иссякнет, он потеряет рассудок и начнёт насиловать всех подряд</AlertLowFertilinDesc>
+  <SuccubusLeaving>{0} насыщается вашими колонистами и теперь уходит.</SuccubusLeaving>
+  <rjw_genes_sexdemon_visit_incident_label>Грязные сны</rjw_genes_sexdemon_visit_incident_label>
+  <rjw_genes_sexdemon_visit_incident_description>Грязные сны ваших колонистов привлекли суккубов.\n\nОни пробудут здесь пару дней и будут пытаться соблазнить ваших колонистов. Если их впечатлят постельные таланты колонистов, они могут присоединиться к поселению.</rjw_genes_sexdemon_visit_incident_description>
+  <rjw_genes_succubus_joins_letter_label>Гость присоединяется</rjw_genes_succubus_joins_letter_label>
+  <rjw_genes_succubus_joins_letter_description>{0} чувствует себя здесь как дома и решает остаться.</rjw_genes_succubus_joins_letter_description>
+  <KR_Reason_organ_harvest_rjw_genes_cock_eaten>Откушен и съеден член</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+</LanguageData>

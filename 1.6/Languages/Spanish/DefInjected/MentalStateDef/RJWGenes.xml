@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_lifeforce_randomrape.label>violación al azar</rjw_genes_lifeforce_randomrape.label>
+  <rjw_genes_lifeforce_randomrape.beginLetterLabel>violación al azar</rjw_genes_lifeforce_randomrape.beginLetterLabel>
+  <rjw_genes_lifeforce_randomrape.beginLetter>{0} se ha quedado sin fuerza vital y busca conseguir más.</rjw_genes_lifeforce_randomrape.beginLetter>
+  <rjw_genes_lifeforce_randomrape.recoveryMessage>{0} ya no viola al azar.</rjw_genes_lifeforce_randomrape.recoveryMessage>
+  <rjw_genes_lifeforce_randomrape.baseInspectLine>Estado mental: violación al azar</rjw_genes_lifeforce_randomrape.baseInspectLine>
+</LanguageData>

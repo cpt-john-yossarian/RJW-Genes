@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_inflatable.label>팽창 가능</rjw_genes_inflatable.label>
+  <rjw_genes_inflatable.description>이 유전자의 보유자는 체액으로 채워지는 것을 아주 좋아하며, 부풀어도 몸에 지장이 없습니다.</rjw_genes_inflatable.description>
+  <rjw_genes_un_inflatable.label>팽창 저항</rjw_genes_un_inflatable.label>
+  <rjw_genes_un_inflatable.description>이 유전자의 보유자는 질, 입, 항문 어디로도 체액에 부풀지 않습니다.</rjw_genes_un_inflatable.description>
+  <rjw_genes_living_cumbucket.label>살아 있는 정액통</rjw_genes_living_cumbucket.label>
+  <rjw_genes_living_cumbucket.description>이 유전자의 보유자는 섹스를 할 때 정액을 저장했다가 아이템으로 만들어 냅니다.</rjw_genes_living_cumbucket.description>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <Bioscaffold.label>생체 지지체</Bioscaffold.label>
+  <Bioscaffold.description>나노봇이 만든 일회용 유기 그물 구조물로, 임신 전에 여성의 자궁에 설치합니다. 태아가 더 빨리 자라도록 풍부한 환경을 제공합니다.</Bioscaffold.description>
+  <LimbicStimulator.label>변연계 자극기</LimbicStimulator.label>
+  <LimbicStimulator.description>뇌의 보상 중추 깊숙이 심어 화학 자극을 끊임없이 천천히 방출하는 이식물로, 사랑을 나누려는 욕구를 크게 높입니다. 욕구가 너무 강해져서 평소라면 그러지 않을 사람도 남에게 억지로 관계를 강요하게 된다고 합니다. 사랑을 나눈 뒤에는 맑은 정신과 함께 더없는 행복을 느끼지만, 본래 그러지 않는 사람이라면 억지로 관계한 것을 후회하기도 합니다. 적어도 익숙해질 때까지는 그렇습니다.</LimbicStimulator.description>
+  <OvaryAgitator.label>난소 자극기</OvaryAgitator.label>
+  <OvaryAgitator.description>배란 때 나오는 난자 수를 늘려 한 번의 임신으로 여러 자녀를 가질 가능성을 높이는 조잡한 노예상용 이식물입니다. 문명화되고 통일된 세계 대부분이 이를 금지했기 때문에, 주로 복제 시설이 없는 변방계에서만 쓰입니다.\n\n처음에는 생식력을 높여 주지만, 몇 년에 걸쳐 피해자의 난소를 서서히 고갈시켜 결국 불임으로 만듭니다. 이식당한 피해자의 동맹이 분노할 것입니다.</OvaryAgitator.description>
+  <Scrambler.label>정신 교란기</Scrambler.label>
+  <Scrambler.description>정신 압박기와 비슷한 노예상용 이식물로, 복잡한 나노 전극망을 통해 혼란스러운 영상을 뇌의 시각 피질에 직접 주입합니다. 피해자는 자극을 줄이려고 사람들을 피하는 경향이 있습니다. 혼란 때문에 몸도 순순해져서 억지로 다루기 쉬워집니다. 이식당한 피해자의 동맹이 분노할 것입니다.</Scrambler.description>
+</LanguageData>

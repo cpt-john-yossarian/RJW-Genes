@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_GoodwillChangedReason_StoleGene.label>Украден ген</rjw_genes_GoodwillChangedReason_StoleGene.label>
+  <rjw_genes_GoodwillChangedReason_infected_with_disease.label>Персонаж заражён генетической болезнью</rjw_genes_GoodwillChangedReason_infected_with_disease.label>
+  <rjw_genes_GoodwillChangedReason_spread_genetic_disease.label>Распространена генетическая болезнь</rjw_genes_GoodwillChangedReason_spread_genetic_disease.label>
+  <rjw_genes_GoodwillChangedReason_aged_pawn_with_sex_gene.label>Персонаж состарен сексуальной передачей возраста</rjw_genes_GoodwillChangedReason_aged_pawn_with_sex_gene.label>
+  <rjw_genes_GoodwillChangedReason_youthed_pawn_with_sex_gene.label>Персонаж омоложен источником молодости</rjw_genes_GoodwillChangedReason_youthed_pawn_with_sex_gene.label>
+  <rjw_genes_GoodwillChangedReason_OverwritePregnancy.label>Подменена беременность</rjw_genes_GoodwillChangedReason_OverwritePregnancy.label>
+</LanguageData>

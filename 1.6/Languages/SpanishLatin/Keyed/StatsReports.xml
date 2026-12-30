@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <StatsReport_NoChildren>No tiene hijos.</StatsReport_NoChildren>
+  <StatsReport_ManyChildren>Tiene bastantes hijos.</StatsReport_ManyChildren>
+  <StatsReport_VeryManyChildren>Tiene muchísimos hijos.</StatsReport_VeryManyChildren>
+  <RJW_Genes_GenitalsNotAlterable>No se pueden adaptar ni alterar genéticamente los genitales de {PAWN_nameDef}.</RJW_Genes_GenitalsNotAlterable>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <RemoveBioscaffold.label>extraer bioandamio</RemoveBioscaffold.label>
+  <RemoveBioscaffold.description>Extrae el bioandamio.</RemoveBioscaffold.description>
+  <RemoveBioscaffold.jobString>Extrayendo bioandamio.</RemoveBioscaffold.jobString>
+  <RemoveLimbicStimulator.label>extraer estimulador límbico</RemoveLimbicStimulator.label>
+  <RemoveLimbicStimulator.description>Extrae el estimulador límbico.</RemoveLimbicStimulator.description>
+  <RemoveLimbicStimulator.jobString>Extrayendo estimulador límbico.</RemoveLimbicStimulator.jobString>
+  <RemoveOvaryAgitator.label>extraer agitador ovárico</RemoveOvaryAgitator.label>
+  <RemoveOvaryAgitator.description>Extrae el agitador ovárico.</RemoveOvaryAgitator.description>
+  <RemoveOvaryAgitator.jobString>Extrayendo agitador ovárico.</RemoveOvaryAgitator.jobString>
+  <InstallBioscaffold.label>instalar bioandamio</InstallBioscaffold.label>
+  <InstallBioscaffold.description>Instala un bioandamio.</InstallBioscaffold.description>
+  <InstallBioscaffold.jobString>Instalando bioandamio.</InstallBioscaffold.jobString>
+  <InstallLimbicStimulator.label>instalar estimulador límbico</InstallLimbicStimulator.label>
+  <InstallLimbicStimulator.description>Instala un estimulador límbico.</InstallLimbicStimulator.description>
+  <InstallLimbicStimulator.jobString>Instalando estimulador límbico.</InstallLimbicStimulator.jobString>
+  <InstallOvaryAgitator.label>instalar agitador ovárico</InstallOvaryAgitator.label>
+  <InstallOvaryAgitator.description>Instala un agitador ovárico.</InstallOvaryAgitator.description>
+  <InstallOvaryAgitator.jobString>Instalando agitador ovárico.</InstallOvaryAgitator.jobString>
+  <InstallScrambler.label>instalar aturdidor mental</InstallScrambler.label>
+  <InstallScrambler.description>Instala un aturdidor mental.</InstallScrambler.description>
+  <InstallScrambler.jobString>Instalando aturdidor mental.</InstallScrambler.jobString>
+</LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_flirt.label>coqueteo</rjw_genes_flirt.label>
+  <rjw_genes_flirt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [talkedabout] [TalkTopicLight] con [RECIPIENT_nameDef].</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] [commentedabout] [TalkTopicLight] a [RECIPIENT_nameDef].</li>
+    <li>talkedabout(p=4)-&gt;charló sobre</li>
+    <li>talkedabout-&gt;conversó sobre</li>
+    <li>talkedabout-&gt;habló sobre</li>
+    <li>talkedabout-&gt;bromeó sobre</li>
+    <li>commentedabout-&gt;dijo algo sobre</li>
+    <li>commentedabout-&gt;hizo un comentario sobre</li>
+    <li>commentedabout-&gt;comentó algo sobre</li>
+    <li>commentedabout-&gt;contó un chiste sobre</li>
+  </rjw_genes_flirt.logRulesInitiator.rulesStrings>
+</LanguageData>

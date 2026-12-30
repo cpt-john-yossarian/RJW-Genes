@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <AbilityDisabledNoFertilinGene>Il manque le gène de fertiline requis.</AbilityDisabledNoFertilinGene>
+  <AbilityDisabledNoFertilin>Pas assez de fertiline pour l'utiliser.</AbilityDisabledNoFertilin>
+  <NeverSeekFertilin>Ne jamais chercher de fertiline.</NeverSeekFertilin>
+  <SeekFertilinBelow>Chercher de la fertiline en dessous de</SeekFertilinBelow>
+  <MentalBreakNoFertilin>La cause est un manque de fertiline.</MentalBreakNoFertilin>
+  <AlertLowFertilin>Fertiline faible</AlertLowFertilin>
+  <AlertLowFertilinDesc>Un colon manque de fertiline. Son désespoir est tel qu'il peut en venir au viol ou à la zoophilie pour en obtenir (si ce n'est pas déjà le cas). À zéro, il perdra la raison et se mettra à violer au hasard</AlertLowFertilinDesc>
+  <SuccubusLeaving>{0} s'est assez nourri de vos colons et s'en va maintenant.</SuccubusLeaving>
+  <rjw_genes_sexdemon_visit_incident_label>Rêves cochons</rjw_genes_sexdemon_visit_incident_label>
+  <rjw_genes_sexdemon_visit_incident_description>Les rêves cochons de vos colons ont attiré des succubes.\n\nElles resteront quelques jours et tenteront de séduire vos colons. Elles pourraient rejoindre la colonie si les prouesses sexuelles de vos colons les impressionnent.</rjw_genes_sexdemon_visit_incident_description>
+  <rjw_genes_succubus_joins_letter_label>Un invité vous rejoint</rjw_genes_succubus_joins_letter_label>
+  <rjw_genes_succubus_joins_letter_description>{0} se plaît ici et a décidé de rester.</rjw_genes_succubus_joins_letter_description>
+  <KR_Reason_organ_harvest_rjw_genes_cock_eaten>A arraché un pénis avec les dents et l'a mangé</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+</LanguageData>

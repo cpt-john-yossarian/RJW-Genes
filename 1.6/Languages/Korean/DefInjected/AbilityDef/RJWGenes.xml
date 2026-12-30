@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_ability_cockeater.label>자지 먹기</rjw_genes_ability_cockeater.label>
+  <rjw_genes_ability_cockeater.description>다른 캐릭터의 자지를 먹고, 그 크기에 따라 정력정수를 회복합니다.</rjw_genes_ability_cockeater.description>
+  <rjw_genes_ability_cocoonweaver.label>고치</rjw_genes_ability_cocoonweaver.label>
+  <rjw_genes_ability_cocoonweaver.description>피해자를 (스스로 유지되는) 고치로 감쌉니다. 피해자는 움직일 수 없지만 교배할 수 있습니다.</rjw_genes_ability_cocoonweaver.description>
+  <rjw_genes_ability_flight.label>비행</rjw_genes_ability_flight.label>
+  <rjw_genes_ability_flight.description>날개로 가까운 곳까지 날아갑니다.</rjw_genes_ability_flight.description>
+  <rjw_genes_ability_flight.verbProperties.label>비행</rjw_genes_ability_flight.verbProperties.label>
+  <rjw_genes_ability_mating_call.label>짝짓기 부름</rjw_genes_ability_mating_call.label>
+  <rjw_genes_ability_mating_call.description>주변 동물을 불러 나와 교미하게 합니다.</rjw_genes_ability_mating_call.description>
+  <rjw_genes_ability_mating_call.confirmationDialogText>동물과의 교미는 쉬운 일이 아닙니다.\n정신이 무너지거나 성기가 찢어지거나 혼종을 임신할 수 있습니다.\n어쩌면 그것이 원하는 바일지도 모릅니다.\n캐릭터는 '복종'하며, 예를 들어 곤충이 고치로 감쌀 수도 있습니다.\n\n정말 계속할까요?</rjw_genes_ability_mating_call.confirmationDialogText>
+  <rjw_genes_ability_naked_prowess.label>알몸의 위력</rjw_genes_ability_naked_prowess.label>
+  <rjw_genes_ability_naked_prowess.description>정력정수로 알몸의 힘과 회복력을 강화합니다.</rjw_genes_ability_naked_prowess.description>
+  <rjw_genes_ability_paralysingkiss.label>마비의 입맞춤</rjw_genes_ability_paralysingkiss.label>
+  <rjw_genes_ability_paralysingkiss.description>입맞춤으로 상대를 잠시 마비시킵니다.</rjw_genes_ability_paralysingkiss.description>
+  <rjw_genes_ability_pheromone_spit.label>페로몬 뱉기</rjw_genes_ability_pheromone_spit.label>
+  <rjw_genes_ability_pheromone_spit.description>농축된 동물 페로몬 덩어리를 뱉어 대상을 표시합니다. 주변 동물이 대상과 교미하려 합니다. 적대적이든 우호적이든 야생이든 모든 동물이 해당됩니다.</rjw_genes_ability_pheromone_spit.description>
+  <rjw_genes_ability_pussyheal.label>섹스 치료</rjw_genes_ability_pussyheal.label>
+  <rjw_genes_ability_pussyheal.description>다른 캐릭터를 강간하여 보지의 특별한 치유력으로 치료합니다.</rjw_genes_ability_pussyheal.description>
+  <rjw_genes_ability_seduce.label>유혹하기</rjw_genes_ability_seduce.label>
+  <rjw_genes_ability_seduce.description>대상을 유혹하여 시전자에게 다가오게 합니다.</rjw_genes_ability_seduce.description>
+</LanguageData>

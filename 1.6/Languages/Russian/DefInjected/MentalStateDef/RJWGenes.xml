@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_lifeforce_randomrape.label>случайное изнасилование</rjw_genes_lifeforce_randomrape.label>
+  <rjw_genes_lifeforce_randomrape.beginLetterLabel>случайное изнасилование</rjw_genes_lifeforce_randomrape.beginLetterLabel>
+  <rjw_genes_lifeforce_randomrape.beginLetter>{0} больше не имеет жизненной силы и пытается её добыть.</rjw_genes_lifeforce_randomrape.beginLetter>
+  <rjw_genes_lifeforce_randomrape.recoveryMessage>{0} больше не насилует всех подряд.</rjw_genes_lifeforce_randomrape.recoveryMessage>
+  <rjw_genes_lifeforce_randomrape.baseInspectLine>Душевное состояние: случайное изнасилование</rjw_genes_lifeforce_randomrape.baseInspectLine>
+</LanguageData>

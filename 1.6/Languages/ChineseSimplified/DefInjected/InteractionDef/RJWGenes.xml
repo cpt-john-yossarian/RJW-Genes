@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Machine translation (Claude), not checked by a native speaker. -->
+<LanguageData>
+  <rjw_genes_flirt.label>调情</rjw_genes_flirt.label>
+  <rjw_genes_flirt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]和[RECIPIENT_nameDef][talkedabout][TalkTopicLight]。</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef]与[RECIPIENT_nameDef][talkedabout][TalkTopicLight]。</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef]向[RECIPIENT_nameDef][commentedabout][TalkTopicLight]。</li>
+    <li>talkedabout(p=4)-&gt;闲聊了</li>
+    <li>talkedabout-&gt;聊了几句</li>
+    <li>talkedabout-&gt;谈起了</li>
+    <li>talkedabout-&gt;谈论了</li>
+    <li>talkedabout-&gt;开玩笑地说起了</li>
+    <li>commentedabout-&gt;说起了</li>
+    <li>commentedabout-&gt;提了一句</li>
+    <li>commentedabout-&gt;评论了</li>
+    <li>commentedabout-&gt;讲了个笑话，关于</li>
+  </rjw_genes_flirt.logRulesInitiator.rulesStrings>
+</LanguageData>
