@@ -14,4 +14,18 @@
   <rjw_genes_succubus_joins_letter_label>客人加入</rjw_genes_succubus_joins_letter_label>
   <rjw_genes_succubus_joins_letter_description>{0}很喜欢这里，决定留下来。</rjw_genes_succubus_joins_letter_description>
   <KR_Reason_organ_harvest_rjw_genes_cock_eaten>咬断并吃掉了一根阴茎</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+  <RJW_Genes_SexTendedWounds>性爱治疗了伤口</RJW_Genes_SexTendedWounds>
+  <RJW_Genes_RapeDisabled>强奸已禁用</RJW_Genes_RapeDisabled>
+  <RJW_Genes_BestialityDisabled>兽交已禁用</RJW_Genes_BestialityDisabled>
+  <RJW_Genes_UnableToHaveSex>{PAWN_nameDef}无法进行性行为。</RJW_Genes_UnableToHaveSex>
+  <RJW_Genes_NoVagina>{PAWN_nameDef}没有可用的阴道。</RJW_Genes_NoVagina>
+  <RJW_Genes_NotNaked>{PAWN_nameDef}没有裸体。</RJW_Genes_NotNaked>
+  <RJW_Genes_HostileNotDowned>{PAWN_nameDef}怀有敌意，但尚未倒地。</RJW_Genes_HostileNotDowned>
+  <RJW_Genes_NotColonyOrHostile>{PAWN_nameDef}既不属于殖民地，也不是敌人。</RJW_Genes_NotColonyOrHostile>
+  <RJW_Genes_NoPenis>{PAWN_nameDef}没有阴茎。</RJW_Genes_NoPenis>
+  <RJW_Genes_HasSeduceToo>{PAWN_nameDef}也拥有引诱能力，无法被引诱。</RJW_Genes_HasSeduceToo>
+  <RJW_Genes_UnableToMove>{PAWN_nameDef}无法移动。</RJW_Genes_UnableToMove>
+  <RJW_Genes_AlreadyCocooned>{PAWN_nameDef}已经在茧中。</RJW_Genes_AlreadyCocooned>
+  <RJW_Genes_MytosisLetterLabel>高潮分裂</RJW_Genes_MytosisLetterLabel>
+  <RJW_Genes_MytosisLetterText>{PAWN_nameDef}在高潮时发生了分裂！本体和克隆体都进入了再生状态。</RJW_Genes_MytosisLetterText>
 </LanguageData>

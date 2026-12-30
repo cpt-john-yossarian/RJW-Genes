@@ -54,7 +54,7 @@ namespace RJW_Genes
                 if (cocoonTarget.health.hediffSet.hediffs.Any(t => t.def.defName == "RJW_Cocoon"))
                 {
                     if (throwMessages)
-                        Messages.Message(cocoonTarget.Name + " is already cocooned.", cocoonTarget, MessageTypeDefOf.RejectInput, false);
+                        Messages.Message("RJW_Genes_AlreadyCocooned".Translate(cocoonTarget.Named("PAWN")), cocoonTarget, MessageTypeDefOf.RejectInput, false);
                     return false;
                 }
 
@@ -64,11 +64,11 @@ namespace RJW_Genes
                     {
                         if (CocoonTargetIsHostile && !CocoonTargetIsDowned)
                         {
-                            Messages.Message(cocoonTarget.Name + " is hostile, but not downed.", cocoonTarget, MessageTypeDefOf.RejectInput, false);
+                            Messages.Message("RJW_Genes_HostileNotDowned".Translate(cocoonTarget.Named("PAWN")), cocoonTarget, MessageTypeDefOf.RejectInput, false);
                         }
                         else if (!CocoonTargetIsColonistOrPrisoner)
                         {
-                            Messages.Message(cocoonTarget.Name + " is not a part of the colony or hostile.", cocoonTarget, MessageTypeDefOf.RejectInput, false);
+                            Messages.Message("RJW_Genes_NotColonyOrHostile".Translate(cocoonTarget.Named("PAWN")), cocoonTarget, MessageTypeDefOf.RejectInput, false);
                         }
                     }
                     return false;

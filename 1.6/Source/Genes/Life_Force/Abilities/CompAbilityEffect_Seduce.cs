@@ -43,7 +43,7 @@ namespace RJW_Genes
 				{
 					if (throwMessages)
 					{
-						Messages.Message(pawn.Name + " is unable to have sex", pawn, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_UnableToHaveSex".Translate(pawn.Named("PAWN")), pawn, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				}
@@ -51,7 +51,7 @@ namespace RJW_Genes
 				{
 					if (throwMessages)
 					{
-						Messages.Message("bestiality is disabled", pawn, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_BestialityDisabled".Translate(), pawn, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				} 
@@ -59,7 +59,7 @@ namespace RJW_Genes
                 {
 					if (throwMessages)
 					{
-						Messages.Message(pawn.Name + " cannot be seduced, as they also have the Seduce-Ability", pawn, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_HasSeduceToo".Translate(pawn.Named("PAWN")), pawn, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				}
@@ -67,7 +67,7 @@ namespace RJW_Genes
                 {
 					if (throwMessages)
 					{
-						Messages.Message(pawn.Name + " is unable to move", pawn, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_UnableToMove".Translate(pawn.Named("PAWN")), pawn, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				}
@@ -81,7 +81,7 @@ namespace RJW_Genes
 			reason = null;
 			if (!RJWSettings.rape_enabled)
 			{
-				reason = "Rape is disabled";
+				reason = "RJW_Genes_RapeDisabled".Translate();
 				return true;
 			}
 			return false;

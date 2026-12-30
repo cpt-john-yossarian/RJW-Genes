@@ -14,4 +14,18 @@
   <rjw_genes_succubus_joins_letter_label>손님 합류</rjw_genes_succubus_joins_letter_label>
   <rjw_genes_succubus_joins_letter_description>{0}의 마음에 이곳이 쏙 들었습니다. 이제 여기에 머물기로 했습니다.</rjw_genes_succubus_joins_letter_description>
   <KR_Reason_organ_harvest_rjw_genes_cock_eaten>자지를 물어뜯어 먹음</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+  <RJW_Genes_SexTendedWounds>섹스로 상처를 치료함</RJW_Genes_SexTendedWounds>
+  <RJW_Genes_RapeDisabled>강간이 꺼져 있습니다</RJW_Genes_RapeDisabled>
+  <RJW_Genes_BestialityDisabled>수간이 꺼져 있습니다</RJW_Genes_BestialityDisabled>
+  <RJW_Genes_UnableToHaveSex>{PAWN_nameDef}(은)는 섹스를 할 수 없습니다.</RJW_Genes_UnableToHaveSex>
+  <RJW_Genes_NoVagina>{PAWN_nameDef}(은)는 보지가 없습니다.</RJW_Genes_NoVagina>
+  <RJW_Genes_NotNaked>{PAWN_nameDef}(은)는 알몸이 아닙니다.</RJW_Genes_NotNaked>
+  <RJW_Genes_HostileNotDowned>{PAWN_nameDef}(은)는 적대적이지만 쓰러지지 않았습니다.</RJW_Genes_HostileNotDowned>
+  <RJW_Genes_NotColonyOrHostile>{PAWN_nameDef}(은)는 정착지 소속도 아니고 적대적이지도 않습니다.</RJW_Genes_NotColonyOrHostile>
+  <RJW_Genes_NoPenis>{PAWN_nameDef}(은)는 자지가 없습니다.</RJW_Genes_NoPenis>
+  <RJW_Genes_HasSeduceToo>{PAWN_nameDef}(은)는 유혹하기 능력이 있어서 유혹할 수 없습니다.</RJW_Genes_HasSeduceToo>
+  <RJW_Genes_UnableToMove>{PAWN_nameDef}(은)는 움직일 수 없습니다.</RJW_Genes_UnableToMove>
+  <RJW_Genes_AlreadyCocooned>{PAWN_nameDef}(은)는 이미 고치에 싸여 있습니다.</RJW_Genes_AlreadyCocooned>
+  <RJW_Genes_MytosisLetterLabel>오르가즘 분열</RJW_Genes_MytosisLetterLabel>
+  <RJW_Genes_MytosisLetterText>{PAWN_nameDef}(이)가 오르가즘 중에 분열했습니다! 본체와 복제체 모두 재생 상태에 들어갔습니다.</RJW_Genes_MytosisLetterText>
 </LanguageData>

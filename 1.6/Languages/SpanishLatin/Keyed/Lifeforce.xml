@@ -14,4 +14,18 @@
   <rjw_genes_succubus_joins_letter_label>Un huésped se une</rjw_genes_succubus_joins_letter_label>
   <rjw_genes_succubus_joins_letter_description>A {0} le gusta estar aquí y ha decidido quedarse.</rjw_genes_succubus_joins_letter_description>
   <KR_Reason_organ_harvest_rjw_genes_cock_eaten>Arrancó un pene de un mordisco y se lo comió</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+  <RJW_Genes_SexTendedWounds>El sexo curó las heridas</RJW_Genes_SexTendedWounds>
+  <RJW_Genes_RapeDisabled>La violación está desactivada</RJW_Genes_RapeDisabled>
+  <RJW_Genes_BestialityDisabled>El bestialismo está desactivado</RJW_Genes_BestialityDisabled>
+  <RJW_Genes_UnableToHaveSex>{PAWN_nameDef} no puede tener sexo.</RJW_Genes_UnableToHaveSex>
+  <RJW_Genes_NoVagina>{PAWN_nameDef} no tiene vagina.</RJW_Genes_NoVagina>
+  <RJW_Genes_NotNaked>{PAWN_nameDef} lleva ropa puesta.</RJW_Genes_NotNaked>
+  <RJW_Genes_HostileNotDowned>{PAWN_nameDef} es hostil, pero sigue en pie.</RJW_Genes_HostileNotDowned>
+  <RJW_Genes_NotColonyOrHostile>{PAWN_nameDef} no pertenece a la colonia ni es hostil.</RJW_Genes_NotColonyOrHostile>
+  <RJW_Genes_NoPenis>{PAWN_nameDef} no tiene pene.</RJW_Genes_NoPenis>
+  <RJW_Genes_HasSeduceToo>{PAWN_nameDef} también tiene la habilidad de seducir y no se deja seducir.</RJW_Genes_HasSeduceToo>
+  <RJW_Genes_UnableToMove>{PAWN_nameDef} no puede moverse.</RJW_Genes_UnableToMove>
+  <RJW_Genes_AlreadyCocooned>{PAWN_nameDef} ya está en un capullo.</RJW_Genes_AlreadyCocooned>
+  <RJW_Genes_MytosisLetterLabel>Mitosis orgásmica</RJW_Genes_MytosisLetterLabel>
+  <RJW_Genes_MytosisLetterText>¡{PAWN_nameDef} ha sufrido una mitosis durante el orgasmo! El original y su clon han entrado en estado de regeneración.</RJW_Genes_MytosisLetterText>
 </LanguageData>

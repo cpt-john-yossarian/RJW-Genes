@@ -124,7 +124,7 @@ namespace RJW_Genes
             // Birthmother doesn't show as relation (See log below)
             // copy.relations.AddDirectRelation(PawnRelationDefOf.ParentBirth, toMultiply);
 
-            Find.LetterStack.ReceiveLetter("Orgasmic Mytosis", $"{toMultiply.NameShortColored} performed mytosis on orgasm! The pawn and its clone entered a regenerative state.",
+            Find.LetterStack.ReceiveLetter("RJW_Genes_MytosisLetterLabel".Translate(), "RJW_Genes_MytosisLetterText".Translate(toMultiply.Named("PAWN")),
                 RimWorld.LetterDefOf.NeutralEvent, copy);
 
             return copy;

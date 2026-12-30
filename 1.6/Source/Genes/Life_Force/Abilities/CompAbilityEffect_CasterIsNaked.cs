@@ -39,12 +39,12 @@ namespace RJW_Genes
 						{
 							if (apparel.def.apparel.bodyPartGroups[j] == BodyPartGroupDefOf.Torso)
 							{
-								reason = pawn.Name + " is not naked";
+								reason = "RJW_Genes_NotNaked".Translate(pawn.Named("PAWN"));
 								return true;
 							}
 							if (apparel.def.apparel.bodyPartGroups[j] == BodyPartGroupDefOf.Legs)
 							{
-								reason = pawn.Name + " is not naked";
+								reason = "RJW_Genes_NotNaked".Translate(pawn.Named("PAWN"));
 								return true;
 
 							}

@@ -14,4 +14,18 @@
   <rjw_genes_succubus_joins_letter_label>Гость присоединяется</rjw_genes_succubus_joins_letter_label>
   <rjw_genes_succubus_joins_letter_description>{0} чувствует себя здесь как дома и решает остаться.</rjw_genes_succubus_joins_letter_description>
   <KR_Reason_organ_harvest_rjw_genes_cock_eaten>Откушен и съеден член</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+  <RJW_Genes_SexTendedWounds>Раны обработаны сексом</RJW_Genes_SexTendedWounds>
+  <RJW_Genes_RapeDisabled>Изнасилования отключены</RJW_Genes_RapeDisabled>
+  <RJW_Genes_BestialityDisabled>Скотоложство отключено</RJW_Genes_BestialityDisabled>
+  <RJW_Genes_UnableToHaveSex>{PAWN_nameDef} не может заниматься сексом.</RJW_Genes_UnableToHaveSex>
+  <RJW_Genes_NoVagina>{PAWN_nameDef} не имеет вагины.</RJW_Genes_NoVagina>
+  <RJW_Genes_NotNaked>{PAWN_nameDef} носит одежду.</RJW_Genes_NotNaked>
+  <RJW_Genes_HostileNotDowned>{PAWN_nameDef} — враг, который ещё держится на ногах.</RJW_Genes_HostileNotDowned>
+  <RJW_Genes_NotColonyOrHostile>{PAWN_nameDef} не относится ни к колонии, ни к врагам.</RJW_Genes_NotColonyOrHostile>
+  <RJW_Genes_NoPenis>{PAWN_nameDef} не имеет пениса.</RJW_Genes_NoPenis>
+  <RJW_Genes_HasSeduceToo>{PAWN_nameDef} тоже умеет соблазнять и не поддаётся соблазну.</RJW_Genes_HasSeduceToo>
+  <RJW_Genes_UnableToMove>{PAWN_nameDef} не может двигаться.</RJW_Genes_UnableToMove>
+  <RJW_Genes_AlreadyCocooned>{PAWN_nameDef} уже в коконе.</RJW_Genes_AlreadyCocooned>
+  <RJW_Genes_MytosisLetterLabel>Оргазмический митоз</RJW_Genes_MytosisLetterLabel>
+  <RJW_Genes_MytosisLetterText>{PAWN_nameDef} проходит митоз во время оргазма! Оригинал и клон восстанавливаются.</RJW_Genes_MytosisLetterText>
 </LanguageData>

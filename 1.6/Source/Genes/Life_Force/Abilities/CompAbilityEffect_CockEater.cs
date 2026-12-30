@@ -85,11 +85,11 @@ namespace RJW_Genes
 					{
 						if(CockBiteTargetIsHostile && !CockBiteTargetIsDowned)
                         {
-							Messages.Message(CockBiteTarget.Name + " is hostile, but not downed.", CockBiteTarget, MessageTypeDefOf.RejectInput, false);
+							Messages.Message("RJW_Genes_HostileNotDowned".Translate(CockBiteTarget.Named("PAWN")), CockBiteTarget, MessageTypeDefOf.RejectInput, false);
 						}
 						else if (!CockBiteTargetIsColonistOrPrisoner)
 						{
-							Messages.Message(CockBiteTarget.Name + " is not a part of the colony or hostile.", CockBiteTarget, MessageTypeDefOf.RejectInput, false);
+							Messages.Message("RJW_Genes_NotColonyOrHostile".Translate(CockBiteTarget.Named("PAWN")), CockBiteTarget, MessageTypeDefOf.RejectInput, false);
 						}
 					}
 					return false;
@@ -98,7 +98,7 @@ namespace RJW_Genes
 				{
 					if (throwMessages)
 					{
-						Messages.Message(CockBiteTarget.Name + " has no penis", CockBiteTarget, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_NoPenis".Translate(CockBiteTarget.Named("PAWN")), CockBiteTarget, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				}

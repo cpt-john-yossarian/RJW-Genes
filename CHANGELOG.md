@@ -13,6 +13,8 @@ Changes of the fork github.com/cpt-john-yossarian/RJW-Genes, on top of 2.7.1.
 - With Rimpsyche: the target's personality changes the chance that a seduction for a quickie works, x0.8 to x1.25. Spontaneous, playful and open pawns say yes more often; modest and disciplined ones less, and loyal ones too when they have another partner.
 - With Character Development and Cumpilation: the want "swallow some cum". Only for pawns with the cum eater gene, the likes cumflation trait, the Cumslut quirk (RJW Quirks) or nymphomania.
 
+- Translations: Russian, Simplified Chinese, Spanish, French and Korean. Machine translation, not checked by native speakers. Ability messages and the mytosis letter can now be translated too.
+
 ### Balance Changes
 - Fertilin gain now uses the ejected share (10-40%) and the drained state of the donor. Before, every act gave the full amount.
 - The "Fertilin-Gain from Animals" setting now works. Before, it was always 10%.

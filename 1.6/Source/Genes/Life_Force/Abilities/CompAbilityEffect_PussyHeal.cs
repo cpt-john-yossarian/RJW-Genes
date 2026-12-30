@@ -25,7 +25,7 @@ namespace RJW_Genes
 			bool any_wound_tended = AbilityUtility.Heal(pawn, this.Props.tendQualityRange);
 			if (any_wound_tended)
 			{
-				MoteMaker.ThrowText(pawn.DrawPos, pawn.Map, "Sex tended wounds", 3.65f);
+				MoteMaker.ThrowText(pawn.DrawPos, pawn.Map, "RJW_Genes_SexTendedWounds".Translate(), 3.65f);
 			}
 		}
 
@@ -56,7 +56,7 @@ namespace RJW_Genes
 				{
 					if (throwMessages)
 					{
-						Messages.Message(pawn.Name + " is unable to have sex", pawn, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_UnableToHaveSex".Translate(pawn.Named("PAWN")), pawn, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				}
@@ -64,7 +64,7 @@ namespace RJW_Genes
 				{
 					if (throwMessages)
 					{
-						Messages.Message("bestiality is disabled", pawn, MessageTypeDefOf.RejectInput, false);
+						Messages.Message("RJW_Genes_BestialityDisabled".Translate(), pawn, MessageTypeDefOf.RejectInput, false);
 					}
 					return false;
 				}
@@ -79,12 +79,12 @@ namespace RJW_Genes
 			reason = null;
 			if (!Genital_Helper.has_vagina(this.parent.pawn))
 			{
-				reason = this.parent.pawn.Name + " has no vagina to use.";
+				reason = "RJW_Genes_NoVagina".Translate(this.parent.pawn.Named("PAWN"));
 				return true;
 			}
 			else if (!RJWSettings.rape_enabled)
 			{
-				reason = "Rape is disabled";
+				reason = "RJW_Genes_RapeDisabled".Translate();
 				return true;
 			}
 			return false;

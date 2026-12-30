@@ -23,7 +23,7 @@
       
       <li TKey="BestialityGeneSettings">The Settings for Animal-Gene Inheritance are distributed between RJW-Pregnancy-Settings and their own Mod-Options.</li>
       
-      <li TKey="FertilaAnusJoke">Children born by pawns with the `Fertile Anus` gene might be bullied at school, but they can still live a fulfilling and happy life.</li>
+      <li TKey="FertileAnusPregnancy">Pawns with the 'Fertile Anus' gene can become pregnant even without a vagina. Plan your bedrooms accordingly.</li>
       
     </tips>
   </TipSetDef>

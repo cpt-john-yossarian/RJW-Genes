@@ -22,4 +22,20 @@
 	<rjw_genes_succubus_joins_letter_description>{0} enjoys it here and has decided to stay.</rjw_genes_succubus_joins_letter_description>
 	<!-- Karma and Reputation shows KR_Reason_ + the reason in its history -->
 	<KR_Reason_organ_harvest_rjw_genes_cock_eaten>Bit off and ate a cock</KR_Reason_organ_harvest_rjw_genes_cock_eaten>
+
+	<!-- Ability and mytosis messages -->
+	<RJW_Genes_SexTendedWounds>Sex tended wounds</RJW_Genes_SexTendedWounds>
+	<RJW_Genes_RapeDisabled>Rape is disabled</RJW_Genes_RapeDisabled>
+	<RJW_Genes_BestialityDisabled>Bestiality is disabled</RJW_Genes_BestialityDisabled>
+	<RJW_Genes_UnableToHaveSex>{PAWN_nameDef} is unable to have sex.</RJW_Genes_UnableToHaveSex>
+	<RJW_Genes_NoVagina>{PAWN_nameDef} has no vagina to use.</RJW_Genes_NoVagina>
+	<RJW_Genes_NotNaked>{PAWN_nameDef} is not naked.</RJW_Genes_NotNaked>
+	<RJW_Genes_HostileNotDowned>{PAWN_nameDef} is hostile, but not downed.</RJW_Genes_HostileNotDowned>
+	<RJW_Genes_NotColonyOrHostile>{PAWN_nameDef} is neither part of the colony nor hostile.</RJW_Genes_NotColonyOrHostile>
+	<RJW_Genes_NoPenis>{PAWN_nameDef} has no penis.</RJW_Genes_NoPenis>
+	<RJW_Genes_HasSeduceToo>{PAWN_nameDef} also has the seduce ability and can't be seduced.</RJW_Genes_HasSeduceToo>
+	<RJW_Genes_UnableToMove>{PAWN_nameDef} is unable to move.</RJW_Genes_UnableToMove>
+	<RJW_Genes_AlreadyCocooned>{PAWN_nameDef} is already cocooned.</RJW_Genes_AlreadyCocooned>
+	<RJW_Genes_MytosisLetterLabel>Orgasmic mytosis</RJW_Genes_MytosisLetterLabel>
+	<RJW_Genes_MytosisLetterText>{PAWN_nameDef} performed mytosis on orgasm! The pawn and its clone entered a regenerative state.</RJW_Genes_MytosisLetterText>
 </LanguageData>
